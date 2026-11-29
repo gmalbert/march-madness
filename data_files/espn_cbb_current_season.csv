@@ -1,5 +1,4 @@
 year,season_type,date,home_team,away_team,home_team_id,away_team_id,home_score,away_score,home_rank,away_rank,venue,neutral_site,conference_game,home_conference,away_conference,status,event_id,game_name
-2026,Regular,2026-11-29 03:30:00+00:00,Creighton Bluejays,Louisville Cardinals,156,97,0,0,99,25,Michelob ULTRA Arena,True,False,4,2,STATUS_SCHEDULED,401920536,Louisville Cardinals at Creighton Bluejays
 2026,Regular,2026-11-29 18:00:00+00:00,Dayton Flyers,Memphis Tigers,2168,235,0,0,99,24,Nationwide Arena,True,False,3,62,STATUS_SCHEDULED,401911189,Memphis Tigers at Dayton Flyers
 2026,Regular,2026-11-29 21:00:00+00:00,Houston Cougars,Queens University Royals,248,2511,0,0,1,99,Fertitta Center,False,False,8,46,STATUS_SCHEDULED,401922232,Queens University Royals at Houston Cougars
 2026,Regular,2026-11-30 23:30:00+00:00,UConn Huskies,Rider Broncs,41,2520,0,0,10,99,M&T Bank Center at Gampel Pavilion,False,False,4,13,STATUS_SCHEDULED,401920687,Rider Broncs at UConn Huskies
@@ -7,15 +6,15 @@ year,season_type,date,home_team,away_team,home_team_id,away_team_id,home_score,a
 2026,Regular,2026-12-02 00:00:00+00:00,Tennessee Volunteers,Florida State Seminoles,2633,52,0,0,9,99,Food City Center,False,False,23,2,STATUS_SCHEDULED,401906854,Florida State Seminoles at Tennessee Volunteers
 2026,Regular,2026-12-02 01:00:00+00:00,Kansas Jayhawks,Northern Iowa Panthers,2305,2460,0,0,12,99,Allen Fieldhouse,False,False,8,18,STATUS_SCHEDULED,401909790,Northern Iowa Panthers at Kansas Jayhawks
 2026,Regular,2026-12-02 01:00:00+00:00,Indiana Hoosiers,Rutgers Scarlet Knights,84,164,0,0,23,99,Simon Skjodt Assembly Hall,False,True,7,7,STATUS_SCHEDULED,401921873,Rutgers Scarlet Knights at Indiana Hoosiers
-2026,Regular,2026-12-02 02:00:00+00:00,LSU Tigers,Wake Forest Demon Deacons,99,154,0,0,20,99,Pete Maravich Assembly Center,False,False,23,2,STATUS_SCHEDULED,401909731,Wake Forest Demon Deacons at LSU Tigers
 2026,Regular,2026-12-02 02:00:00+00:00,Louisville Cardinals,Texas Longhorns,97,251,0,0,25,7,KFC Yum! Center,False,False,2,23,STATUS_SCHEDULED,401906870,Texas Longhorns at Louisville Cardinals
 2026,Regular,2026-12-02 02:00:00+00:00,Arizona Wildcats,LSU New Orleans Privateers,12,2443,0,0,8,99,McKale Center at ALKEME Arena,False,False,8,25,STATUS_SCHEDULED,401909744,LSU New Orleans Privateers at Arizona Wildcats
+2026,Regular,2026-12-02 02:00:00+00:00,LSU Tigers,Wake Forest Demon Deacons,99,154,0,0,20,99,Pete Maravich Assembly Center,False,False,23,2,STATUS_SCHEDULED,401909731,Wake Forest Demon Deacons at LSU Tigers
 2026,Regular,2026-12-02 02:30:00+00:00,Florida Gators,Duke Blue Devils,57,150,0,0,3,16,Tower Hill Arena,False,False,23,2,STATUS_SCHEDULED,401906775,Duke Blue Devils at Florida Gators
 2026,Regular,2026-12-02 03:00:00+00:00,UCLA Bruins,Oregon Ducks,26,2483,0,0,6,99,Pauley Pavilion,False,True,7,7,STATUS_SCHEDULED,401921875,Oregon Ducks at UCLA Bruins
 2026,Regular,2026-12-02 17:00:00+00:00,Memphis Tigers,Jackson State Tigers,235,2296,0,0,24,99,FedExForum,False,False,62,26,STATUS_SCHEDULED,401918989,Jackson State Tigers at Memphis Tigers
 2026,Regular,2026-12-02 23:30:00+00:00,Michigan State Spartans,Minnesota Golden Gophers,127,135,0,0,11,99,Breslin Center,False,True,7,7,STATUS_SCHEDULED,401921877,Minnesota Golden Gophers at Michigan State Spartans
-2026,Regular,2026-12-03 00:15:00+00:00,Notre Dame Fighting Irish,Vanderbilt Commodores,87,238,0,0,99,14,Purcell Pavilion,False,False,2,23,STATUS_SCHEDULED,401921647,Vanderbilt Commodores at Notre Dame Fighting Irish
 2026,Regular,2026-12-03 00:15:00+00:00,Virginia Cavaliers,Kentucky Wildcats,258,96,0,0,2,99,John Paul Jones Arena,False,False,2,23,STATUS_SCHEDULED,401920430,Kentucky Wildcats at Virginia Cavaliers
+2026,Regular,2026-12-03 00:15:00+00:00,Notre Dame Fighting Irish,Vanderbilt Commodores,87,238,0,0,99,14,Purcell Pavilion,False,False,2,23,STATUS_SCHEDULED,401921647,Vanderbilt Commodores at Notre Dame Fighting Irish
 2026,Regular,2026-12-03 01:00:00+00:00,Houston Cougars,Central Arkansas Bears,248,2110,0,0,1,99,Fertitta Center,False,False,8,30,STATUS_SCHEDULED,401917921,Central Arkansas Bears at Houston Cougars
 2026,Regular,2026-12-03 01:30:00+00:00,Nebraska Cornhuskers,Ohio State Buckeyes,158,194,0,0,21,99,Pinnacle Bank Arena,False,True,7,7,STATUS_SCHEDULED,401921878,Ohio State Buckeyes at Nebraska Cornhuskers
 2026,Regular,2026-12-03 02:15:00+00:00,Miami Hurricanes,Alabama Crimson Tide,2390,333,0,0,17,15,Watsco Center,False,False,2,23,STATUS_SCHEDULED,401906763,Alabama Crimson Tide at Miami Hurricanes
@@ -24,9 +23,9 @@ year,season_type,date,home_team,away_team,home_team_id,away_team_id,home_score,a
 2026,Regular,2026-12-03 23:00:00+00:00,Indiana Hoosiers,Western Illinois Leathernecks,84,2710,0,0,23,99,Simon Skjodt Assembly Hall,False,False,7,20,STATUS_SCHEDULED,401916292,Western Illinois Leathernecks at Indiana Hoosiers
 2026,Regular,2026-12-05 00:00:00+00:00,Illinois Fighting Illini,UConn Huskies,356,41,0,0,4,10,United Center,True,False,7,4,STATUS_SCHEDULED,401913532,UConn Huskies at Illinois Fighting Illini
 2026,Regular,2026-12-05 00:00:00+00:00,Duke Blue Devils,Harvard Crimson,150,108,0,0,16,99,Cameron Indoor Stadium,False,False,2,12,STATUS_SCHEDULED,401909569,Harvard Crimson at Duke Blue Devils
+2026,Regular,2026-12-05 17:00:00+00:00,St. John's Red Storm,Arizona Wildcats,2599,12,0,0,13,8,Madison Square Garden,False,False,4,8,STATUS_SCHEDULED,401909745,Arizona Wildcats at St. John's Red Storm
 2026,Regular,2026-12-05 17:00:00+00:00,Baylor Bears,Memphis Tigers,239,235,0,0,99,24,Foster Pavilion,False,False,8,62,STATUS_SCHEDULED,401909754,Memphis Tigers at Baylor Bears
 2026,Regular,2026-12-05 17:00:00+00:00,Michigan Wolverines,Louisville Cardinals,130,97,0,0,99,25,Little Caesars Arena,True,False,7,2,STATUS_SCHEDULED,401918951,Louisville Cardinals at Michigan Wolverines
-2026,Regular,2026-12-05 17:00:00+00:00,St. John's Red Storm,Arizona Wildcats,2599,12,0,0,13,8,Madison Square Garden,False,False,4,8,STATUS_SCHEDULED,401909745,Arizona Wildcats at St. John's Red Storm
 2026,Regular,2026-12-05 18:00:00+00:00,Creighton Bluejays,Nebraska Cornhuskers,156,158,0,0,99,21,CHI Health Center Omaha,False,False,4,7,STATUS_SCHEDULED,401909497,Nebraska Cornhuskers at Creighton Bluejays
 2026,Regular,2026-12-05 19:00:00+00:00,LSU Tigers,Hofstra Pride,99,2275,0,0,20,99,Pete Maravich Assembly Center,False,False,23,10,STATUS_SCHEDULED,401921812,Hofstra Pride at LSU Tigers
 2026,Regular,2026-12-05 19:30:00+00:00,Michigan State Spartans,Drake Bulldogs,127,2181,0,0,11,99,Breslin Center,False,False,7,18,STATUS_SCHEDULED,401925758,Drake Bulldogs at Michigan State Spartans
@@ -42,9 +41,9 @@ year,season_type,date,home_team,away_team,home_team_id,away_team_id,home_score,a
 2026,Regular,2026-12-08 00:00:00+00:00,Iowa Hawkeyes,Indiana Hoosiers,2294,84,0,0,99,23,Carver-Hawkeye Arena,False,True,7,7,STATUS_SCHEDULED,401921882,Indiana Hoosiers at Iowa Hawkeyes
 2026,Regular,2026-12-08 23:30:00+00:00,Houston Cougars,Alabama Crimson Tide,248,333,0,0,1,15,Madison Square Garden,True,False,8,23,STATUS_SCHEDULED,401906764,Alabama Crimson Tide at Houston Cougars
 2026,Regular,2026-12-08 23:30:00+00:00,St. John's Red Storm,Wagner Seahawks,2599,2681,0,0,13,99,Carnesecca Arena,False,False,4,19,STATUS_SCHEDULED,401920684,Wagner Seahawks at St. John's Red Storm
-2026,Regular,2026-12-09 00:00:00+00:00,Virginia Cavaliers,Bethune-Cookman Wildcats,258,2065,0,0,2,99,John Paul Jones Arena,False,False,2,26,STATUS_SCHEDULED,401920431,Bethune-Cookman Wildcats at Virginia Cavaliers
-2026,Regular,2026-12-09 00:00:00+00:00,Minnesota Golden Gophers,Illinois Fighting Illini,135,356,0,0,99,4,The Barn by Blue Cross and Blue Shield of Minnesota,False,True,7,7,STATUS_SCHEDULED,401921883,Illinois Fighting Illini at Minnesota Golden Gophers
 2026,Regular,2026-12-09 00:00:00+00:00,UConn Huskies,Mississippi Valley State Delta Devils,41,2400,0,0,10,99,M&T Bank Center at Gampel Pavilion,False,False,4,26,STATUS_SCHEDULED,401920688,Mississippi Valley State Delta Devils at UConn Huskies
+2026,Regular,2026-12-09 00:00:00+00:00,Minnesota Golden Gophers,Illinois Fighting Illini,135,356,0,0,99,4,The Barn by Blue Cross and Blue Shield of Minnesota,False,True,7,7,STATUS_SCHEDULED,401921883,Illinois Fighting Illini at Minnesota Golden Gophers
+2026,Regular,2026-12-09 00:00:00+00:00,Virginia Cavaliers,Bethune-Cookman Wildcats,258,2065,0,0,2,99,John Paul Jones Arena,False,False,2,26,STATUS_SCHEDULED,401920431,Bethune-Cookman Wildcats at Virginia Cavaliers
 2026,Regular,2026-12-09 00:30:00+00:00,Texas Tech Red Raiders,Omaha Mavericks,2641,2437,0,0,5,99,United Supermarkets Arena,False,False,8,49,STATUS_SCHEDULED,401921135,Omaha Mavericks at Texas Tech Red Raiders
 2026,Regular,2026-12-09 01:00:00+00:00,Texas Longhorns,Jackson State Tigers,251,2296,0,0,7,99,Moody Center,False,False,23,26,STATUS_SCHEDULED,401906871,Jackson State Tigers at Texas Longhorns
 2026,Regular,2026-12-09 01:00:00+00:00,Penn State Nittany Lions,Nebraska Cornhuskers,213,158,0,0,99,21,Bryce Jordan Center,False,True,7,7,STATUS_SCHEDULED,401921884,Nebraska Cornhuskers at Penn State Nittany Lions
@@ -66,11 +65,24 @@ year,season_type,date,home_team,away_team,home_team_id,away_team_id,home_score,a
 2026,Regular,2026-12-11 00:30:00+00:00,McNeese Cowboys,Southern Miss Golden Eagles,2377,2572,0,0,99,99,Townsley Law Arena,False,False,25,27,STATUS_SCHEDULED,401925034,Southern Miss Golden Eagles at McNeese Cowboys
 2026,Regular,2026-12-11 01:00:00+00:00,Austin Peay Governors,Air Force Falcons,2046,2005,0,0,99,99,F&M Bank Arena,False,False,30,44,STATUS_SCHEDULED,401911341,Air Force Falcons at Austin Peay Governors
 2026,Regular,2026-12-11 01:00:00+00:00,St. Thomas Tommies,UNC Asheville Bulldogs,2900,2427,0,0,99,99,Lee & Penny Anderson Arena,False,False,49,6,STATUS_SCHEDULED,401920852,UNC Asheville Bulldogs at St. Thomas Tommies
-2026,Regular,2026-12-11 01:00:00+00:00,Northern Arizona Lumberjacks,Nelson American Indian Warriors,2464,131646,0,0,99,99,Rolle Activity Center,False,False,5,,STATUS_SCHEDULED,401927868,Nelson American Indian Warriors at Northern Arizona Lumberjacks
 2026,Regular,2026-12-11 01:00:00+00:00,Howard Bison,Loyola Chicago Ramblers,47,2350,0,0,99,99,Burr Gymnasium,False,False,16,3,STATUS_SCHEDULED,401927394,Loyola Chicago Ramblers at Howard Bison
+2026,Regular,2026-12-11 01:00:00+00:00,Northern Arizona Lumberjacks,Nelson American Indian Warriors,2464,131646,0,0,99,99,Rolle Activity Center,False,False,5,,STATUS_SCHEDULED,401927868,Nelson American Indian Warriors at Northern Arizona Lumberjacks
 2026,Regular,2026-12-11 01:00:00+00:00,Rice Owls,Nicholls Colonels,242,2447,0,0,99,99,Tudor Fieldhouse,False,False,62,25,STATUS_SCHEDULED,401921100,Nicholls Colonels at Rice Owls
 2026,Regular,2026-12-11 02:00:00+00:00,Utah Tech Trailblazers,Justice Lions,3101,130183,0,0,99,99,Burns Arena,False,False,5,,STATUS_SCHEDULED,401925944,Justice Lions at Utah Tech Trailblazers
 2026,Regular,2026-12-11 02:00:00+00:00,Idaho State Bengals,Cal State Fullerton Titans,304,2239,0,0,99,99,Reed Gym,False,False,5,9,STATUS_SCHEDULED,401920161,Cal State Fullerton Titans at Idaho State Bengals
 2026,Regular,2026-12-11 03:00:00+00:00,California Golden Bears,SE Louisiana Lions,25,2545,0,0,99,99,Haas Pavilion,False,False,2,25,STATUS_SCHEDULED,401918060,SE Louisiana Lions at California Golden Bears
 2026,Regular,2026-12-12 01:00:00+00:00,Purdue Boilermakers,Tennessee Volunteers,2509,2633,0,0,99,9,Mackey Arena,False,False,7,23,STATUS_SCHEDULED,401906856,Tennessee Volunteers at Purdue Boilermakers
 2026,Regular,2026-12-12 01:00:00+00:00,Memphis Tigers,Grand Canyon Lopes,235,2253,0,0,24,99,FedExForum,False,False,62,44,STATUS_SCHEDULED,401911402,Grand Canyon Lopes at Memphis Tigers
+2026,Regular,2026-12-12 17:00:00+00:00,Indiana Hoosiers,UCF Knights,84,2116,0,0,23,99,Simon Skjodt Assembly Hall,False,False,7,8,STATUS_SCHEDULED,401916293,UCF Knights at Indiana Hoosiers
+2026,Regular,2026-12-12 17:00:00+00:00,Florida Gators,Georgia Tech Yellow Jackets,57,59,0,0,3,99,Kia Center,True,False,23,2,STATUS_SCHEDULED,401920313,Georgia Tech Yellow Jackets at Florida Gators
+2026,Regular,2026-12-12 19:00:00+00:00,Vanderbilt Commodores,West Georgia Wolves,238,2698,0,0,14,99,Memorial Gymnasium (TN),False,False,23,30,STATUS_SCHEDULED,401917908,West Georgia Wolves at Vanderbilt Commodores
+2026,Regular,2026-12-12 19:00:00+00:00,Illinois Fighting Illini,Penn State Nittany Lions,356,213,0,0,4,99,State Farm Center,False,True,7,7,STATUS_SCHEDULED,401921888,Penn State Nittany Lions at Illinois Fighting Illini
+2026,Regular,2026-12-12 19:00:00+00:00,Michigan State Spartans,Merrimack Warriors,127,2771,0,0,11,99,Breslin Center,False,False,7,13,STATUS_SCHEDULED,401924813,Merrimack Warriors at Michigan State Spartans
+2026,Regular,2026-12-12 19:30:00+00:00,Arizona Wildcats,Tennessee Tech Golden Eagles,12,2635,0,0,8,99,McKale Center at ALKEME Arena,False,False,8,24,STATUS_SCHEDULED,401909746,Tennessee Tech Golden Eagles at Arizona Wildcats
+2026,Regular,2026-12-12 20:30:00+00:00,Alabama Crimson Tide,St. John's Red Storm,333,2599,0,0,15,13,Legacy Arena at BJCC,True,False,23,4,STATUS_SCHEDULED,401906765,St. John's Red Storm at Alabama Crimson Tide
+2026,Regular,2026-12-12 21:00:00+00:00,Kentucky Wildcats,Louisville Cardinals,96,97,0,0,99,25,Rupp Arena,False,False,23,2,STATUS_SCHEDULED,401918952,Louisville Cardinals at Kentucky Wildcats
+2026,Regular,2026-12-12 21:30:00+00:00,BYU Cougars,Cal State Fullerton Titans,252,2239,0,0,19,99,Marriott Center,False,False,8,9,STATUS_SCHEDULED,401920162,Cal State Fullerton Titans at BYU Cougars
+2026,Regular,2026-12-12 22:30:00+00:00,Texas Longhorns,Miami Hurricanes,251,2390,0,0,7,17,Toyota Center (Houston),True,False,23,2,STATUS_SCHEDULED,401906872,Miami Hurricanes at Texas Longhorns
+2026,Regular,2026-12-13 00:00:00+00:00,Nebraska Cornhuskers,Missouri Tigers,158,142,0,0,21,99,T-Mobile Center,True,False,7,23,STATUS_SCHEDULED,401921690,Missouri Tigers at Nebraska Cornhuskers
+2026,Regular,2026-12-13 01:00:00+00:00,UConn Huskies,Kansas Jayhawks,41,2305,0,0,10,12,M&T Bank Center at Gampel Pavilion,False,False,4,8,STATUS_SCHEDULED,401909792,Kansas Jayhawks at UConn Huskies
+2026,Regular,2026-12-13 03:00:00+00:00,Creighton Bluejays,Gonzaga Bulldogs,156,2250,0,0,99,22,CHI Health Center Omaha,False,False,4,21,STATUS_SCHEDULED,401909498,Gonzaga Bulldogs at Creighton Bluejays

@@ -1,122 +1,16 @@
 [
   {
     "game_info": {
-      "game_id": 401911189,
-      "home_team": "Dayton Flyers",
-      "away_team": "Memphis Tigers",
-      "date": "2026-11-29 18:00:00+00:00",
-      "venue": "Nationwide Arena",
-      "home_rank": 99,
-      "away_rank": 24,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 107.6,
-        "defensiveRating": 107.6
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "home_moneyline": 184,
-      "away_moneyline": -220,
-      "home_ml": 184,
-      "away_ml": -220,
-      "home_spread": 5.5,
-      "away_spread": -5.5,
-      "total_line": 153.5,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 3.3400000000000007,
-        "kenpom_ortg_diff": 2.8000000000000114,
-        "kenpom_drtg_diff": -0.5,
-        "kenpom_adjt_diff": -1.3000000000000114,
-        "kenpom_luck_diff": 0.022,
-        "kenpom_sos_diff": -7.739999999999999,
-        "bart_oe_diff": -8.71149569966957,
-        "bart_de_diff": -3.964658296737383,
-        "net_rank_diff": -66.0,
-        "net_winpct_diff": 0.27022058823529416,
-        "net_q1wins_diff": 1,
-        "net_q1pct_diff": 0.14285714285714285
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.248569",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401922232,
-      "home_team": "Houston Cougars",
-      "away_team": "Queens University Royals",
-      "date": "2026-11-29 21:00:00+00:00",
-      "venue": "Fertitta Center",
-      "home_rank": 1,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 109.9,
-        "defensiveRating": 109.9
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "home_moneyline": -10000,
-      "away_moneyline": 3300,
-      "home_ml": -10000,
-      "away_ml": 3300,
-      "home_spread": -36.0,
-      "away_spread": 36.0,
-      "total_line": 155.5,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.259413",
-    "season": 2025
-  },
-  {
-    "game_info": {
       "game_id": 401920687,
       "home_team": "UConn Huskies",
       "away_team": "Rider Broncs",
       "date": "2026-11-30 23:30:00+00:00",
       "venue": "M&T Bank Center at Gampel Pavilion",
-      "home_rank": 10,
+      "home_rank": 16,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 109.0,
-        "defensiveRating": 109.0
+        "offensiveRating": 108.4,
+        "defensiveRating": 108.4
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -148,7 +42,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.270062",
+    "generated_at": "2026-11-30T21:14:43.108462",
     "season": 2025
   },
   {
@@ -158,11 +52,11 @@
       "away_team": "Columbia Lions",
       "date": "2026-12-01 23:30:00+00:00",
       "venue": "Carnesecca Arena",
-      "home_rank": 13,
+      "home_rank": 15,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 108.7,
-        "defensiveRating": 108.7
+        "offensiveRating": 108.5,
+        "defensiveRating": 108.5
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -194,7 +88,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.278774",
+    "generated_at": "2026-11-30T21:14:43.120432",
     "season": 2025
   },
   {
@@ -204,11 +98,11 @@
       "away_team": "Florida State Seminoles",
       "date": "2026-12-02 00:00:00+00:00",
       "venue": "Food City Center",
-      "home_rank": 9,
+      "home_rank": 11,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 109.1,
-        "defensiveRating": 109.1
+        "offensiveRating": 108.9,
+        "defensiveRating": 108.9
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -240,7 +134,53 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.289482",
+    "generated_at": "2026-11-30T21:14:43.134492",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401909710,
+      "home_team": "Missouri Tigers",
+      "away_team": "Pittsburgh Panthers",
+      "date": "2026-12-02 00:00:00+00:00",
+      "venue": "Mizzou Arena",
+      "home_rank": 99,
+      "away_rank": 25,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 107.5,
+        "defensiveRating": 107.5
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 6.760000000000001,
+        "kenpom_ortg_diff": 4.400000000000006,
+        "kenpom_drtg_diff": -2.299999999999997,
+        "kenpom_adjt_diff": 1.7999999999999972,
+        "kenpom_luck_diff": 0.145,
+        "kenpom_sos_diff": -2.82,
+        "bart_oe_diff": 6.544132797204469,
+        "bart_de_diff": -1.9305427535948354,
+        "net_rank_diff": -46.0,
+        "net_winpct_diff": 0.23106060606060608,
+        "net_q1wins_diff": 3,
+        "net_q1pct_diff": 0.25
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.149893",
     "season": 2025
   },
   {
@@ -250,11 +190,11 @@
       "away_team": "Northern Iowa Panthers",
       "date": "2026-12-02 01:00:00+00:00",
       "venue": "Allen Fieldhouse",
-      "home_rank": 12,
+      "home_rank": 10,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 108.8,
-        "defensiveRating": 108.8
+        "offensiveRating": 109.0,
+        "defensiveRating": 109.0
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -286,7 +226,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.301243",
+    "generated_at": "2026-11-30T21:14:43.165355",
     "season": 2025
   },
   {
@@ -296,11 +236,11 @@
       "away_team": "Rutgers Scarlet Knights",
       "date": "2026-12-02 01:00:00+00:00",
       "venue": "Simon Skjodt Assembly Hall",
-      "home_rank": 23,
+      "home_rank": 19,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 107.7,
-        "defensiveRating": 107.7
+        "offensiveRating": 108.1,
+        "defensiveRating": 108.1
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -332,99 +272,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.313164",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401906870,
-      "home_team": "Louisville Cardinals",
-      "away_team": "Texas Longhorns",
-      "date": "2026-12-02 02:00:00+00:00",
-      "venue": "KFC Yum! Center",
-      "home_rank": 25,
-      "away_rank": 7,
-      "home_eff": {
-        "offensiveRating": 107.5,
-        "defensiveRating": 107.5
-      },
-      "away_eff": {
-        "offensiveRating": 109.3,
-        "defensiveRating": 109.3
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 8.290000000000003,
-        "kenpom_ortg_diff": 2.1000000000000085,
-        "kenpom_drtg_diff": -6.200000000000003,
-        "kenpom_adjt_diff": 2.6999999999999886,
-        "kenpom_luck_diff": 0.068,
-        "kenpom_sos_diff": 0.02999999999999936,
-        "bart_oe_diff": -0.9784309734859846,
-        "bart_de_diff": -0.29187579830181676,
-        "net_rank_diff": -25.0,
-        "net_winpct_diff": 0.1485826001955035,
-        "net_q1wins_diff": 2,
-        "net_q1pct_diff": 0.0444444444444444
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.324966",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401909744,
-      "home_team": "Arizona Wildcats",
-      "away_team": "LSU New Orleans Privateers",
-      "date": "2026-12-02 02:00:00+00:00",
-      "venue": "McKale Center at ALKEME Arena",
-      "home_rank": 8,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 109.2,
-        "defensiveRating": 109.2
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.335470",
+    "generated_at": "2026-11-30T21:14:43.180937",
     "season": 2025
   },
   {
@@ -434,11 +282,11 @@
       "away_team": "Wake Forest Demon Deacons",
       "date": "2026-12-02 02:00:00+00:00",
       "venue": "Pete Maravich Assembly Center",
-      "home_rank": 20,
+      "home_rank": 17,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 108.0,
-        "defensiveRating": 108.0
+        "offensiveRating": 108.3,
+        "defensiveRating": 108.3
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -470,7 +318,145 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.347245",
+    "generated_at": "2026-11-30T21:14:43.196608",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401920383,
+      "home_team": "Virginia Tech Hokies",
+      "away_team": "Ole Miss Rebels",
+      "date": "2026-12-02 02:00:00+00:00",
+      "venue": "Cassell Coliseum",
+      "home_rank": 99,
+      "away_rank": 23,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 107.7,
+        "defensiveRating": 107.7
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": -27.0,
+        "net_winpct_diff": 0.16517857142857145,
+        "net_q1wins_diff": -3,
+        "net_q1pct_diff": -0.09649122807017543
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.217818",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401906870,
+      "home_team": "Louisville Cardinals",
+      "away_team": "Texas Longhorns",
+      "date": "2026-12-02 02:00:00+00:00",
+      "venue": "KFC Yum! Center",
+      "home_rank": 7,
+      "away_rank": 5,
+      "home_eff": {
+        "offensiveRating": 109.3,
+        "defensiveRating": 109.3
+      },
+      "away_eff": {
+        "offensiveRating": 109.5,
+        "defensiveRating": 109.5
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 8.290000000000003,
+        "kenpom_ortg_diff": 2.1000000000000085,
+        "kenpom_drtg_diff": -6.200000000000003,
+        "kenpom_adjt_diff": 2.6999999999999886,
+        "kenpom_luck_diff": 0.068,
+        "kenpom_sos_diff": 0.02999999999999936,
+        "bart_oe_diff": -0.9784309734859846,
+        "bart_de_diff": -0.29187579830181676,
+        "net_rank_diff": -25.0,
+        "net_winpct_diff": 0.1485826001955035,
+        "net_q1wins_diff": 2,
+        "net_q1pct_diff": 0.0444444444444444
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.233719",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401909744,
+      "home_team": "Arizona Wildcats",
+      "away_team": "LSU New Orleans Privateers",
+      "date": "2026-12-02 02:00:00+00:00",
+      "venue": "McKale Center at ALKEME Arena",
+      "home_rank": 6,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 109.4,
+        "defensiveRating": 109.4
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.247428",
     "season": 2025
   },
   {
@@ -481,14 +467,14 @@
       "date": "2026-12-02 02:30:00+00:00",
       "venue": "Tower Hill Arena",
       "home_rank": 3,
-      "away_rank": 16,
+      "away_rank": 13,
       "home_eff": {
         "offensiveRating": 109.7,
         "defensiveRating": 109.7
       },
       "away_eff": {
-        "offensiveRating": 108.4,
-        "defensiveRating": 108.4
+        "offensiveRating": 108.7,
+        "defensiveRating": 108.7
       },
       "home_stats": null,
       "away_stats": null,
@@ -516,7 +502,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.359245",
+    "generated_at": "2026-11-30T21:14:43.262878",
     "season": 2025
   },
   {
@@ -526,11 +512,11 @@
       "away_team": "Oregon Ducks",
       "date": "2026-12-02 03:00:00+00:00",
       "venue": "Pauley Pavilion",
-      "home_rank": 6,
+      "home_rank": 14,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 109.4,
-        "defensiveRating": 109.4
+        "offensiveRating": 108.6,
+        "defensiveRating": 108.6
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -562,53 +548,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.371070",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401918989,
-      "home_team": "Memphis Tigers",
-      "away_team": "Jackson State Tigers",
-      "date": "2026-12-02 17:00:00+00:00",
-      "venue": "FedExForum",
-      "home_rank": 24,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 107.6,
-        "defensiveRating": 107.6
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": -212.0,
-        "net_winpct_diff": 0.042613636363636354,
-        "net_q1wins_diff": 0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.381965",
+    "generated_at": "2026-11-30T21:14:43.278426",
     "season": 2025
   },
   {
@@ -618,11 +558,11 @@
       "away_team": "Minnesota Golden Gophers",
       "date": "2026-12-02 23:30:00+00:00",
       "venue": "Breslin Center",
-      "home_rank": 11,
+      "home_rank": 8,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 108.9,
-        "defensiveRating": 108.9
+        "offensiveRating": 109.2,
+        "defensiveRating": 109.2
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -654,7 +594,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.392790",
+    "generated_at": "2026-11-30T21:14:43.292527",
     "season": 2025
   },
   {
@@ -700,7 +640,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.404606",
+    "generated_at": "2026-11-30T21:14:43.307720",
     "season": 2025
   },
   {
@@ -711,14 +651,14 @@
       "date": "2026-12-03 00:15:00+00:00",
       "venue": "Purcell Pavilion",
       "home_rank": 99,
-      "away_rank": 14,
+      "away_rank": 12,
       "home_eff": {
         "offensiveRating": 100.1,
         "defensiveRating": 100.1
       },
       "away_eff": {
-        "offensiveRating": 108.6,
-        "defensiveRating": 108.6
+        "offensiveRating": 108.8,
+        "defensiveRating": 108.8
       },
       "home_stats": null,
       "away_stats": null,
@@ -746,7 +686,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.416422",
+    "generated_at": "2026-11-30T21:14:43.322889",
     "season": 2025
   },
   {
@@ -792,7 +732,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.428185",
+    "generated_at": "2026-11-30T21:14:43.338181",
     "season": 2025
   },
   {
@@ -802,11 +742,11 @@
       "away_team": "Ohio State Buckeyes",
       "date": "2026-12-03 01:30:00+00:00",
       "venue": "Pinnacle Bank Arena",
-      "home_rank": 21,
+      "home_rank": 18,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 107.9,
-        "defensiveRating": 107.9
+        "offensiveRating": 108.2,
+        "defensiveRating": 108.2
       },
       "away_eff": {
         "offensiveRating": 111,
@@ -819,118 +759,118 @@
         "teamId": 216,
         "team": "Ohio State",
         "conference": "Big Ten",
-        "games": 7,
-        "wins": 4,
+        "games": 8,
+        "wins": 5,
         "losses": 3,
-        "totalMinutes": 280,
-        "pace": 70.4,
+        "totalMinutes": 320,
+        "pace": 71.2,
         "teamStats": {
           "fieldGoals": {
-            "pct": 46.8,
-            "attempted": 406,
-            "made": 190
+            "pct": 46.7,
+            "attempted": 478,
+            "made": 223
           },
           "twoPointFieldGoals": {
-            "pct": 59.8,
-            "attempted": 214,
-            "made": 128
+            "pct": 59.3,
+            "attempted": 253,
+            "made": 150
           },
           "threePointFieldGoals": {
-            "pct": 32.3,
-            "attempted": 192,
-            "made": 62
+            "pct": 32.4,
+            "attempted": 225,
+            "made": 73
           },
           "freeThrows": {
-            "pct": 78,
-            "attempted": 173,
-            "made": 135
+            "pct": 77.8,
+            "attempted": 194,
+            "made": 151
           },
           "rebounds": {
-            "total": 252,
-            "defensive": 178,
-            "offensive": 74
+            "total": 299,
+            "defensive": 210,
+            "offensive": 89
           },
           "turnovers": {
             "teamTotal": 3,
-            "total": 86
+            "total": 94
           },
           "fouls": {
             "flagrant": 0,
             "technical": 2,
-            "total": 117
+            "total": 128
           },
           "points": {
-            "fastBreak": 97,
-            "offTurnovers": 75,
-            "inPaint": 246,
-            "total": 577
+            "fastBreak": 114,
+            "offTurnovers": 90,
+            "inPaint": 288,
+            "total": 670
           },
           "fourFactors": {
-            "freeThrowRate": 42.6,
-            "offensiveReboundPct": 29.4,
-            "turnoverRatio": 0.17,
-            "effectiveFieldGoalPct": 54.4
+            "freeThrowRate": 40.6,
+            "offensiveReboundPct": 29.8,
+            "turnoverRatio": 0.16,
+            "effectiveFieldGoalPct": 54.3
           },
-          "assists": 104,
-          "blocks": 23,
-          "steals": 49,
-          "possessions": 494,
-          "rating": 116.8,
-          "trueShooting": 59.8
+          "assists": 126,
+          "blocks": 27,
+          "steals": 57,
+          "possessions": 571,
+          "rating": 117.3,
+          "trueShooting": 59.5
         },
         "opponentStats": {
           "fieldGoals": {
-            "pct": 46,
-            "attempted": 404,
-            "made": 186
+            "pct": 45.5,
+            "attempted": 468,
+            "made": 213
           },
           "twoPointFieldGoals": {
-            "pct": 55.7,
-            "attempted": 235,
-            "made": 131
+            "pct": 55.6,
+            "attempted": 266,
+            "made": 148
           },
           "threePointFieldGoals": {
-            "pct": 32.5,
-            "attempted": 169,
-            "made": 55
+            "pct": 32.2,
+            "attempted": 202,
+            "made": 65
           },
           "freeThrows": {
-            "pct": 68,
-            "attempted": 122,
-            "made": 83
+            "pct": 68.2,
+            "attempted": 132,
+            "made": 90
           },
           "rebounds": {
-            "total": 211,
-            "defensive": 157,
-            "offensive": 54
+            "total": 242,
+            "defensive": 184,
+            "offensive": 58
           },
           "turnovers": {
-            "teamTotal": 3,
-            "total": 89
+            "teamTotal": 4,
+            "total": 101
           },
           "fouls": {
             "flagrant": 0,
             "technical": 2,
-            "total": 142
+            "total": 160
           },
           "points": {
-            "fastBreak": 55,
-            "offTurnovers": 70,
-            "inPaint": 202,
-            "total": 510
+            "fastBreak": 70,
+            "offTurnovers": 80,
+            "inPaint": 236,
+            "total": 581
           },
           "fourFactors": {
-            "freeThrowRate": 30.2,
-            "offensiveReboundPct": 25.6,
+            "freeThrowRate": 28.2,
+            "offensiveReboundPct": 24,
             "turnoverRatio": 0.18,
-            "effectiveFieldGoalPct": 52.8
+            "effectiveFieldGoalPct": 52.5
           },
-          "assists": 76,
-          "blocks": 10,
-          "steals": 41,
-          "possessions": 492,
-          "rating": 103.7,
-          "trueShooting": 55.7
+          "assists": 95,
+          "blocks": 12,
+          "steals": 48,
+          "possessions": 568,
+          "rating": 102.3,
+          "trueShooting": 55.2
         }
       },
       "advanced_diffs": {
@@ -957,7 +897,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.439003",
+    "generated_at": "2026-11-30T21:14:43.352160",
     "season": 2025
   },
   {
@@ -967,15 +907,15 @@
       "away_team": "Alabama Crimson Tide",
       "date": "2026-12-03 02:15:00+00:00",
       "venue": "Watsco Center",
-      "home_rank": 17,
-      "away_rank": 15,
+      "home_rank": 20,
+      "away_rank": 24,
       "home_eff": {
-        "offensiveRating": 108.3,
-        "defensiveRating": 108.3
+        "offensiveRating": 108.0,
+        "defensiveRating": 108.0
       },
       "away_eff": {
-        "offensiveRating": 108.5,
-        "defensiveRating": 108.5
+        "offensiveRating": 107.6,
+        "defensiveRating": 107.6
       },
       "home_stats": null,
       "away_stats": null,
@@ -1003,53 +943,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.449421",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401929187,
-      "home_team": "Gonzaga Bulldogs",
-      "away_team": "Eastern Oregon Mountaineers",
-      "date": "2026-12-03 03:00:00+00:00",
-      "venue": "McCarthey Athletic Center",
-      "home_rank": 22,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 107.8,
-        "defensiveRating": 107.8
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.459905",
+    "generated_at": "2026-11-30T21:14:43.365689",
     "season": 2025
   },
   {
@@ -1059,11 +953,11 @@
       "away_team": "Washington Huskies",
       "date": "2026-12-03 03:30:00+00:00",
       "venue": "Galen Center",
-      "home_rank": 18,
+      "home_rank": 22,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 108.2,
-        "defensiveRating": 108.2
+        "offensiveRating": 107.8,
+        "defensiveRating": 107.8
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -1095,7 +989,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.471574",
+    "generated_at": "2026-11-30T21:14:43.380874",
     "season": 2025
   },
   {
@@ -1105,11 +999,11 @@
       "away_team": "Western Illinois Leathernecks",
       "date": "2026-12-03 23:00:00+00:00",
       "venue": "Simon Skjodt Assembly Hall",
-      "home_rank": 23,
+      "home_rank": 19,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 107.7,
-        "defensiveRating": 107.7
+        "offensiveRating": 108.1,
+        "defensiveRating": 108.1
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -1141,7 +1035,53 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.482130",
+    "generated_at": "2026-11-30T21:14:43.394322",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401909569,
+      "home_team": "Duke Blue Devils",
+      "away_team": "Harvard Crimson",
+      "date": "2026-12-05 00:00:00+00:00",
+      "venue": "Cameron Indoor Stadium",
+      "home_rank": 13,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 108.7,
+        "defensiveRating": 108.7
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.407825",
     "season": 2025
   },
   {
@@ -1152,14 +1092,14 @@
       "date": "2026-12-05 00:00:00+00:00",
       "venue": "United Center",
       "home_rank": 4,
-      "away_rank": 10,
+      "away_rank": 16,
       "home_eff": {
         "offensiveRating": 109.6,
         "defensiveRating": 109.6
       },
       "away_eff": {
-        "offensiveRating": 109.0,
-        "defensiveRating": 109.0
+        "offensiveRating": 108.4,
+        "defensiveRating": 108.4
       },
       "home_stats": null,
       "away_stats": null,
@@ -1187,53 +1127,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.494074",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401909569,
-      "home_team": "Duke Blue Devils",
-      "away_team": "Harvard Crimson",
-      "date": "2026-12-05 00:00:00+00:00",
-      "venue": "Cameron Indoor Stadium",
-      "home_rank": 16,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 108.4,
-        "defensiveRating": 108.4
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.504364",
+    "generated_at": "2026-11-30T21:14:43.423179",
     "season": 2025
   },
   {
@@ -1243,15 +1137,15 @@
       "away_team": "Arizona Wildcats",
       "date": "2026-12-05 17:00:00+00:00",
       "venue": "Madison Square Garden",
-      "home_rank": 13,
-      "away_rank": 8,
+      "home_rank": 15,
+      "away_rank": 6,
       "home_eff": {
-        "offensiveRating": 108.7,
-        "defensiveRating": 108.7
+        "offensiveRating": 108.5,
+        "defensiveRating": 108.5
       },
       "away_eff": {
-        "offensiveRating": 109.2,
-        "defensiveRating": 109.2
+        "offensiveRating": 109.4,
+        "defensiveRating": 109.4
       },
       "home_stats": null,
       "away_stats": null,
@@ -1279,53 +1173,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.514829",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401909754,
-      "home_team": "Baylor Bears",
-      "away_team": "Memphis Tigers",
-      "date": "2026-12-05 17:00:00+00:00",
-      "venue": "Foster Pavilion",
-      "home_rank": 99,
-      "away_rank": 24,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 107.6,
-        "defensiveRating": 107.6
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 8.150000000000002,
-        "kenpom_ortg_diff": 15.0,
-        "kenpom_drtg_diff": 6.799999999999997,
-        "kenpom_adjt_diff": -1.0,
-        "kenpom_luck_diff": -0.002999999999999999,
-        "kenpom_sos_diff": 3.08,
-        "bart_oe_diff": 1.3919634841025896,
-        "bart_de_diff": -7.464806430910286,
-        "net_rank_diff": -85.0,
-        "net_winpct_diff": 0.0776209677419355,
-        "net_q1wins_diff": 4,
-        "net_q1pct_diff": 0.25
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.528554",
+    "generated_at": "2026-11-30T21:14:43.436719",
     "season": 2025
   },
   {
@@ -1336,14 +1184,14 @@
       "date": "2026-12-05 17:00:00+00:00",
       "venue": "Little Caesars Arena",
       "home_rank": 99,
-      "away_rank": 25,
+      "away_rank": 7,
       "home_eff": {
         "offensiveRating": 114,
         "defensiveRating": 110.7
       },
       "away_eff": {
-        "offensiveRating": 107.5,
-        "defensiveRating": 107.5
+        "offensiveRating": 109.3,
+        "defensiveRating": 109.3
       },
       "home_stats": {
         "season": 2027,
@@ -1490,7 +1338,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.540327",
+    "generated_at": "2026-11-30T21:14:43.451917",
     "season": 2025
   },
   {
@@ -1500,144 +1348,6 @@
       "away_team": "Nebraska Cornhuskers",
       "date": "2026-12-05 18:00:00+00:00",
       "venue": "CHI Health Center Omaha",
-      "home_rank": 99,
-      "away_rank": 21,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 107.9,
-        "defensiveRating": 107.9
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.550832",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401921812,
-      "home_team": "LSU Tigers",
-      "away_team": "Hofstra Pride",
-      "date": "2026-12-05 19:00:00+00:00",
-      "venue": "Pete Maravich Assembly Center",
-      "home_rank": 20,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 108.0,
-        "defensiveRating": 108.0
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.561172",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401925758,
-      "home_team": "Michigan State Spartans",
-      "away_team": "Drake Bulldogs",
-      "date": "2026-12-05 19:30:00+00:00",
-      "venue": "Breslin Center",
-      "home_rank": 11,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 108.9,
-        "defensiveRating": 108.9
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": -188.0,
-        "net_winpct_diff": 0.40625,
-        "net_q1wins_diff": 10,
-        "net_q1pct_diff": 0.625
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.571885",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401921880,
-      "home_team": "Oregon Ducks",
-      "away_team": "USC Trojans",
-      "date": "2026-12-05 21:00:00+00:00",
-      "venue": "Matthew Knight Arena",
       "home_rank": 99,
       "away_rank": 18,
       "home_eff": {
@@ -1651,18 +1361,18 @@
       "home_stats": null,
       "away_stats": null,
       "advanced_diffs": {
-        "kenpom_netrtg_diff": -6.26,
-        "kenpom_ortg_diff": -1.7999999999999972,
-        "kenpom_drtg_diff": 4.5,
-        "kenpom_adjt_diff": -4.099999999999994,
-        "kenpom_luck_diff": -0.16299999999999998,
-        "kenpom_sos_diff": 2.29,
-        "bart_oe_diff": 1.5200694953740879,
-        "bart_de_diff": 6.341905291857273,
-        "net_rank_diff": 30.0,
-        "net_winpct_diff": -0.1733870967741935,
-        "net_q1wins_diff": 0,
-        "net_q1pct_diff": -0.02840909090909091
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
       }
     },
     "predictions": {
@@ -1674,62 +1384,16 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.583724",
+    "generated_at": "2026-11-30T21:14:43.465410",
     "season": 2025
   },
   {
     "game_info": {
-      "game_id": 401920738,
-      "home_team": "BYU Cougars",
-      "away_team": "Northwestern Wildcats",
-      "date": "2026-12-05 21:00:00+00:00",
-      "venue": "Delta Center",
-      "home_rank": 19,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 108.1,
-        "defensiveRating": 108.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 13.459999999999999,
-        "kenpom_ortg_diff": 5.799999999999997,
-        "kenpom_drtg_diff": -7.700000000000003,
-        "kenpom_adjt_diff": 4.799999999999997,
-        "kenpom_luck_diff": 0.18000000000000002,
-        "kenpom_sos_diff": -1.3099999999999996,
-        "bart_oe_diff": 10.260742149652813,
-        "bart_de_diff": -2.8253431757416223,
-        "net_rank_diff": -42.0,
-        "net_winpct_diff": 0.23529411764705888,
-        "net_q1wins_diff": 5,
-        "net_q1pct_diff": 0.2784313725490196
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.595640",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401921724,
-      "home_team": "Miami Hurricanes",
-      "away_team": "Stetson Hatters",
-      "date": "2026-12-05 22:00:00+00:00",
-      "venue": "Watsco Center",
+      "game_id": 401921812,
+      "home_team": "LSU Tigers",
+      "away_team": "Hofstra Pride",
+      "date": "2026-12-05 19:00:00+00:00",
+      "venue": "Pete Maravich Assembly Center",
       "home_rank": 17,
       "away_rank": 99,
       "home_eff": {
@@ -1766,7 +1430,237 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.604326",
+    "generated_at": "2026-11-30T21:14:43.478842",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401925758,
+      "home_team": "Michigan State Spartans",
+      "away_team": "Drake Bulldogs",
+      "date": "2026-12-05 19:30:00+00:00",
+      "venue": "Breslin Center",
+      "home_rank": 8,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 109.2,
+        "defensiveRating": 109.2
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": -188.0,
+        "net_winpct_diff": 0.40625,
+        "net_q1wins_diff": 10,
+        "net_q1pct_diff": 0.625
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.492736",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401909711,
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "Tarleton State Texans",
+      "date": "2026-12-05 20:00:00+00:00",
+      "venue": "Petersen Events Center",
+      "home_rank": 25,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 107.5,
+        "defensiveRating": 107.5
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.506184",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401920738,
+      "home_team": "BYU Cougars",
+      "away_team": "Northwestern Wildcats",
+      "date": "2026-12-05 21:00:00+00:00",
+      "venue": "Delta Center",
+      "home_rank": 21,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 107.9,
+        "defensiveRating": 107.9
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 13.459999999999999,
+        "kenpom_ortg_diff": 5.799999999999997,
+        "kenpom_drtg_diff": -7.700000000000003,
+        "kenpom_adjt_diff": 4.799999999999997,
+        "kenpom_luck_diff": 0.18000000000000002,
+        "kenpom_sos_diff": -1.3099999999999996,
+        "bart_oe_diff": 10.260742149652813,
+        "bart_de_diff": -2.8253431757416223,
+        "net_rank_diff": -42.0,
+        "net_winpct_diff": 0.23529411764705888,
+        "net_q1wins_diff": 5,
+        "net_q1pct_diff": 0.2784313725490196
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.521368",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401921880,
+      "home_team": "Oregon Ducks",
+      "away_team": "USC Trojans",
+      "date": "2026-12-05 21:00:00+00:00",
+      "venue": "Matthew Knight Arena",
+      "home_rank": 99,
+      "away_rank": 22,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 107.8,
+        "defensiveRating": 107.8
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -6.26,
+        "kenpom_ortg_diff": -1.7999999999999972,
+        "kenpom_drtg_diff": 4.5,
+        "kenpom_adjt_diff": -4.099999999999994,
+        "kenpom_luck_diff": -0.16299999999999998,
+        "kenpom_sos_diff": 2.29,
+        "bart_oe_diff": 1.5200694953740879,
+        "bart_de_diff": 6.341905291857273,
+        "net_rank_diff": 30.0,
+        "net_winpct_diff": -0.1733870967741935,
+        "net_q1wins_diff": 0,
+        "net_q1pct_diff": -0.02840909090909091
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.536765",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401921724,
+      "home_team": "Miami Hurricanes",
+      "away_team": "Stetson Hatters",
+      "date": "2026-12-05 22:00:00+00:00",
+      "venue": "Watsco Center",
+      "home_rank": 20,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 108.0,
+        "defensiveRating": 108.0
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.548207",
     "season": 2025
   },
   {
@@ -1812,7 +1706,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.614699",
+    "generated_at": "2026-11-30T21:14:43.561550",
     "season": 2025
   },
   {
@@ -1822,15 +1716,15 @@
       "away_team": "Gonzaga Bulldogs",
       "date": "2026-12-06 04:30:00+00:00",
       "venue": "Honda Center",
-      "home_rank": 6,
-      "away_rank": 22,
+      "home_rank": 14,
+      "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 109.4,
-        "defensiveRating": 109.4
+        "offensiveRating": 108.6,
+        "defensiveRating": 108.6
       },
       "away_eff": {
-        "offensiveRating": 107.8,
-        "defensiveRating": 107.8
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
       },
       "home_stats": null,
       "away_stats": null,
@@ -1858,7 +1752,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.626570",
+    "generated_at": "2026-11-30T21:14:43.576883",
     "season": 2025
   },
   {
@@ -1904,7 +1798,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.637068",
+    "generated_at": "2026-11-30T21:14:43.590343",
     "season": 2025
   },
   {
@@ -1915,14 +1809,14 @@
       "date": "2026-12-06 22:00:00+00:00",
       "venue": "T-Mobile Center",
       "home_rank": 99,
-      "away_rank": 12,
+      "away_rank": 10,
       "home_eff": {
         "offensiveRating": 100.1,
         "defensiveRating": 100.1
       },
       "away_eff": {
-        "offensiveRating": 108.8,
-        "defensiveRating": 108.8
+        "offensiveRating": 109.0,
+        "defensiveRating": 109.0
       },
       "home_stats": null,
       "away_stats": null,
@@ -1950,7 +1844,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.648831",
+    "generated_at": "2026-11-30T21:14:43.605392",
     "season": 2025
   },
   {
@@ -1960,11 +1854,11 @@
       "away_team": "NC State Wolfpack",
       "date": "2026-12-07 00:00:00+00:00",
       "venue": "Bridgestone Arena",
-      "home_rank": 9,
+      "home_rank": 11,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 109.1,
-        "defensiveRating": 109.1
+        "offensiveRating": 108.9,
+        "defensiveRating": 108.9
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -1996,7 +1890,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.660748",
+    "generated_at": "2026-11-30T21:14:43.621700",
     "season": 2025
   },
   {
@@ -2007,14 +1901,14 @@
       "date": "2026-12-07 01:00:00+00:00",
       "venue": "Haas Pavilion",
       "home_rank": 99,
-      "away_rank": 14,
+      "away_rank": 12,
       "home_eff": {
         "offensiveRating": 100.1,
         "defensiveRating": 100.1
       },
       "away_eff": {
-        "offensiveRating": 108.6,
-        "defensiveRating": 108.6
+        "offensiveRating": 108.8,
+        "defensiveRating": 108.8
       },
       "home_stats": null,
       "away_stats": null,
@@ -2042,7 +1936,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.671216",
+    "generated_at": "2026-11-30T21:14:43.635223",
     "season": 2025
   },
   {
@@ -2053,14 +1947,14 @@
       "date": "2026-12-08 00:00:00+00:00",
       "venue": "Carver-Hawkeye Arena",
       "home_rank": 99,
-      "away_rank": 23,
+      "away_rank": 19,
       "home_eff": {
         "offensiveRating": 100.1,
         "defensiveRating": 100.1
       },
       "away_eff": {
-        "offensiveRating": 107.7,
-        "defensiveRating": 107.7
+        "offensiveRating": 108.1,
+        "defensiveRating": 108.1
       },
       "home_stats": null,
       "away_stats": null,
@@ -2088,7 +1982,53 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.681619",
+    "generated_at": "2026-11-30T21:14:43.648653",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401918458,
+      "home_team": "Ole Miss Rebels",
+      "away_team": "William & Mary Tribe",
+      "date": "2026-12-08 01:00:00+00:00",
+      "venue": "The Sandy and John Black Pavilion at Ole Miss",
+      "home_rank": 23,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 107.7,
+        "defensiveRating": 107.7
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.660639",
     "season": 2025
   },
   {
@@ -2099,14 +2039,14 @@
       "date": "2026-12-08 23:30:00+00:00",
       "venue": "Madison Square Garden",
       "home_rank": 1,
-      "away_rank": 15,
+      "away_rank": 24,
       "home_eff": {
         "offensiveRating": 109.9,
         "defensiveRating": 109.9
       },
       "away_eff": {
-        "offensiveRating": 108.5,
-        "defensiveRating": 108.5
+        "offensiveRating": 107.6,
+        "defensiveRating": 107.6
       },
       "home_stats": null,
       "away_stats": null,
@@ -2134,7 +2074,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.693498",
+    "generated_at": "2026-11-30T21:14:43.675740",
     "season": 2025
   },
   {
@@ -2144,11 +2084,11 @@
       "away_team": "Wagner Seahawks",
       "date": "2026-12-08 23:30:00+00:00",
       "venue": "Carnesecca Arena",
-      "home_rank": 13,
+      "home_rank": 15,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 108.7,
-        "defensiveRating": 108.7
+        "offensiveRating": 108.5,
+        "defensiveRating": 108.5
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -2180,53 +2120,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.704015",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401920688,
-      "home_team": "UConn Huskies",
-      "away_team": "Mississippi Valley State Delta Devils",
-      "date": "2026-12-09 00:00:00+00:00",
-      "venue": "M&T Bank Center at Gampel Pavilion",
-      "home_rank": 10,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 109.0,
-        "defensiveRating": 109.0
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.714533",
+    "generated_at": "2026-11-30T21:14:43.689131",
     "season": 2025
   },
   {
@@ -2272,7 +2166,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.726389",
+    "generated_at": "2026-11-30T21:14:43.704254",
     "season": 2025
   },
   {
@@ -2318,7 +2212,53 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.737235",
+    "generated_at": "2026-11-30T21:14:43.718177",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401920688,
+      "home_team": "UConn Huskies",
+      "away_team": "Mississippi Valley State Delta Devils",
+      "date": "2026-12-09 00:00:00+00:00",
+      "venue": "M&T Bank Center at Gampel Pavilion",
+      "home_rank": 16,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 108.4,
+        "defensiveRating": 108.4
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.731576",
     "season": 2025
   },
   {
@@ -2328,11 +2268,11 @@
       "away_team": "Omaha Mavericks",
       "date": "2026-12-09 00:30:00+00:00",
       "venue": "United Supermarkets Arena",
-      "home_rank": 5,
+      "home_rank": 9,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 109.5,
-        "defensiveRating": 109.5
+        "offensiveRating": 109.1,
+        "defensiveRating": 109.1
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -2364,7 +2304,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.749099",
+    "generated_at": "2026-11-30T21:14:43.746625",
     "season": 2025
   },
   {
@@ -2374,11 +2314,11 @@
       "away_team": "Jackson State Tigers",
       "date": "2026-12-09 01:00:00+00:00",
       "venue": "Moody Center",
-      "home_rank": 7,
+      "home_rank": 5,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 109.3,
-        "defensiveRating": 109.3
+        "offensiveRating": 109.5,
+        "defensiveRating": 109.5
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -2410,7 +2350,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.759894",
+    "generated_at": "2026-11-30T21:14:43.760391",
     "season": 2025
   },
   {
@@ -2420,98 +2360,6 @@
       "away_team": "Nebraska Cornhuskers",
       "date": "2026-12-09 01:00:00+00:00",
       "venue": "Bryce Jordan Center",
-      "home_rank": 99,
-      "away_rank": 21,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 107.9,
-        "defensiveRating": 107.9
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.770610",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401906786,
-      "home_team": "Duke Blue Devils",
-      "away_team": "Georgia Bulldogs",
-      "date": "2026-12-09 02:00:00+00:00",
-      "venue": "Madison Square Garden",
-      "home_rank": 16,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 108.4,
-        "defensiveRating": 108.4
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 11.870000000000001,
-        "kenpom_ortg_diff": 3.799999999999997,
-        "kenpom_drtg_diff": -8.0,
-        "kenpom_adjt_diff": -7.0,
-        "kenpom_luck_diff": 0.053,
-        "kenpom_sos_diff": 8.36,
-        "bart_oe_diff": 0.28506029645464537,
-        "bart_de_diff": -8.907157394414739,
-        "net_rank_diff": -32.0,
-        "net_winpct_diff": 0.2536764705882353,
-        "net_q1wins_diff": 11,
-        "net_q1pct_diff": 0.4331983805668016
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.782504",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401917563,
-      "home_team": "San Diego Toreros",
-      "away_team": "USC Trojans",
-      "date": "2026-12-09 02:30:00+00:00",
-      "venue": "Jenny Craig Pavilion",
       "home_rank": 99,
       "away_rank": 18,
       "home_eff": {
@@ -2548,7 +2396,145 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.792960",
+    "generated_at": "2026-11-30T21:14:43.773736",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401906786,
+      "home_team": "Duke Blue Devils",
+      "away_team": "Georgia Bulldogs",
+      "date": "2026-12-09 02:00:00+00:00",
+      "venue": "Madison Square Garden",
+      "home_rank": 13,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 108.7,
+        "defensiveRating": 108.7
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 11.870000000000001,
+        "kenpom_ortg_diff": 3.799999999999997,
+        "kenpom_drtg_diff": -8.0,
+        "kenpom_adjt_diff": -7.0,
+        "kenpom_luck_diff": 0.053,
+        "kenpom_sos_diff": 8.36,
+        "bart_oe_diff": 0.28506029645464537,
+        "bart_de_diff": -8.907157394414739,
+        "net_rank_diff": -32.0,
+        "net_winpct_diff": 0.2536764705882353,
+        "net_q1wins_diff": 11,
+        "net_q1pct_diff": 0.4331983805668016
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.788979",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401917563,
+      "home_team": "San Diego Toreros",
+      "away_team": "USC Trojans",
+      "date": "2026-12-09 02:30:00+00:00",
+      "venue": "Jenny Craig Pavilion",
+      "home_rank": 99,
+      "away_rank": 22,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 107.8,
+        "defensiveRating": 107.8
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.802350",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401909712,
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "West Virginia Mountaineers",
+      "date": "2026-12-09 23:00:00+00:00",
+      "venue": "PPG Paints Arena",
+      "home_rank": 25,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 107.5,
+        "defensiveRating": 107.5
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -6.5200000000000005,
+        "kenpom_ortg_diff": -0.10000000000000853,
+        "kenpom_drtg_diff": 6.400000000000006,
+        "kenpom_adjt_diff": 1.6000000000000085,
+        "kenpom_luck_diff": -0.094,
+        "kenpom_sos_diff": 4.31,
+        "bart_oe_diff": -3.399465693039616,
+        "bart_de_diff": 1.7030125814670924,
+        "net_rank_diff": 45.0,
+        "net_winpct_diff": -0.16856060606060608,
+        "net_q1wins_diff": -3,
+        "net_q1pct_diff": -0.1904761904761905
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:43.817410",
     "season": 2025
   },
   {
@@ -2559,14 +2545,14 @@
       "date": "2026-12-10 01:30:00+00:00",
       "venue": "XFINITY Center",
       "home_rank": 99,
-      "away_rank": 11,
+      "away_rank": 8,
       "home_eff": {
         "offensiveRating": 100.1,
         "defensiveRating": 100.1
       },
       "away_eff": {
-        "offensiveRating": 108.9,
-        "defensiveRating": 108.9
+        "offensiveRating": 109.2,
+        "defensiveRating": 109.2
       },
       "home_stats": null,
       "away_stats": null,
@@ -2594,53 +2580,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.803804",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401929188,
-      "home_team": "Gonzaga Bulldogs",
-      "away_team": "Incarnate Word Cardinals",
-      "date": "2026-12-10 02:00:00+00:00",
-      "venue": "McCarthey Athletic Center",
-      "home_rank": 22,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 107.8,
-        "defensiveRating": 107.8
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 36.57,
-        "kenpom_ortg_diff": 18.599999999999994,
-        "kenpom_drtg_diff": -17.900000000000006,
-        "kenpom_adjt_diff": 4.099999999999994,
-        "kenpom_luck_diff": 0.104,
-        "kenpom_sos_diff": 5.010000000000001,
-        "bart_oe_diff": 28.19114560093172,
-        "bart_de_diff": -15.09541158375714,
-        "net_rank_diff": -275.0,
-        "net_winpct_diff": 0.5876623376623376,
-        "net_q1wins_diff": 7,
-        "net_q1pct_diff": 0.7777777777777778
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.815828",
+    "generated_at": "2026-11-30T21:14:43.831308",
     "season": 2025
   },
   {
@@ -2650,11 +2590,11 @@
       "away_team": "Utah State Aggies",
       "date": "2026-12-10 03:00:00+00:00",
       "venue": "Marriott Center",
-      "home_rank": 19,
+      "home_rank": 21,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 108.1,
-        "defensiveRating": 108.1
+        "offensiveRating": 107.9,
+        "defensiveRating": 107.9
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -2686,7 +2626,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.827074",
+    "generated_at": "2026-11-30T21:14:43.845750",
     "season": 2025
   },
   {
@@ -2732,7 +2672,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.839117",
+    "generated_at": "2026-11-30T21:14:43.860906",
     "season": 2025
   },
   {
@@ -2778,7 +2718,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.847775",
+    "generated_at": "2026-11-30T21:14:43.872335",
     "season": 2025
   },
   {
@@ -2824,7 +2764,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.858138",
+    "generated_at": "2026-11-30T21:14:43.885748",
     "season": 2025
   },
   {
@@ -2870,7 +2810,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.866841",
+    "generated_at": "2026-11-30T21:14:43.897165",
     "season": 2025
   },
   {
@@ -2916,7 +2856,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.876446",
+    "generated_at": "2026-11-30T21:14:43.909738",
     "season": 2025
   },
   {
@@ -2962,7 +2902,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.885167",
+    "generated_at": "2026-11-30T21:14:43.921128",
     "season": 2025
   },
   {
@@ -3008,7 +2948,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.895728",
+    "generated_at": "2026-11-30T21:14:43.934567",
     "season": 2025
   },
   {
@@ -3054,7 +2994,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.904466",
+    "generated_at": "2026-11-30T21:14:43.945883",
     "season": 2025
   },
   {
@@ -3100,7 +3040,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.916381",
+    "generated_at": "2026-11-30T21:14:43.960988",
     "season": 2025
   },
   {
@@ -3146,7 +3086,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.925559",
+    "generated_at": "2026-11-30T21:14:43.973028",
     "season": 2025
   },
   {
@@ -3192,7 +3132,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.935943",
+    "generated_at": "2026-11-30T21:14:43.986213",
     "season": 2025
   },
   {
@@ -3238,145 +3178,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.944353",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401920852,
-      "home_team": "St. Thomas Tommies",
-      "away_team": "UNC Asheville Bulldogs",
-      "date": "2026-12-11 01:00:00+00:00",
-      "venue": "Lee & Penny Anderson Arena",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.954975",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401927394,
-      "home_team": "Howard Bison",
-      "away_team": "Loyola Chicago Ramblers",
-      "date": "2026-12-11 01:00:00+00:00",
-      "venue": "Burr Gymnasium",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.963462",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401927868,
-      "home_team": "Northern Arizona Lumberjacks",
-      "away_team": "Nelson American Indian Warriors",
-      "date": "2026-12-11 01:00:00+00:00",
-      "venue": "Rolle Activity Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.972094",
+    "generated_at": "2026-11-30T21:14:43.997568",
     "season": 2025
   },
   {
@@ -3422,7 +3224,145 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.982585",
+    "generated_at": "2026-11-30T21:14:44.010994",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401920852,
+      "home_team": "St. Thomas Tommies",
+      "away_team": "UNC Asheville Bulldogs",
+      "date": "2026-12-11 01:00:00+00:00",
+      "venue": "Lee & Penny Anderson Arena",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:44.024423",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401927868,
+      "home_team": "Northern Arizona Lumberjacks",
+      "away_team": "Nelson American Indian Warriors",
+      "date": "2026-12-11 01:00:00+00:00",
+      "venue": "Rolle Activity Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:44.035860",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401927394,
+      "home_team": "Howard Bison",
+      "away_team": "Loyola Chicago Ramblers",
+      "date": "2026-12-11 01:00:00+00:00",
+      "venue": "Burr Gymnasium",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:44.047397",
     "season": 2025
   },
   {
@@ -3468,7 +3408,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:33.993236",
+    "generated_at": "2026-11-30T21:14:44.060883",
     "season": 2025
   },
   {
@@ -3514,7 +3454,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.003710",
+    "generated_at": "2026-11-30T21:14:44.074472",
     "season": 2025
   },
   {
@@ -3560,7 +3500,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.012352",
+    "generated_at": "2026-11-30T21:14:44.085897",
     "season": 2025
   },
   {
@@ -3571,14 +3511,14 @@
       "date": "2026-12-12 01:00:00+00:00",
       "venue": "Mackey Arena",
       "home_rank": 99,
-      "away_rank": 9,
+      "away_rank": 11,
       "home_eff": {
         "offensiveRating": 100.1,
         "defensiveRating": 100.1
       },
       "away_eff": {
-        "offensiveRating": 109.1,
-        "defensiveRating": 109.1
+        "offensiveRating": 108.9,
+        "defensiveRating": 108.9
       },
       "home_stats": null,
       "away_stats": null,
@@ -3606,99 +3546,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.024311",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401911402,
-      "home_team": "Memphis Tigers",
-      "away_team": "Grand Canyon Lopes",
-      "date": "2026-12-12 01:00:00+00:00",
-      "venue": "FedExForum",
-      "home_rank": 24,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 107.6,
-        "defensiveRating": 107.6
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.034652",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401916293,
-      "home_team": "Indiana Hoosiers",
-      "away_team": "UCF Knights",
-      "date": "2026-12-12 17:00:00+00:00",
-      "venue": "Simon Skjodt Assembly Hall",
-      "home_rank": 23,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 107.7,
-        "defensiveRating": 107.7
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 3.5700000000000003,
-        "kenpom_ortg_diff": 1.8999999999999915,
-        "kenpom_drtg_diff": -1.7999999999999972,
-        "kenpom_adjt_diff": -2.0,
-        "kenpom_luck_diff": -0.161,
-        "kenpom_sos_diff": -0.96,
-        "bart_oe_diff": 5.149738150706369,
-        "bart_de_diff": -4.133397493705445,
-        "net_rank_diff": -10.0,
-        "net_winpct_diff": -0.09375,
-        "net_q1wins_diff": -2,
-        "net_q1pct_diff": -0.15384615384615385
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.046533",
+    "generated_at": "2026-11-30T21:14:44.101023",
     "season": 2025
   },
   {
@@ -3744,21 +3592,67 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.058455",
+    "generated_at": "2026-11-30T21:14:44.116044",
     "season": 2025
   },
   {
     "game_info": {
-      "game_id": 401917908,
-      "home_team": "Vanderbilt Commodores",
-      "away_team": "West Georgia Wolves",
-      "date": "2026-12-12 19:00:00+00:00",
-      "venue": "Memorial Gymnasium (TN)",
-      "home_rank": 14,
+      "game_id": 401916293,
+      "home_team": "Indiana Hoosiers",
+      "away_team": "UCF Knights",
+      "date": "2026-12-12 17:00:00+00:00",
+      "venue": "Simon Skjodt Assembly Hall",
+      "home_rank": 19,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 108.6,
-        "defensiveRating": 108.6
+        "offensiveRating": 108.1,
+        "defensiveRating": 108.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 3.5700000000000003,
+        "kenpom_ortg_diff": 1.8999999999999915,
+        "kenpom_drtg_diff": -1.7999999999999972,
+        "kenpom_adjt_diff": -2.0,
+        "kenpom_luck_diff": -0.161,
+        "kenpom_sos_diff": -0.96,
+        "bart_oe_diff": 5.149738150706369,
+        "bart_de_diff": -4.133397493705445,
+        "net_rank_diff": -10.0,
+        "net_winpct_diff": -0.09375,
+        "net_q1wins_diff": -2,
+        "net_q1pct_diff": -0.15384615384615385
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:44.131210",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401917986,
+      "home_team": "Ole Miss Rebels",
+      "away_team": "UL Monroe Warhawks",
+      "date": "2026-12-12 19:00:00+00:00",
+      "venue": "Landers Center",
+      "home_rank": 23,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 107.7,
+        "defensiveRating": 107.7
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -3790,7 +3684,53 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.068789",
+    "generated_at": "2026-11-30T21:14:44.143235",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401917908,
+      "home_team": "Vanderbilt Commodores",
+      "away_team": "West Georgia Wolves",
+      "date": "2026-12-12 19:00:00+00:00",
+      "venue": "Memorial Gymnasium (TN)",
+      "home_rank": 12,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 108.8,
+        "defensiveRating": 108.8
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:44.156637",
     "season": 2025
   },
   {
@@ -3836,7 +3776,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.079131",
+    "generated_at": "2026-11-30T21:14:44.170051",
     "season": 2025
   },
   {
@@ -3846,52 +3786,6 @@
       "away_team": "Merrimack Warriors",
       "date": "2026-12-12 19:00:00+00:00",
       "venue": "Breslin Center",
-      "home_rank": 11,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 108.9,
-        "defensiveRating": 108.9
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.088253",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401909746,
-      "home_team": "Arizona Wildcats",
-      "away_team": "Tennessee Tech Golden Eagles",
-      "date": "2026-12-12 19:30:00+00:00",
-      "venue": "McKale Center at ALKEME Arena",
       "home_rank": 8,
       "away_rank": 99,
       "home_eff": {
@@ -3928,25 +3822,25 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.098596",
+    "generated_at": "2026-11-30T21:14:44.182064",
     "season": 2025
   },
   {
     "game_info": {
-      "game_id": 401906765,
-      "home_team": "Alabama Crimson Tide",
-      "away_team": "St. John's Red Storm",
-      "date": "2026-12-12 20:30:00+00:00",
-      "venue": "Legacy Arena at BJCC",
-      "home_rank": 15,
-      "away_rank": 13,
+      "game_id": 401909746,
+      "home_team": "Arizona Wildcats",
+      "away_team": "Tennessee Tech Golden Eagles",
+      "date": "2026-12-12 19:30:00+00:00",
+      "venue": "McKale Center at ALKEME Arena",
+      "home_rank": 6,
+      "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 108.5,
-        "defensiveRating": 108.5
+        "offensiveRating": 109.4,
+        "defensiveRating": 109.4
       },
       "away_eff": {
-        "offensiveRating": 108.7,
-        "defensiveRating": 108.7
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
       },
       "home_stats": null,
       "away_stats": null,
@@ -3974,7 +3868,53 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.109199",
+    "generated_at": "2026-11-30T21:14:44.204747",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401906765,
+      "home_team": "Alabama Crimson Tide",
+      "away_team": "St. John's Red Storm",
+      "date": "2026-12-12 20:30:00+00:00",
+      "venue": "Legacy Arena at BJCC",
+      "home_rank": 24,
+      "away_rank": 15,
+      "home_eff": {
+        "offensiveRating": 107.6,
+        "defensiveRating": 107.6
+      },
+      "away_eff": {
+        "offensiveRating": 108.5,
+        "defensiveRating": 108.5
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:44.218506",
     "season": 2025
   },
   {
@@ -3985,14 +3925,14 @@
       "date": "2026-12-12 21:00:00+00:00",
       "venue": "Rupp Arena",
       "home_rank": 99,
-      "away_rank": 25,
+      "away_rank": 7,
       "home_eff": {
         "offensiveRating": 100.1,
         "defensiveRating": 100.1
       },
       "away_eff": {
-        "offensiveRating": 107.5,
-        "defensiveRating": 107.5
+        "offensiveRating": 109.3,
+        "defensiveRating": 109.3
       },
       "home_stats": null,
       "away_stats": null,
@@ -4020,7 +3960,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.121016",
+    "generated_at": "2026-11-30T21:14:44.233613",
     "season": 2025
   },
   {
@@ -4030,11 +3970,11 @@
       "away_team": "Cal State Fullerton Titans",
       "date": "2026-12-12 21:30:00+00:00",
       "venue": "Marriott Center",
-      "home_rank": 19,
+      "home_rank": 21,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 108.1,
-        "defensiveRating": 108.1
+        "offensiveRating": 107.9,
+        "defensiveRating": 107.9
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -4066,7 +4006,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.131447",
+    "generated_at": "2026-11-30T21:14:44.247054",
     "season": 2025
   },
   {
@@ -4076,15 +4016,15 @@
       "away_team": "Miami Hurricanes",
       "date": "2026-12-12 22:30:00+00:00",
       "venue": "Toyota Center (Houston)",
-      "home_rank": 7,
-      "away_rank": 17,
+      "home_rank": 5,
+      "away_rank": 20,
       "home_eff": {
-        "offensiveRating": 109.3,
-        "defensiveRating": 109.3
+        "offensiveRating": 109.5,
+        "defensiveRating": 109.5
       },
       "away_eff": {
-        "offensiveRating": 108.3,
-        "defensiveRating": 108.3
+        "offensiveRating": 108.0,
+        "defensiveRating": 108.0
       },
       "home_stats": null,
       "away_stats": null,
@@ -4112,7 +4052,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.141952",
+    "generated_at": "2026-11-30T21:14:44.260485",
     "season": 2025
   },
   {
@@ -4122,11 +4062,11 @@
       "away_team": "Missouri Tigers",
       "date": "2026-12-13 00:00:00+00:00",
       "venue": "T-Mobile Center",
-      "home_rank": 21,
+      "home_rank": 18,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 107.9,
-        "defensiveRating": 107.9
+        "offensiveRating": 108.2,
+        "defensiveRating": 108.2
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -4158,7 +4098,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.153863",
+    "generated_at": "2026-11-30T21:14:44.275754",
     "season": 2025
   },
   {
@@ -4168,15 +4108,15 @@
       "away_team": "Kansas Jayhawks",
       "date": "2026-12-13 01:00:00+00:00",
       "venue": "M&T Bank Center at Gampel Pavilion",
-      "home_rank": 10,
-      "away_rank": 12,
+      "home_rank": 16,
+      "away_rank": 10,
       "home_eff": {
-        "offensiveRating": 109.0,
-        "defensiveRating": 109.0
+        "offensiveRating": 108.4,
+        "defensiveRating": 108.4
       },
       "away_eff": {
-        "offensiveRating": 108.8,
-        "defensiveRating": 108.8
+        "offensiveRating": 109.0,
+        "defensiveRating": 109.0
       },
       "home_stats": null,
       "away_stats": null,
@@ -4204,25 +4144,25 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.165711",
+    "generated_at": "2026-11-30T21:14:44.291155",
     "season": 2025
   },
   {
     "game_info": {
-      "game_id": 401909498,
-      "home_team": "Creighton Bluejays",
-      "away_team": "Gonzaga Bulldogs",
-      "date": "2026-12-13 03:00:00+00:00",
-      "venue": "CHI Health Center Omaha",
-      "home_rank": 99,
-      "away_rank": 22,
+      "game_id": 401920432,
+      "home_team": "Virginia Cavaliers",
+      "away_team": "Western Carolina Catamounts",
+      "date": "2026-12-13 17:00:00+00:00",
+      "venue": "John Paul Jones Arena",
+      "home_rank": 2,
+      "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
+        "offensiveRating": 109.8,
+        "defensiveRating": 109.8
       },
       "away_eff": {
-        "offensiveRating": 107.8,
-        "defensiveRating": 107.8
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
       },
       "home_stats": null,
       "away_stats": null,
@@ -4250,7 +4190,145 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-11-29T16:55:34.176155",
+    "generated_at": "2026-11-30T21:14:44.304635",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401921136,
+      "home_team": "Texas Tech Red Raiders",
+      "away_team": "USC Trojans",
+      "date": "2026-12-13 19:00:00+00:00",
+      "venue": "Ariat Arena",
+      "home_rank": 9,
+      "away_rank": 22,
+      "home_eff": {
+        "offensiveRating": 109.1,
+        "defensiveRating": 109.1
+      },
+      "away_eff": {
+        "offensiveRating": 107.8,
+        "defensiveRating": 107.8
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 9.97,
+        "kenpom_ortg_diff": 8.100000000000009,
+        "kenpom_drtg_diff": -1.9000000000000057,
+        "kenpom_adjt_diff": -2.5,
+        "kenpom_luck_diff": -0.05299999999999999,
+        "kenpom_sos_diff": 3.8,
+        "bart_oe_diff": 2.72872341317958,
+        "bart_de_diff": -1.0582213871038562,
+        "net_rank_diff": -60.0,
+        "net_winpct_diff": 0.1391129032258065,
+        "net_q1wins_diff": 6,
+        "net_q1pct_diff": 0.34659090909090906
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:44.319629",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401921705,
+      "home_team": "Houston Cougars",
+      "away_team": "LSU Tigers",
+      "date": "2026-12-13 20:30:00+00:00",
+      "venue": "Toyota Center (Houston)",
+      "home_rank": 1,
+      "away_rank": 17,
+      "home_eff": {
+        "offensiveRating": 109.9,
+        "defensiveRating": 109.9
+      },
+      "away_eff": {
+        "offensiveRating": 108.3,
+        "defensiveRating": 108.3
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 14.080000000000002,
+        "kenpom_ortg_diff": 2.5999999999999943,
+        "kenpom_drtg_diff": -11.400000000000006,
+        "kenpom_adjt_diff": -3.6999999999999957,
+        "kenpom_luck_diff": 0.087,
+        "kenpom_sos_diff": 1.9100000000000001,
+        "bart_oe_diff": 6.952309795910239,
+        "bart_de_diff": -4.874346898520898,
+        "net_rank_diff": -72.0,
+        "net_winpct_diff": 0.35477941176470584,
+        "net_q1wins_diff": 9,
+        "net_q1pct_diff": 0.5480769230769231
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:44.335051",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401921890,
+      "home_team": "Washington Huskies",
+      "away_team": "UCLA Bruins",
+      "date": "2026-12-14 01:00:00+00:00",
+      "venue": "Alaska Airlines Arena",
+      "home_rank": 99,
+      "away_rank": 14,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 108.6,
+        "defensiveRating": 108.6
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -2.4399999999999977,
+        "kenpom_ortg_diff": -2.0,
+        "kenpom_drtg_diff": 0.4000000000000057,
+        "kenpom_adjt_diff": 2.5999999999999943,
+        "kenpom_luck_diff": -0.072,
+        "kenpom_sos_diff": 4.62,
+        "bart_oe_diff": -5.414838167511476,
+        "bart_de_diff": 7.334045943381355,
+        "net_rank_diff": 27.0,
+        "net_winpct_diff": -0.1916221033868093,
+        "net_q1wins_diff": -3,
+        "net_q1pct_diff": -0.2417582417582418
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-11-30T21:14:44.350544",
     "season": 2025
   }
 ]

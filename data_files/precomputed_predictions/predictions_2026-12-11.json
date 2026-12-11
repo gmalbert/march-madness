@@ -1,0 +1,3407 @@
+{
+  "computed_at": "2026-12-11T23:16:30.369165",
+  "season_used": 2027,
+  "num_games": 68,
+  "games": [
+    {
+      "home_team": "Purdue Boilermakers",
+      "away_team": "Tennessee Volunteers",
+      "home_eff": {
+        "offensiveRating": 112.7,
+        "defensiveRating": 104.7,
+        "netRating": 8.0
+      },
+      "away_eff": {
+        "offensiveRating": 111.9,
+        "defensiveRating": 96.0,
+        "netRating": 15.9
+      },
+      "home_stats": {
+        "ppg": 71.9090909090909,
+        "pace": 62.2,
+        "efg_pct": 0.537,
+        "to_rate": 0.18,
+        "orb_pct": 0.28800000000000003,
+        "ft_rate": 0.265,
+        "opp_ppg": 67.45454545454545,
+        "fg_pct": 0.455,
+        "three_pct": 0.337
+      },
+      "away_stats": {
+        "ppg": 75.8,
+        "pace": 68.1,
+        "efg_pct": 0.5529999999999999,
+        "to_rate": 0.2,
+        "orb_pct": 0.258,
+        "ft_rate": 0.38299999999999995,
+        "opp_ppg": 64.7,
+        "fg_pct": 0.493,
+        "three_pct": 0.335
+      },
+      "betting_spread": 2.5,
+      "betting_over_under": 135.5,
+      "home_moneyline": 134,
+      "away_moneyline": -160,
+      "home_ml": 134,
+      "away_ml": -160,
+      "game_date": "2026-12-12 01:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Mackey Arena",
+      "neutral_site": false,
+      "home_rank": null,
+      "away_rank": 17,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Florida Gators",
+      "away_team": "Georgia Tech Yellow Jackets",
+      "home_eff": {
+        "offensiveRating": 122.8,
+        "defensiveRating": 98.9,
+        "netRating": 23.9
+      },
+      "away_eff": {
+        "offensiveRating": 107.0,
+        "defensiveRating": 110.7,
+        "netRating": -3.7
+      },
+      "home_stats": {
+        "ppg": 80.2,
+        "pace": 65.3,
+        "efg_pct": 0.5870000000000001,
+        "to_rate": 0.2,
+        "orb_pct": 0.32799999999999996,
+        "ft_rate": 0.408,
+        "opp_ppg": 67.4,
+        "fg_pct": 0.501,
+        "three_pct": 0.40299999999999997
+      },
+      "away_stats": {
+        "ppg": 82.81818181818181,
+        "pace": 74.1,
+        "efg_pct": 0.516,
+        "to_rate": 0.18,
+        "orb_pct": 0.33299999999999996,
+        "ft_rate": 0.444,
+        "opp_ppg": 78.0909090909091,
+        "fg_pct": 0.447,
+        "three_pct": 0.35100000000000003
+      },
+      "betting_spread": -23.5,
+      "betting_over_under": 155.5,
+      "home_moneyline": -8000,
+      "away_moneyline": 2200,
+      "home_ml": -8000,
+      "away_ml": 2200,
+      "game_date": "2026-12-12 17:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Kia Center",
+      "neutral_site": true,
+      "home_rank": 9,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Indiana Hoosiers",
+      "away_team": "UCF Knights",
+      "home_eff": {
+        "offensiveRating": 124.1,
+        "defensiveRating": 98.9,
+        "netRating": 25.3
+      },
+      "away_eff": {
+        "offensiveRating": 117.1,
+        "defensiveRating": 108.1,
+        "netRating": 9.0
+      },
+      "home_stats": {
+        "ppg": 87.0909090909091,
+        "pace": 66.9,
+        "efg_pct": 0.562,
+        "to_rate": 0.16,
+        "orb_pct": 0.36,
+        "ft_rate": 0.462,
+        "opp_ppg": 66.72727272727273,
+        "fg_pct": 0.49,
+        "three_pct": 0.366
+      },
+      "away_stats": {
+        "ppg": 84.4,
+        "pace": 69.0,
+        "efg_pct": 0.535,
+        "to_rate": 0.11,
+        "orb_pct": 0.287,
+        "ft_rate": 0.392,
+        "opp_ppg": 75.8,
+        "fg_pct": 0.473,
+        "three_pct": 0.342
+      },
+      "betting_spread": -14.0,
+      "betting_over_under": 157.5,
+      "home_moneyline": -1100,
+      "away_moneyline": 720,
+      "home_ml": -1100,
+      "away_ml": 720,
+      "game_date": "2026-12-12 17:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Simon Skjodt Assembly Hall",
+      "neutral_site": false,
+      "home_rank": 15,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Illinois Fighting Illini",
+      "away_team": "Penn State Nittany Lions",
+      "home_eff": {
+        "offensiveRating": 136.4,
+        "defensiveRating": 95.0,
+        "netRating": 41.4
+      },
+      "away_eff": {
+        "offensiveRating": 112.5,
+        "defensiveRating": 106.5,
+        "netRating": 6.0
+      },
+      "home_stats": {
+        "ppg": 106.1,
+        "pace": 76.1,
+        "efg_pct": 0.621,
+        "to_rate": 0.13,
+        "orb_pct": 0.33,
+        "ft_rate": 0.305,
+        "opp_ppg": 71.9,
+        "fg_pct": 0.525,
+        "three_pct": 0.376
+      },
+      "away_stats": {
+        "ppg": 81.3,
+        "pace": 70.1,
+        "efg_pct": 0.535,
+        "to_rate": 0.18,
+        "orb_pct": 0.28300000000000003,
+        "ft_rate": 0.551,
+        "opp_ppg": 72.3,
+        "fg_pct": 0.467,
+        "three_pct": 0.33799999999999997
+      },
+      "betting_spread": -29.5,
+      "betting_over_under": 174.0,
+      "home_moneyline": -50000,
+      "away_moneyline": 3500,
+      "home_ml": -50000,
+      "away_ml": 3500,
+      "game_date": "2026-12-12 19:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "State Farm Center",
+      "neutral_site": false,
+      "home_rank": 2,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Michigan State Spartans",
+      "away_team": "Merrimack Warriors",
+      "home_eff": {
+        "offensiveRating": 116.1,
+        "defensiveRating": 99.0,
+        "netRating": 17.1
+      },
+      "away_eff": {
+        "offensiveRating": 103.3,
+        "defensiveRating": 108.8,
+        "netRating": -5.5
+      },
+      "home_stats": {
+        "ppg": 81.3,
+        "pace": 68.6,
+        "efg_pct": 0.551,
+        "to_rate": 0.17,
+        "orb_pct": 0.316,
+        "ft_rate": 0.525,
+        "opp_ppg": 66.3,
+        "fg_pct": 0.475,
+        "three_pct": 0.384
+      },
+      "away_stats": {
+        "ppg": 64.27272727272727,
+        "pace": 61.3,
+        "efg_pct": 0.508,
+        "to_rate": 0.16,
+        "orb_pct": 0.336,
+        "ft_rate": 0.24,
+        "opp_ppg": 66.9090909090909,
+        "fg_pct": 0.42700000000000005,
+        "three_pct": 0.348
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-12 19:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Breslin Center",
+      "neutral_site": false,
+      "home_rank": 4,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Arizona Wildcats",
+      "away_team": "Tennessee Tech Golden Eagles",
+      "home_eff": {
+        "offensiveRating": 121.0,
+        "defensiveRating": 97.7,
+        "netRating": 23.3
+      },
+      "away_eff": {
+        "offensiveRating": 118.5,
+        "defensiveRating": 106.4,
+        "netRating": 12.2
+      },
+      "home_stats": {
+        "ppg": 85.7,
+        "pace": 72.3,
+        "efg_pct": 0.564,
+        "to_rate": 0.16,
+        "orb_pct": 0.26,
+        "ft_rate": 0.415,
+        "opp_ppg": 72.4,
+        "fg_pct": 0.499,
+        "three_pct": 0.365
+      },
+      "away_stats": {
+        "ppg": 99.33333333333333,
+        "pace": 77.3,
+        "efg_pct": 0.547,
+        "to_rate": 0.15,
+        "orb_pct": 0.44299999999999995,
+        "ft_rate": 0.293,
+        "opp_ppg": 77.83333333333333,
+        "fg_pct": 0.467,
+        "three_pct": 0.353
+      },
+      "betting_spread": -26.0,
+      "betting_over_under": 173.0,
+      "home_moneyline": -20000,
+      "away_moneyline": 2500,
+      "home_ml": -20000,
+      "away_ml": 2500,
+      "game_date": "2026-12-12 19:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "McKale Center at ALKEME Arena",
+      "neutral_site": false,
+      "home_rank": 13,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Alabama Crimson Tide",
+      "away_team": "St. John's Red Storm",
+      "home_eff": {
+        "offensiveRating": 118.4,
+        "defensiveRating": 105.7,
+        "netRating": 12.7
+      },
+      "away_eff": {
+        "offensiveRating": 118.9,
+        "defensiveRating": 95.0,
+        "netRating": 24.0
+      },
+      "home_stats": {
+        "ppg": 89.1,
+        "pace": 77.1,
+        "efg_pct": 0.5379999999999999,
+        "to_rate": 0.18,
+        "orb_pct": 0.313,
+        "ft_rate": 0.467,
+        "opp_ppg": 82.6,
+        "fg_pct": 0.44299999999999995,
+        "three_pct": 0.34600000000000003
+      },
+      "away_stats": {
+        "ppg": 88.27272727272727,
+        "pace": 73.2,
+        "efg_pct": 0.556,
+        "to_rate": 0.15,
+        "orb_pct": 0.312,
+        "ft_rate": 0.336,
+        "opp_ppg": 67.45454545454545,
+        "fg_pct": 0.486,
+        "three_pct": 0.344
+      },
+      "betting_spread": 4.5,
+      "betting_over_under": 172.5,
+      "home_moneyline": 164,
+      "away_moneyline": -200,
+      "home_ml": 164,
+      "away_ml": -200,
+      "game_date": "2026-12-12 20:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Legacy Arena at BJCC",
+      "neutral_site": true,
+      "home_rank": null,
+      "away_rank": 7,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Louisville Cardinals",
+      "home_eff": {
+        "offensiveRating": 116.7,
+        "defensiveRating": 104.2,
+        "netRating": 12.5
+      },
+      "away_eff": {
+        "offensiveRating": 120.8,
+        "defensiveRating": 104.1,
+        "netRating": 16.7
+      },
+      "home_stats": {
+        "ppg": 78.3,
+        "pace": 66.2,
+        "efg_pct": 0.562,
+        "to_rate": 0.15,
+        "orb_pct": 0.272,
+        "ft_rate": 0.24100000000000002,
+        "opp_ppg": 70.5,
+        "fg_pct": 0.49,
+        "three_pct": 0.36
+      },
+      "away_stats": {
+        "ppg": 83.5,
+        "pace": 69.8,
+        "efg_pct": 0.547,
+        "to_rate": 0.17,
+        "orb_pct": 0.355,
+        "ft_rate": 0.364,
+        "opp_ppg": 74.9,
+        "fg_pct": 0.474,
+        "three_pct": 0.324
+      },
+      "betting_spread": 1.5,
+      "betting_over_under": 154.5,
+      "home_moneyline": 103,
+      "away_moneyline": -124,
+      "home_ml": 103,
+      "away_ml": -124,
+      "game_date": "2026-12-12 21:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Rupp Arena",
+      "neutral_site": false,
+      "home_rank": null,
+      "away_rank": 18,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "BYU Cougars",
+      "away_team": "Cal State Fullerton Titans",
+      "home_eff": {
+        "offensiveRating": 121.5,
+        "defensiveRating": 104.1,
+        "netRating": 17.4
+      },
+      "away_eff": {
+        "offensiveRating": 113.7,
+        "defensiveRating": 107.5,
+        "netRating": 6.1
+      },
+      "home_stats": {
+        "ppg": 88.8,
+        "pace": 71.6,
+        "efg_pct": 0.585,
+        "to_rate": 0.17,
+        "orb_pct": 0.33399999999999996,
+        "ft_rate": 0.341,
+        "opp_ppg": 74.1,
+        "fg_pct": 0.49200000000000005,
+        "three_pct": 0.368
+      },
+      "away_stats": {
+        "ppg": 87.77777777777777,
+        "pace": 75.8,
+        "efg_pct": 0.54,
+        "to_rate": 0.12,
+        "orb_pct": 0.272,
+        "ft_rate": 0.34700000000000003,
+        "opp_ppg": 80.66666666666667,
+        "fg_pct": 0.46,
+        "three_pct": 0.349
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-12 21:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Marriott Center",
+      "neutral_site": false,
+      "home_rank": 19,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Texas Longhorns",
+      "away_team": "Miami Hurricanes",
+      "home_eff": {
+        "offensiveRating": 118.9,
+        "defensiveRating": 92.7,
+        "netRating": 26.3
+      },
+      "away_eff": {
+        "offensiveRating": 118.0,
+        "defensiveRating": 91.1,
+        "netRating": 27.0
+      },
+      "home_stats": {
+        "ppg": 89.2,
+        "pace": 71.6,
+        "efg_pct": 0.588,
+        "to_rate": 0.19,
+        "orb_pct": 0.32299999999999995,
+        "ft_rate": 0.5529999999999999,
+        "opp_ppg": 63.3,
+        "fg_pct": 0.532,
+        "three_pct": 0.35
+      },
+      "away_stats": {
+        "ppg": 90.18181818181819,
+        "pace": 73.1,
+        "efg_pct": 0.56,
+        "to_rate": 0.15,
+        "orb_pct": 0.32,
+        "ft_rate": 0.319,
+        "opp_ppg": 63.90909090909091,
+        "fg_pct": 0.503,
+        "three_pct": 0.337
+      },
+      "betting_spread": -1.5,
+      "betting_over_under": 154.5,
+      "home_moneyline": -114,
+      "away_moneyline": -106,
+      "home_ml": -114,
+      "away_ml": -106,
+      "game_date": "2026-12-12 22:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Toyota Center (Houston)",
+      "neutral_site": true,
+      "home_rank": 3,
+      "away_rank": 16,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Missouri Tigers",
+      "away_team": "Nebraska Cornhuskers",
+      "home_eff": {
+        "offensiveRating": 118.2,
+        "defensiveRating": 101.9,
+        "netRating": 16.3
+      },
+      "away_eff": {
+        "offensiveRating": 121.0,
+        "defensiveRating": 99.8,
+        "netRating": 21.3
+      },
+      "home_stats": {
+        "ppg": 85.3,
+        "pace": 69.5,
+        "efg_pct": 0.584,
+        "to_rate": 0.17,
+        "orb_pct": 0.294,
+        "ft_rate": 0.44,
+        "opp_ppg": 66.6,
+        "fg_pct": 0.515,
+        "three_pct": 0.359
+      },
+      "away_stats": {
+        "ppg": 87.0,
+        "pace": 69.8,
+        "efg_pct": 0.608,
+        "to_rate": 0.16,
+        "orb_pct": 0.263,
+        "ft_rate": 0.36,
+        "opp_ppg": 67.7,
+        "fg_pct": 0.52,
+        "three_pct": 0.384
+      },
+      "betting_spread": 5.0,
+      "betting_over_under": 150.0,
+      "home_moneyline": 172,
+      "away_moneyline": -210,
+      "home_ml": 172,
+      "away_ml": -210,
+      "game_date": "2026-12-13 00:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "T-Mobile Center",
+      "neutral_site": true,
+      "home_rank": null,
+      "away_rank": 24,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "UConn Huskies",
+      "away_team": "Kansas Jayhawks",
+      "home_eff": {
+        "offensiveRating": 119.1,
+        "defensiveRating": 96.5,
+        "netRating": 22.6
+      },
+      "away_eff": {
+        "offensiveRating": 119.8,
+        "defensiveRating": 92.2,
+        "netRating": 27.7
+      },
+      "home_stats": {
+        "ppg": 81.88888888888889,
+        "pace": 67.6,
+        "efg_pct": 0.526,
+        "to_rate": 0.15,
+        "orb_pct": 0.38,
+        "ft_rate": 0.369,
+        "opp_ppg": 64.77777777777777,
+        "fg_pct": 0.449,
+        "three_pct": 0.316
+      },
+      "away_stats": {
+        "ppg": 87.0,
+        "pace": 72.2,
+        "efg_pct": 0.562,
+        "to_rate": 0.17,
+        "orb_pct": 0.302,
+        "ft_rate": 0.445,
+        "opp_ppg": 66.8,
+        "fg_pct": 0.506,
+        "three_pct": 0.337
+      },
+      "betting_spread": -2.5,
+      "betting_over_under": 148.5,
+      "home_moneyline": -146,
+      "away_moneyline": 120,
+      "home_ml": -146,
+      "away_ml": 120,
+      "game_date": "2026-12-13 01:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "M&T Bank Center at Gampel Pavilion",
+      "neutral_site": false,
+      "home_rank": 20,
+      "away_rank": 5,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Utah State Aggies",
+      "away_team": "Winthrop Eagles",
+      "home_eff": {
+        "offensiveRating": 126.5,
+        "defensiveRating": 98.0,
+        "netRating": 28.5
+      },
+      "away_eff": {
+        "offensiveRating": 109.5,
+        "defensiveRating": 119.9,
+        "netRating": -10.4
+      },
+      "home_stats": {
+        "ppg": 95.7,
+        "pace": 72.0,
+        "efg_pct": 0.628,
+        "to_rate": 0.14,
+        "orb_pct": 0.29100000000000004,
+        "ft_rate": 0.27,
+        "opp_ppg": 69.2,
+        "fg_pct": 0.551,
+        "three_pct": 0.424
+      },
+      "away_stats": {
+        "ppg": 88.45454545454545,
+        "pace": 77.0,
+        "efg_pct": 0.563,
+        "to_rate": 0.21,
+        "orb_pct": 0.358,
+        "ft_rate": 0.39299999999999996,
+        "opp_ppg": 88.72727272727273,
+        "fg_pct": 0.49,
+        "three_pct": 0.33899999999999997
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-13 03:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Dee Glen Smith Spectrum",
+      "neutral_site": false,
+      "home_rank": 25,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Virginia Cavaliers",
+      "away_team": "Western Carolina Catamounts",
+      "home_eff": {
+        "offensiveRating": 119.3,
+        "defensiveRating": 96.5,
+        "netRating": 22.8
+      },
+      "away_eff": {
+        "offensiveRating": 107.9,
+        "defensiveRating": 109.8,
+        "netRating": -1.8
+      },
+      "home_stats": {
+        "ppg": 84.81818181818181,
+        "pace": 69.6,
+        "efg_pct": 0.557,
+        "to_rate": 0.18,
+        "orb_pct": 0.369,
+        "ft_rate": 0.303,
+        "opp_ppg": 65.18181818181819,
+        "fg_pct": 0.474,
+        "three_pct": 0.353
+      },
+      "away_stats": {
+        "ppg": 85.0909090909091,
+        "pace": 69.7,
+        "efg_pct": 0.539,
+        "to_rate": 0.14,
+        "orb_pct": 0.331,
+        "ft_rate": 0.35700000000000004,
+        "opp_ppg": 67.72727272727273,
+        "fg_pct": 0.445,
+        "three_pct": 0.382
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-13 17:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "John Paul Jones Arena",
+      "neutral_site": false,
+      "home_rank": 11,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Texas Tech Red Raiders",
+      "away_team": "USC Trojans",
+      "home_eff": {
+        "offensiveRating": 109.9,
+        "defensiveRating": 86.4,
+        "netRating": 23.5
+      },
+      "away_eff": {
+        "offensiveRating": 117.0,
+        "defensiveRating": 92.8,
+        "netRating": 24.2
+      },
+      "home_stats": {
+        "ppg": 77.0,
+        "pace": 68.4,
+        "efg_pct": 0.514,
+        "to_rate": 0.16,
+        "orb_pct": 0.33799999999999997,
+        "ft_rate": 0.37,
+        "opp_ppg": 55.55555555555556,
+        "fg_pct": 0.43700000000000006,
+        "three_pct": 0.317
+      },
+      "away_stats": {
+        "ppg": 84.9090909090909,
+        "pace": 71.4,
+        "efg_pct": 0.541,
+        "to_rate": 0.18,
+        "orb_pct": 0.3,
+        "ft_rate": 0.503,
+        "opp_ppg": 65.45454545454545,
+        "fg_pct": 0.47200000000000003,
+        "three_pct": 0.38799999999999996
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-13 19:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Ariat Arena",
+      "neutral_site": true,
+      "home_rank": 8,
+      "away_rank": 22,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Houston Cougars",
+      "away_team": "LSU Tigers",
+      "home_eff": {
+        "offensiveRating": 123.8,
+        "defensiveRating": 90.2,
+        "netRating": 33.6
+      },
+      "away_eff": {
+        "offensiveRating": 117.9,
+        "defensiveRating": 98.4,
+        "netRating": 19.5
+      },
+      "home_stats": {
+        "ppg": 85.54545454545455,
+        "pace": 67.0,
+        "efg_pct": 0.563,
+        "to_rate": 0.15,
+        "orb_pct": 0.34600000000000003,
+        "ft_rate": 0.39299999999999996,
+        "opp_ppg": 61.27272727272727,
+        "fg_pct": 0.508,
+        "three_pct": 0.391
+      },
+      "away_stats": {
+        "ppg": 90.7,
+        "pace": 71.2,
+        "efg_pct": 0.578,
+        "to_rate": 0.16,
+        "orb_pct": 0.287,
+        "ft_rate": 0.441,
+        "opp_ppg": 70.1,
+        "fg_pct": 0.51,
+        "three_pct": 0.359
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-13 20:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Toyota Center (Houston)",
+      "neutral_site": true,
+      "home_rank": 1,
+      "away_rank": 14,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Washington Huskies",
+      "away_team": "UCLA Bruins",
+      "home_eff": {
+        "offensiveRating": 111.1,
+        "defensiveRating": 106.6,
+        "netRating": 4.5
+      },
+      "away_eff": {
+        "offensiveRating": 120.9,
+        "defensiveRating": 95.7,
+        "netRating": 25.3
+      },
+      "home_stats": {
+        "ppg": 78.0,
+        "pace": 67.2,
+        "efg_pct": 0.5429999999999999,
+        "to_rate": 0.17,
+        "orb_pct": 0.276,
+        "ft_rate": 0.382,
+        "opp_ppg": 69.9090909090909,
+        "fg_pct": 0.462,
+        "three_pct": 0.341
+      },
+      "away_stats": {
+        "ppg": 89.1,
+        "pace": 69.1,
+        "efg_pct": 0.5539999999999999,
+        "to_rate": 0.13,
+        "orb_pct": 0.34700000000000003,
+        "ft_rate": 0.34600000000000003,
+        "opp_ppg": 66.2,
+        "fg_pct": 0.49200000000000005,
+        "three_pct": 0.36
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-14 01:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Alaska Airlines Arena",
+      "neutral_site": false,
+      "home_rank": null,
+      "away_rank": 12,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Sacred Heart Pioneers",
+      "away_team": "Queens University Royals",
+      "home_eff": {
+        "offensiveRating": 109.3,
+        "defensiveRating": 121.6,
+        "netRating": -12.3
+      },
+      "away_eff": {
+        "offensiveRating": 113.9,
+        "defensiveRating": 117.6,
+        "netRating": -3.7
+      },
+      "home_stats": {
+        "ppg": 77.6,
+        "pace": 68.4,
+        "efg_pct": 0.511,
+        "to_rate": 0.15,
+        "orb_pct": 0.302,
+        "ft_rate": 0.317,
+        "opp_ppg": 76.4,
+        "fg_pct": 0.446,
+        "three_pct": 0.327
+      },
+      "away_stats": {
+        "ppg": 81.25,
+        "pace": 72.8,
+        "efg_pct": 0.536,
+        "to_rate": 0.19,
+        "orb_pct": 0.353,
+        "ft_rate": 0.369,
+        "opp_ppg": 91.5,
+        "fg_pct": 0.47200000000000003,
+        "three_pct": 0.327
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-14 16:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "William H. Pitt Center",
+      "neutral_site": false,
+      "home_rank": null,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "UT Martin Skyhawks",
+      "away_team": "Northwestern State Demons",
+      "home_eff": {
+        "offensiveRating": 110.5,
+        "defensiveRating": 102.5,
+        "netRating": 8.0
+      },
+      "away_eff": {
+        "offensiveRating": 102.8,
+        "defensiveRating": 109.6,
+        "netRating": -6.7
+      },
+      "home_stats": {
+        "ppg": 85.83333333333333,
+        "pace": 70.1,
+        "efg_pct": 0.5770000000000001,
+        "to_rate": 0.2,
+        "orb_pct": 0.301,
+        "ft_rate": 0.409,
+        "opp_ppg": 69.66666666666667,
+        "fg_pct": 0.49700000000000005,
+        "three_pct": 0.38
+      },
+      "away_stats": {
+        "ppg": 72.3,
+        "pace": 67.2,
+        "efg_pct": 0.5,
+        "to_rate": 0.18,
+        "orb_pct": 0.289,
+        "ft_rate": 0.44,
+        "opp_ppg": 71.4,
+        "fg_pct": 0.45399999999999996,
+        "three_pct": 0.309
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-15 00:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Kathleen and Tom Elam Center",
+      "neutral_site": false,
+      "home_rank": null,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Belmont Bruins",
+      "away_team": "Charleston Cougars",
+      "home_eff": {
+        "offensiveRating": 104.7,
+        "defensiveRating": 106.1,
+        "netRating": -1.4
+      },
+      "away_eff": {
+        "offensiveRating": 110.6,
+        "defensiveRating": 111.8,
+        "netRating": -1.3
+      },
+      "home_stats": {
+        "ppg": 71.0,
+        "pace": 66.3,
+        "efg_pct": 0.55,
+        "to_rate": 0.21,
+        "orb_pct": 0.267,
+        "ft_rate": 0.35100000000000003,
+        "opp_ppg": 64.72727272727273,
+        "fg_pct": 0.486,
+        "three_pct": 0.326
+      },
+      "away_stats": {
+        "ppg": 90.0,
+        "pace": 74.8,
+        "efg_pct": 0.575,
+        "to_rate": 0.16,
+        "orb_pct": 0.29,
+        "ft_rate": 0.35700000000000004,
+        "opp_ppg": 75.18181818181819,
+        "fg_pct": 0.513,
+        "three_pct": 0.311
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-15 00:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Curb Event Center Arena",
+      "neutral_site": false,
+      "home_rank": null,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Wyoming Cowboys",
+      "away_team": "Winthrop Eagles",
+      "home_eff": {
+        "offensiveRating": 117.2,
+        "defensiveRating": 101.2,
+        "netRating": 16.0
+      },
+      "away_eff": {
+        "offensiveRating": 109.5,
+        "defensiveRating": 119.9,
+        "netRating": -10.4
+      },
+      "home_stats": {
+        "ppg": 80.8,
+        "pace": 66.6,
+        "efg_pct": 0.5489999999999999,
+        "to_rate": 0.19,
+        "orb_pct": 0.359,
+        "ft_rate": 0.359,
+        "opp_ppg": 63.1,
+        "fg_pct": 0.475,
+        "three_pct": 0.349
+      },
+      "away_stats": {
+        "ppg": 88.45454545454545,
+        "pace": 77.0,
+        "efg_pct": 0.563,
+        "to_rate": 0.21,
+        "orb_pct": 0.358,
+        "ft_rate": 0.39299999999999996,
+        "opp_ppg": 88.72727272727273,
+        "fg_pct": 0.49,
+        "three_pct": 0.33899999999999997
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-15 01:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Arena-Auditorium",
+      "neutral_site": false,
+      "home_rank": null,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "UC Davis Aggies",
+      "away_team": "California Baptist Lancers",
+      "home_eff": {
+        "offensiveRating": 101.3,
+        "defensiveRating": 109.3,
+        "netRating": -8.0
+      },
+      "away_eff": {
+        "offensiveRating": 103.7,
+        "defensiveRating": 115.4,
+        "netRating": -11.7
+      },
+      "home_stats": {
+        "ppg": 73.1,
+        "pace": 69.9,
+        "efg_pct": 0.501,
+        "to_rate": 0.2,
+        "orb_pct": 0.268,
+        "ft_rate": 0.45399999999999996,
+        "opp_ppg": 71.1,
+        "fg_pct": 0.43,
+        "three_pct": 0.348
+      },
+      "away_stats": {
+        "ppg": 70.9,
+        "pace": 66.8,
+        "efg_pct": 0.48200000000000004,
+        "to_rate": 0.16,
+        "orb_pct": 0.29600000000000004,
+        "ft_rate": 0.385,
+        "opp_ppg": 75.8,
+        "fg_pct": 0.41100000000000003,
+        "three_pct": 0.32899999999999996
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-15 02:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "University Credit Union Center",
+      "neutral_site": false,
+      "home_rank": null,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "McNeese Cowboys",
+      "away_team": "Santa Clara Broncos",
+      "home_eff": {
+        "offensiveRating": 111.9,
+        "defensiveRating": 109.2,
+        "netRating": 2.7
+      },
+      "away_eff": {
+        "offensiveRating": 112.8,
+        "defensiveRating": 105.0,
+        "netRating": 7.8
+      },
+      "home_stats": {
+        "ppg": 83.88888888888889,
+        "pace": 69.2,
+        "efg_pct": 0.575,
+        "to_rate": 0.16,
+        "orb_pct": 0.36700000000000005,
+        "ft_rate": 0.29,
+        "opp_ppg": 72.66666666666667,
+        "fg_pct": 0.495,
+        "three_pct": 0.4
+      },
+      "away_stats": {
+        "ppg": 85.0909090909091,
+        "pace": 73.3,
+        "efg_pct": 0.535,
+        "to_rate": 0.18,
+        "orb_pct": 0.34,
+        "ft_rate": 0.324,
+        "opp_ppg": 77.54545454545455,
+        "fg_pct": 0.45299999999999996,
+        "three_pct": 0.365
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-15 02:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Lee's Family Forum",
+      "neutral_site": true,
+      "home_rank": null,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Utah Tech Trailblazers",
+      "away_team": "Denver Pioneers",
+      "home_eff": {
+        "offensiveRating": 106.1,
+        "defensiveRating": 114.4,
+        "netRating": -8.3
+      },
+      "away_eff": {
+        "offensiveRating": 106.5,
+        "defensiveRating": 108.2,
+        "netRating": -1.6
+      },
+      "home_stats": {
+        "ppg": 83.27272727272727,
+        "pace": 72.4,
+        "efg_pct": 0.526,
+        "to_rate": 0.15,
+        "orb_pct": 0.327,
+        "ft_rate": 0.302,
+        "opp_ppg": 78.9090909090909,
+        "fg_pct": 0.466,
+        "three_pct": 0.322
+      },
+      "away_stats": {
+        "ppg": 69.66666666666667,
+        "pace": 65.3,
+        "efg_pct": 0.516,
+        "to_rate": 0.19,
+        "orb_pct": 0.278,
+        "ft_rate": 0.35200000000000004,
+        "opp_ppg": 71.16666666666667,
+        "fg_pct": 0.456,
+        "three_pct": 0.321
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-15 02:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Burns Arena",
+      "neutral_site": false,
+      "home_rank": null,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Oregon State Beavers",
+      "away_team": "Arizona State Sun Devils",
+      "home_eff": {
+        "offensiveRating": 117.5,
+        "defensiveRating": 105.7,
+        "netRating": 11.8
+      },
+      "away_eff": {
+        "offensiveRating": 113.5,
+        "defensiveRating": 104.0,
+        "netRating": 9.5
+      },
+      "home_stats": {
+        "ppg": 90.4,
+        "pace": 71.1,
+        "efg_pct": 0.5920000000000001,
+        "to_rate": 0.16,
+        "orb_pct": 0.27,
+        "ft_rate": 0.49700000000000005,
+        "opp_ppg": 72.0,
+        "fg_pct": 0.499,
+        "three_pct": 0.409
+      },
+      "away_stats": {
+        "ppg": 79.4,
+        "pace": 65.5,
+        "efg_pct": 0.519,
+        "to_rate": 0.15,
+        "orb_pct": 0.336,
+        "ft_rate": 0.33299999999999996,
+        "opp_ppg": 66.6,
+        "fg_pct": 0.45,
+        "three_pct": 0.306
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-15 03:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Gill Coliseum",
+      "neutral_site": false,
+      "home_rank": null,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Stanford Cardinal",
+      "away_team": "Northern Colorado Bears",
+      "home_eff": {
+        "offensiveRating": 108.9,
+        "defensiveRating": 101.6,
+        "netRating": 7.3
+      },
+      "away_eff": {
+        "offensiveRating": 97.7,
+        "defensiveRating": 112.3,
+        "netRating": -14.6
+      },
+      "home_stats": {
+        "ppg": 72.81818181818181,
+        "pace": 66.7,
+        "efg_pct": 0.511,
+        "to_rate": 0.18,
+        "orb_pct": 0.28600000000000003,
+        "ft_rate": 0.3,
+        "opp_ppg": 65.72727272727273,
+        "fg_pct": 0.45,
+        "three_pct": 0.294
+      },
+      "away_stats": {
+        "ppg": 77.0909090909091,
+        "pace": 72.2,
+        "efg_pct": 0.551,
+        "to_rate": 0.22,
+        "orb_pct": 0.267,
+        "ft_rate": 0.369,
+        "opp_ppg": 74.45454545454545,
+        "fg_pct": 0.469,
+        "three_pct": 0.369
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-15 03:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Maples Pavilion",
+      "neutral_site": false,
+      "home_rank": null,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "UConn Huskies",
+      "away_team": "Delaware State Hornets",
+      "home_eff": {
+        "offensiveRating": 119.1,
+        "defensiveRating": 96.5,
+        "netRating": 22.6
+      },
+      "away_eff": {
+        "offensiveRating": 99.2,
+        "defensiveRating": 111.2,
+        "netRating": -11.9
+      },
+      "home_stats": {
+        "ppg": 81.88888888888889,
+        "pace": 67.6,
+        "efg_pct": 0.526,
+        "to_rate": 0.15,
+        "orb_pct": 0.38,
+        "ft_rate": 0.369,
+        "opp_ppg": 64.77777777777777,
+        "fg_pct": 0.449,
+        "three_pct": 0.316
+      },
+      "away_stats": {
+        "ppg": 72.36363636363636,
+        "pace": 66.7,
+        "efg_pct": 0.513,
+        "to_rate": 0.19,
+        "orb_pct": 0.298,
+        "ft_rate": 0.262,
+        "opp_ppg": 71.45454545454545,
+        "fg_pct": 0.455,
+        "three_pct": 0.364
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-16 00:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "PeoplesBank Arena",
+      "neutral_site": false,
+      "home_rank": 20,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Youngstown State Penguins",
+      "home_eff": {
+        "offensiveRating": 114.4,
+        "defensiveRating": 90.9,
+        "netRating": 23.5
+      },
+      "away_eff": {
+        "offensiveRating": 102.3,
+        "defensiveRating": 107.6,
+        "netRating": -5.3
+      },
+      "home_stats": {
+        "ppg": 83.44444444444444,
+        "pace": 70.7,
+        "efg_pct": 0.5429999999999999,
+        "to_rate": 0.15,
+        "orb_pct": 0.318,
+        "ft_rate": 0.281,
+        "opp_ppg": 61.888888888888886,
+        "fg_pct": 0.489,
+        "three_pct": 0.35
+      },
+      "away_stats": {
+        "ppg": 73.4,
+        "pace": 71.1,
+        "efg_pct": 0.509,
+        "to_rate": 0.19,
+        "orb_pct": 0.285,
+        "ft_rate": 0.48,
+        "opp_ppg": 75.5,
+        "fg_pct": 0.43700000000000006,
+        "three_pct": 0.317
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-16 00:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "The Sandy and John Black Pavilion at Ole Miss",
+      "neutral_site": false,
+      "home_rank": 21,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "Drexel Dragons",
+      "home_eff": {
+        "offensiveRating": 114.5,
+        "defensiveRating": 97.5,
+        "netRating": 16.9
+      },
+      "away_eff": {
+        "offensiveRating": 104.7,
+        "defensiveRating": 108.7,
+        "netRating": -4.0
+      },
+      "home_stats": {
+        "ppg": 79.18181818181819,
+        "pace": 69.2,
+        "efg_pct": 0.545,
+        "to_rate": 0.16,
+        "orb_pct": 0.273,
+        "ft_rate": 0.387,
+        "opp_ppg": 67.0,
+        "fg_pct": 0.47200000000000003,
+        "three_pct": 0.369
+      },
+      "away_stats": {
+        "ppg": 67.22222222222223,
+        "pace": 65.9,
+        "efg_pct": 0.515,
+        "to_rate": 0.19,
+        "orb_pct": 0.26899999999999996,
+        "ft_rate": 0.292,
+        "opp_ppg": 71.66666666666667,
+        "fg_pct": 0.435,
+        "three_pct": 0.336
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-16 00:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Petersen Events Center",
+      "neutral_site": false,
+      "home_rank": 23,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Texas Tech Red Raiders",
+      "away_team": "Incarnate Word Cardinals",
+      "home_eff": {
+        "offensiveRating": 109.9,
+        "defensiveRating": 86.4,
+        "netRating": 23.5
+      },
+      "away_eff": {
+        "offensiveRating": 96.8,
+        "defensiveRating": 110.1,
+        "netRating": -13.3
+      },
+      "home_stats": {
+        "ppg": 77.0,
+        "pace": 68.4,
+        "efg_pct": 0.514,
+        "to_rate": 0.16,
+        "orb_pct": 0.33799999999999997,
+        "ft_rate": 0.37,
+        "opp_ppg": 55.55555555555556,
+        "fg_pct": 0.43700000000000006,
+        "three_pct": 0.317
+      },
+      "away_stats": {
+        "ppg": 68.0,
+        "pace": 69.7,
+        "efg_pct": 0.488,
+        "to_rate": 0.22,
+        "orb_pct": 0.295,
+        "ft_rate": 0.37200000000000005,
+        "opp_ppg": 79.27272727272727,
+        "fg_pct": 0.43,
+        "three_pct": 0.301
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-16 00:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "United Supermarkets Arena",
+      "neutral_site": false,
+      "home_rank": 8,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "BYU Cougars",
+      "away_team": "Weber State Wildcats",
+      "home_eff": {
+        "offensiveRating": 121.5,
+        "defensiveRating": 104.1,
+        "netRating": 17.4
+      },
+      "away_eff": {
+        "offensiveRating": 103.0,
+        "defensiveRating": 115.4,
+        "netRating": -12.5
+      },
+      "home_stats": {
+        "ppg": 88.8,
+        "pace": 71.6,
+        "efg_pct": 0.585,
+        "to_rate": 0.17,
+        "orb_pct": 0.33399999999999996,
+        "ft_rate": 0.341,
+        "opp_ppg": 74.1,
+        "fg_pct": 0.49200000000000005,
+        "three_pct": 0.368
+      },
+      "away_stats": {
+        "ppg": 77.0909090909091,
+        "pace": 74.5,
+        "efg_pct": 0.49700000000000005,
+        "to_rate": 0.17,
+        "orb_pct": 0.311,
+        "ft_rate": 0.248,
+        "opp_ppg": 87.0909090909091,
+        "fg_pct": 0.433,
+        "three_pct": 0.309
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-16 02:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Marriott Center",
+      "neutral_site": false,
+      "home_rank": 19,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Miami Hurricanes",
+      "away_team": "Alcorn State Braves",
+      "home_eff": {
+        "offensiveRating": 118.0,
+        "defensiveRating": 91.1,
+        "netRating": 27.0
+      },
+      "away_eff": {
+        "offensiveRating": 93.0,
+        "defensiveRating": 120.2,
+        "netRating": -27.2
+      },
+      "home_stats": {
+        "ppg": 90.18181818181819,
+        "pace": 73.1,
+        "efg_pct": 0.56,
+        "to_rate": 0.15,
+        "orb_pct": 0.32,
+        "ft_rate": 0.319,
+        "opp_ppg": 63.90909090909091,
+        "fg_pct": 0.503,
+        "three_pct": 0.337
+      },
+      "away_stats": {
+        "ppg": 60.3,
+        "pace": 74.6,
+        "efg_pct": 0.382,
+        "to_rate": 0.24,
+        "orb_pct": 0.40399999999999997,
+        "ft_rate": 0.34,
+        "opp_ppg": 95.2,
+        "fg_pct": 0.337,
+        "three_pct": 0.259
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-17 00:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Watsco Center",
+      "neutral_site": false,
+      "home_rank": 16,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Tennessee Volunteers",
+      "away_team": "Morehead State Eagles",
+      "home_eff": {
+        "offensiveRating": 111.9,
+        "defensiveRating": 96.0,
+        "netRating": 15.9
+      },
+      "away_eff": {
+        "offensiveRating": 104.1,
+        "defensiveRating": 117.8,
+        "netRating": -13.7
+      },
+      "home_stats": {
+        "ppg": 75.8,
+        "pace": 68.1,
+        "efg_pct": 0.5529999999999999,
+        "to_rate": 0.2,
+        "orb_pct": 0.258,
+        "ft_rate": 0.38299999999999995,
+        "opp_ppg": 64.7,
+        "fg_pct": 0.493,
+        "three_pct": 0.335
+      },
+      "away_stats": {
+        "ppg": 75.72727272727273,
+        "pace": 67.6,
+        "efg_pct": 0.514,
+        "to_rate": 0.15,
+        "orb_pct": 0.295,
+        "ft_rate": 0.31,
+        "opp_ppg": 77.81818181818181,
+        "fg_pct": 0.45899999999999996,
+        "three_pct": 0.336
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-17 01:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Food City Center",
+      "neutral_site": false,
+      "home_rank": 17,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Texas Longhorns",
+      "away_team": "Memphis Tigers",
+      "home_eff": {
+        "offensiveRating": 118.9,
+        "defensiveRating": 92.7,
+        "netRating": 26.3
+      },
+      "away_eff": {
+        "offensiveRating": 116.8,
+        "defensiveRating": 103.1,
+        "netRating": 13.7
+      },
+      "home_stats": {
+        "ppg": 89.2,
+        "pace": 71.6,
+        "efg_pct": 0.588,
+        "to_rate": 0.19,
+        "orb_pct": 0.32299999999999995,
+        "ft_rate": 0.5529999999999999,
+        "opp_ppg": 63.3,
+        "fg_pct": 0.532,
+        "three_pct": 0.35
+      },
+      "away_stats": {
+        "ppg": 83.0,
+        "pace": 65.0,
+        "efg_pct": 0.552,
+        "to_rate": 0.2,
+        "orb_pct": 0.298,
+        "ft_rate": 0.42,
+        "opp_ppg": 78.9,
+        "fg_pct": 0.48700000000000004,
+        "three_pct": 0.358
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-17 02:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Moody Center",
+      "neutral_site": false,
+      "home_rank": 3,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Louisville Cardinals",
+      "away_team": "Long Island University Sharks",
+      "home_eff": {
+        "offensiveRating": 120.8,
+        "defensiveRating": 104.1,
+        "netRating": 16.7
+      },
+      "away_eff": {
+        "offensiveRating": 96.5,
+        "defensiveRating": 109.8,
+        "netRating": -13.3
+      },
+      "home_stats": {
+        "ppg": 83.5,
+        "pace": 69.8,
+        "efg_pct": 0.547,
+        "to_rate": 0.17,
+        "orb_pct": 0.355,
+        "ft_rate": 0.364,
+        "opp_ppg": 74.9,
+        "fg_pct": 0.474,
+        "three_pct": 0.324
+      },
+      "away_stats": {
+        "ppg": 67.63636363636364,
+        "pace": 70.5,
+        "efg_pct": 0.474,
+        "to_rate": 0.21,
+        "orb_pct": 0.266,
+        "ft_rate": 0.332,
+        "opp_ppg": 82.0,
+        "fg_pct": 0.413,
+        "three_pct": 0.304
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-17 02:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "KFC Yum! Center",
+      "neutral_site": false,
+      "home_rank": 18,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Nebraska Cornhuskers",
+      "away_team": "Mount St. Mary's Mountaineers",
+      "home_eff": {
+        "offensiveRating": 121.0,
+        "defensiveRating": 99.8,
+        "netRating": 21.3
+      },
+      "away_eff": {
+        "offensiveRating": 93.7,
+        "defensiveRating": 111.9,
+        "netRating": -18.2
+      },
+      "home_stats": {
+        "ppg": 87.0,
+        "pace": 69.8,
+        "efg_pct": 0.608,
+        "to_rate": 0.16,
+        "orb_pct": 0.263,
+        "ft_rate": 0.36,
+        "opp_ppg": 67.7,
+        "fg_pct": 0.52,
+        "three_pct": 0.384
+      },
+      "away_stats": {
+        "ppg": 64.1,
+        "pace": 69.9,
+        "efg_pct": 0.436,
+        "to_rate": 0.21,
+        "orb_pct": 0.349,
+        "ft_rate": 0.337,
+        "opp_ppg": 75.1,
+        "fg_pct": 0.386,
+        "three_pct": 0.281
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-18 00:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Pinnacle Bank Arena",
+      "neutral_site": false,
+      "home_rank": 24,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Duke Blue Devils",
+      "away_team": "Grambling Tigers",
+      "home_eff": {
+        "offensiveRating": 116.3,
+        "defensiveRating": 91.2,
+        "netRating": 25.1
+      },
+      "away_eff": {
+        "offensiveRating": 102.7,
+        "defensiveRating": 107.6,
+        "netRating": -4.9
+      },
+      "home_stats": {
+        "ppg": 81.9,
+        "pace": 70.8,
+        "efg_pct": 0.524,
+        "to_rate": 0.19,
+        "orb_pct": 0.312,
+        "ft_rate": 0.491,
+        "opp_ppg": 63.6,
+        "fg_pct": 0.45799999999999996,
+        "three_pct": 0.304
+      },
+      "away_stats": {
+        "ppg": 79.2,
+        "pace": 72.0,
+        "efg_pct": 0.504,
+        "to_rate": 0.18,
+        "orb_pct": 0.32299999999999995,
+        "ft_rate": 0.345,
+        "opp_ppg": 75.1,
+        "fg_pct": 0.444,
+        "three_pct": 0.314
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-18 01:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Cameron Indoor Stadium",
+      "neutral_site": false,
+      "home_rank": 6,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Vanderbilt Commodores",
+      "away_team": "Southern Indiana Screaming Eagles",
+      "home_eff": {
+        "offensiveRating": 121.0,
+        "defensiveRating": 89.4,
+        "netRating": 31.6
+      },
+      "away_eff": {
+        "offensiveRating": 98.8,
+        "defensiveRating": 109.9,
+        "netRating": -11.1
+      },
+      "home_stats": {
+        "ppg": 89.1,
+        "pace": 62.2,
+        "efg_pct": 0.597,
+        "to_rate": 0.17,
+        "orb_pct": 0.315,
+        "ft_rate": 0.36,
+        "opp_ppg": 62.4,
+        "fg_pct": 0.523,
+        "three_pct": 0.36200000000000004
+      },
+      "away_stats": {
+        "ppg": 72.27272727272727,
+        "pace": 69.2,
+        "efg_pct": 0.475,
+        "to_rate": 0.18,
+        "orb_pct": 0.344,
+        "ft_rate": 0.368,
+        "opp_ppg": 74.63636363636364,
+        "fg_pct": 0.419,
+        "three_pct": 0.309
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-18 22:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Memorial Gymnasium (TN)",
+      "neutral_site": false,
+      "home_rank": 10,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Indiana Hoosiers",
+      "away_team": "Missouri Tigers",
+      "home_eff": {
+        "offensiveRating": 124.1,
+        "defensiveRating": 98.9,
+        "netRating": 25.3
+      },
+      "away_eff": {
+        "offensiveRating": 118.2,
+        "defensiveRating": 101.9,
+        "netRating": 16.3
+      },
+      "home_stats": {
+        "ppg": 87.0909090909091,
+        "pace": 66.9,
+        "efg_pct": 0.562,
+        "to_rate": 0.16,
+        "orb_pct": 0.36,
+        "ft_rate": 0.462,
+        "opp_ppg": 66.72727272727273,
+        "fg_pct": 0.49,
+        "three_pct": 0.366
+      },
+      "away_stats": {
+        "ppg": 85.3,
+        "pace": 69.5,
+        "efg_pct": 0.584,
+        "to_rate": 0.17,
+        "orb_pct": 0.294,
+        "ft_rate": 0.44,
+        "opp_ppg": 66.6,
+        "fg_pct": 0.515,
+        "three_pct": 0.359
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-18 23:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Simon Skjodt Assembly Hall",
+      "neutral_site": false,
+      "home_rank": 15,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "Georgia State Panthers",
+      "home_eff": {
+        "offensiveRating": 114.5,
+        "defensiveRating": 97.5,
+        "netRating": 16.9
+      },
+      "away_eff": {
+        "offensiveRating": 109.7,
+        "defensiveRating": 111.8,
+        "netRating": -2.2
+      },
+      "home_stats": {
+        "ppg": 79.18181818181819,
+        "pace": 69.2,
+        "efg_pct": 0.545,
+        "to_rate": 0.16,
+        "orb_pct": 0.273,
+        "ft_rate": 0.387,
+        "opp_ppg": 67.0,
+        "fg_pct": 0.47200000000000003,
+        "three_pct": 0.369
+      },
+      "away_stats": {
+        "ppg": 80.18181818181819,
+        "pace": 68.0,
+        "efg_pct": 0.552,
+        "to_rate": 0.15,
+        "orb_pct": 0.309,
+        "ft_rate": 0.26899999999999996,
+        "opp_ppg": 74.63636363636364,
+        "fg_pct": 0.467,
+        "three_pct": 0.375
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-19 00:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Petersen Events Center",
+      "neutral_site": false,
+      "home_rank": 23,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "LSU Tigers",
+      "away_team": "High Point Panthers",
+      "home_eff": {
+        "offensiveRating": 117.9,
+        "defensiveRating": 98.4,
+        "netRating": 19.5
+      },
+      "away_eff": {
+        "offensiveRating": 111.0,
+        "defensiveRating": 97.8,
+        "netRating": 13.2
+      },
+      "home_stats": {
+        "ppg": 90.7,
+        "pace": 71.2,
+        "efg_pct": 0.578,
+        "to_rate": 0.16,
+        "orb_pct": 0.287,
+        "ft_rate": 0.441,
+        "opp_ppg": 70.1,
+        "fg_pct": 0.51,
+        "three_pct": 0.359
+      },
+      "away_stats": {
+        "ppg": 82.45454545454545,
+        "pace": 68.8,
+        "efg_pct": 0.5489999999999999,
+        "to_rate": 0.17,
+        "orb_pct": 0.327,
+        "ft_rate": 0.42,
+        "opp_ppg": 62.09090909090909,
+        "fg_pct": 0.493,
+        "three_pct": 0.303
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-19 01:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Pete Maravich Assembly Center",
+      "neutral_site": false,
+      "home_rank": 14,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Ohio State Buckeyes",
+      "away_team": "Kansas Jayhawks",
+      "home_eff": {
+        "offensiveRating": 118.5,
+        "defensiveRating": 104.9,
+        "netRating": 13.5
+      },
+      "away_eff": {
+        "offensiveRating": 119.8,
+        "defensiveRating": 92.2,
+        "netRating": 27.7
+      },
+      "home_stats": {
+        "ppg": 82.0,
+        "pace": 69.4,
+        "efg_pct": 0.5479999999999999,
+        "to_rate": 0.16,
+        "orb_pct": 0.294,
+        "ft_rate": 0.369,
+        "opp_ppg": 72.2,
+        "fg_pct": 0.467,
+        "three_pct": 0.34
+      },
+      "away_stats": {
+        "ppg": 87.0,
+        "pace": 72.2,
+        "efg_pct": 0.562,
+        "to_rate": 0.17,
+        "orb_pct": 0.302,
+        "ft_rate": 0.445,
+        "opp_ppg": 66.8,
+        "fg_pct": 0.506,
+        "three_pct": 0.337
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-19 17:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Madison Square Garden",
+      "neutral_site": true,
+      "home_rank": null,
+      "away_rank": 5,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Louisville Cardinals",
+      "away_team": "Eastern Michigan Eagles",
+      "home_eff": {
+        "offensiveRating": 120.8,
+        "defensiveRating": 104.1,
+        "netRating": 16.7
+      },
+      "away_eff": {
+        "offensiveRating": 106.4,
+        "defensiveRating": 109.6,
+        "netRating": -3.2
+      },
+      "home_stats": {
+        "ppg": 83.5,
+        "pace": 69.8,
+        "efg_pct": 0.547,
+        "to_rate": 0.17,
+        "orb_pct": 0.355,
+        "ft_rate": 0.364,
+        "opp_ppg": 74.9,
+        "fg_pct": 0.474,
+        "three_pct": 0.324
+      },
+      "away_stats": {
+        "ppg": 73.3,
+        "pace": 66.0,
+        "efg_pct": 0.515,
+        "to_rate": 0.21,
+        "orb_pct": 0.33399999999999996,
+        "ft_rate": 0.456,
+        "opp_ppg": 67.9,
+        "fg_pct": 0.45399999999999996,
+        "three_pct": 0.34600000000000003
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-19 18:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "KFC Yum! Center",
+      "neutral_site": false,
+      "home_rank": 18,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "UCLA Bruins",
+      "away_team": "Quinnipiac Bobcats",
+      "home_eff": {
+        "offensiveRating": 120.9,
+        "defensiveRating": 95.7,
+        "netRating": 25.3
+      },
+      "away_eff": {
+        "offensiveRating": 102.0,
+        "defensiveRating": 113.8,
+        "netRating": -11.8
+      },
+      "home_stats": {
+        "ppg": 89.1,
+        "pace": 69.1,
+        "efg_pct": 0.5539999999999999,
+        "to_rate": 0.13,
+        "orb_pct": 0.34700000000000003,
+        "ft_rate": 0.34600000000000003,
+        "opp_ppg": 66.2,
+        "fg_pct": 0.49200000000000005,
+        "three_pct": 0.36
+      },
+      "away_stats": {
+        "ppg": 70.9,
+        "pace": 66.6,
+        "efg_pct": 0.475,
+        "to_rate": 0.17,
+        "orb_pct": 0.341,
+        "ft_rate": 0.321,
+        "opp_ppg": 74.8,
+        "fg_pct": 0.40700000000000003,
+        "three_pct": 0.36700000000000005
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-19 21:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Pauley Pavilion",
+      "neutral_site": false,
+      "home_rank": 12,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "USC Trojans",
+      "away_team": "Jacksonville Dolphins",
+      "home_eff": {
+        "offensiveRating": 117.0,
+        "defensiveRating": 92.8,
+        "netRating": 24.2
+      },
+      "away_eff": {
+        "offensiveRating": 106.3,
+        "defensiveRating": 117.3,
+        "netRating": -10.9
+      },
+      "home_stats": {
+        "ppg": 84.9090909090909,
+        "pace": 71.4,
+        "efg_pct": 0.541,
+        "to_rate": 0.18,
+        "orb_pct": 0.3,
+        "ft_rate": 0.503,
+        "opp_ppg": 65.45454545454545,
+        "fg_pct": 0.47200000000000003,
+        "three_pct": 0.38799999999999996
+      },
+      "away_stats": {
+        "ppg": 75.72727272727273,
+        "pace": 68.0,
+        "efg_pct": 0.489,
+        "to_rate": 0.14,
+        "orb_pct": 0.326,
+        "ft_rate": 0.321,
+        "opp_ppg": 80.0,
+        "fg_pct": 0.424,
+        "three_pct": 0.312
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-19 21:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Galen Center",
+      "neutral_site": false,
+      "home_rank": 22,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Michigan State Spartans",
+      "away_team": "Gonzaga Bulldogs",
+      "home_eff": {
+        "offensiveRating": 116.1,
+        "defensiveRating": 99.0,
+        "netRating": 17.1
+      },
+      "away_eff": {
+        "offensiveRating": 118.9,
+        "defensiveRating": 99.0,
+        "netRating": 19.9
+      },
+      "home_stats": {
+        "ppg": 81.3,
+        "pace": 68.6,
+        "efg_pct": 0.551,
+        "to_rate": 0.17,
+        "orb_pct": 0.316,
+        "ft_rate": 0.525,
+        "opp_ppg": 66.3,
+        "fg_pct": 0.475,
+        "three_pct": 0.384
+      },
+      "away_stats": {
+        "ppg": 88.5,
+        "pace": 71.4,
+        "efg_pct": 0.5660000000000001,
+        "to_rate": 0.14,
+        "orb_pct": 0.285,
+        "ft_rate": 0.371,
+        "opp_ppg": 71.9,
+        "fg_pct": 0.503,
+        "three_pct": 0.364
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-19 22:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Acrisure Arena",
+      "neutral_site": true,
+      "home_rank": 4,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Arizona Wildcats",
+      "away_team": "Arkansas Razorbacks",
+      "home_eff": {
+        "offensiveRating": 121.0,
+        "defensiveRating": 97.7,
+        "netRating": 23.3
+      },
+      "away_eff": {
+        "offensiveRating": 116.1,
+        "defensiveRating": 103.5,
+        "netRating": 12.6
+      },
+      "home_stats": {
+        "ppg": 85.7,
+        "pace": 72.3,
+        "efg_pct": 0.564,
+        "to_rate": 0.16,
+        "orb_pct": 0.26,
+        "ft_rate": 0.415,
+        "opp_ppg": 72.4,
+        "fg_pct": 0.499,
+        "three_pct": 0.365
+      },
+      "away_stats": {
+        "ppg": 82.2,
+        "pace": 68.3,
+        "efg_pct": 0.569,
+        "to_rate": 0.15,
+        "orb_pct": 0.325,
+        "ft_rate": 0.349,
+        "opp_ppg": 68.5,
+        "fg_pct": 0.503,
+        "three_pct": 0.369
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-19 23:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Mortgage Matchup Center",
+      "neutral_site": true,
+      "home_rank": 13,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Ole Miss Rebels",
+      "away_team": "NC State Wolfpack",
+      "home_eff": {
+        "offensiveRating": 114.4,
+        "defensiveRating": 90.9,
+        "netRating": 23.5
+      },
+      "away_eff": {
+        "offensiveRating": 122.3,
+        "defensiveRating": 107.0,
+        "netRating": 15.3
+      },
+      "home_stats": {
+        "ppg": 83.44444444444444,
+        "pace": 70.7,
+        "efg_pct": 0.5429999999999999,
+        "to_rate": 0.15,
+        "orb_pct": 0.318,
+        "ft_rate": 0.281,
+        "opp_ppg": 61.888888888888886,
+        "fg_pct": 0.489,
+        "three_pct": 0.35
+      },
+      "away_stats": {
+        "ppg": 83.2,
+        "pace": 65.3,
+        "efg_pct": 0.573,
+        "to_rate": 0.16,
+        "orb_pct": 0.326,
+        "ft_rate": 0.34600000000000003,
+        "opp_ppg": 69.0,
+        "fg_pct": 0.488,
+        "three_pct": 0.389
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-20 00:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Mississippi Coliseum",
+      "neutral_site": true,
+      "home_rank": 21,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "St. John's Red Storm",
+      "away_team": "DePaul Blue Demons",
+      "home_eff": {
+        "offensiveRating": 118.9,
+        "defensiveRating": 95.0,
+        "netRating": 24.0
+      },
+      "away_eff": {
+        "offensiveRating": 111.8,
+        "defensiveRating": 95.2,
+        "netRating": 16.6
+      },
+      "home_stats": {
+        "ppg": 88.27272727272727,
+        "pace": 73.2,
+        "efg_pct": 0.556,
+        "to_rate": 0.15,
+        "orb_pct": 0.312,
+        "ft_rate": 0.336,
+        "opp_ppg": 67.45454545454545,
+        "fg_pct": 0.486,
+        "three_pct": 0.344
+      },
+      "away_stats": {
+        "ppg": 75.3,
+        "pace": 65.6,
+        "efg_pct": 0.51,
+        "to_rate": 0.18,
+        "orb_pct": 0.318,
+        "ft_rate": 0.365,
+        "opp_ppg": 58.6,
+        "fg_pct": 0.42200000000000004,
+        "three_pct": 0.324
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-20 01:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Madison Square Garden",
+      "neutral_site": false,
+      "home_rank": 7,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Florida State Seminoles",
+      "away_team": "Houston Cougars",
+      "home_eff": {
+        "offensiveRating": 121.1,
+        "defensiveRating": 105.2,
+        "netRating": 15.8
+      },
+      "away_eff": {
+        "offensiveRating": 123.8,
+        "defensiveRating": 90.2,
+        "netRating": 33.6
+      },
+      "home_stats": {
+        "ppg": 89.2,
+        "pace": 70.9,
+        "efg_pct": 0.544,
+        "to_rate": 0.17,
+        "orb_pct": 0.35100000000000003,
+        "ft_rate": 0.547,
+        "opp_ppg": 71.3,
+        "fg_pct": 0.48200000000000004,
+        "three_pct": 0.324
+      },
+      "away_stats": {
+        "ppg": 85.54545454545455,
+        "pace": 67.0,
+        "efg_pct": 0.563,
+        "to_rate": 0.15,
+        "orb_pct": 0.34600000000000003,
+        "ft_rate": 0.39299999999999996,
+        "opp_ppg": 61.27272727272727,
+        "fg_pct": 0.508,
+        "three_pct": 0.391
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-20 18:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "VyStar Veterans Memorial Arena",
+      "neutral_site": true,
+      "home_rank": null,
+      "away_rank": 1,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Virginia Cavaliers",
+      "away_team": "UConn Huskies",
+      "home_eff": {
+        "offensiveRating": 119.3,
+        "defensiveRating": 96.5,
+        "netRating": 22.8
+      },
+      "away_eff": {
+        "offensiveRating": 119.1,
+        "defensiveRating": 96.5,
+        "netRating": 22.6
+      },
+      "home_stats": {
+        "ppg": 84.81818181818181,
+        "pace": 69.6,
+        "efg_pct": 0.557,
+        "to_rate": 0.18,
+        "orb_pct": 0.369,
+        "ft_rate": 0.303,
+        "opp_ppg": 65.18181818181819,
+        "fg_pct": 0.474,
+        "three_pct": 0.353
+      },
+      "away_stats": {
+        "ppg": 81.88888888888889,
+        "pace": 67.6,
+        "efg_pct": 0.526,
+        "to_rate": 0.15,
+        "orb_pct": 0.38,
+        "ft_rate": 0.369,
+        "opp_ppg": 64.77777777777777,
+        "fg_pct": 0.449,
+        "three_pct": 0.316
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-20 20:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Madison Square Garden",
+      "neutral_site": true,
+      "home_rank": 11,
+      "away_rank": 20,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Tennessee Volunteers",
+      "away_team": "Marist Red Foxes",
+      "home_eff": {
+        "offensiveRating": 111.9,
+        "defensiveRating": 96.0,
+        "netRating": 15.9
+      },
+      "away_eff": {
+        "offensiveRating": 95.1,
+        "defensiveRating": 107.5,
+        "netRating": -12.4
+      },
+      "home_stats": {
+        "ppg": 75.8,
+        "pace": 68.1,
+        "efg_pct": 0.5529999999999999,
+        "to_rate": 0.2,
+        "orb_pct": 0.258,
+        "ft_rate": 0.38299999999999995,
+        "opp_ppg": 64.7,
+        "fg_pct": 0.493,
+        "three_pct": 0.335
+      },
+      "away_stats": {
+        "ppg": 61.44444444444444,
+        "pace": 65.1,
+        "efg_pct": 0.449,
+        "to_rate": 0.2,
+        "orb_pct": 0.293,
+        "ft_rate": 0.354,
+        "opp_ppg": 66.33333333333333,
+        "fg_pct": 0.392,
+        "three_pct": 0.293
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-20 21:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Food City Center",
+      "neutral_site": false,
+      "home_rank": 17,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Nebraska Cornhuskers",
+      "away_team": "Fairleigh Dickinson Knights",
+      "home_eff": {
+        "offensiveRating": 121.0,
+        "defensiveRating": 99.8,
+        "netRating": 21.3
+      },
+      "away_eff": {
+        "offensiveRating": 104.4,
+        "defensiveRating": 113.6,
+        "netRating": -9.1
+      },
+      "home_stats": {
+        "ppg": 87.0,
+        "pace": 69.8,
+        "efg_pct": 0.608,
+        "to_rate": 0.16,
+        "orb_pct": 0.263,
+        "ft_rate": 0.36,
+        "opp_ppg": 67.7,
+        "fg_pct": 0.52,
+        "three_pct": 0.384
+      },
+      "away_stats": {
+        "ppg": 75.72727272727273,
+        "pace": 67.6,
+        "efg_pct": 0.537,
+        "to_rate": 0.17,
+        "orb_pct": 0.245,
+        "ft_rate": 0.37200000000000005,
+        "opp_ppg": 74.36363636363636,
+        "fg_pct": 0.466,
+        "three_pct": 0.348
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-20 21:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Pinnacle Bank Arena",
+      "neutral_site": false,
+      "home_rank": 24,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Missouri Tigers",
+      "away_team": "Illinois Fighting Illini",
+      "home_eff": {
+        "offensiveRating": 118.2,
+        "defensiveRating": 101.9,
+        "netRating": 16.3
+      },
+      "away_eff": {
+        "offensiveRating": 136.4,
+        "defensiveRating": 95.0,
+        "netRating": 41.4
+      },
+      "home_stats": {
+        "ppg": 85.3,
+        "pace": 69.5,
+        "efg_pct": 0.584,
+        "to_rate": 0.17,
+        "orb_pct": 0.294,
+        "ft_rate": 0.44,
+        "opp_ppg": 66.6,
+        "fg_pct": 0.515,
+        "three_pct": 0.359
+      },
+      "away_stats": {
+        "ppg": 106.1,
+        "pace": 76.1,
+        "efg_pct": 0.621,
+        "to_rate": 0.13,
+        "orb_pct": 0.33,
+        "ft_rate": 0.305,
+        "opp_ppg": 71.9,
+        "fg_pct": 0.525,
+        "three_pct": 0.376
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-21 00:30:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Enterprise Center",
+      "neutral_site": true,
+      "home_rank": null,
+      "away_rank": 2,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Miami Hurricanes",
+      "away_team": "South Carolina Upstate Spartans",
+      "home_eff": {
+        "offensiveRating": 118.0,
+        "defensiveRating": 91.1,
+        "netRating": 27.0
+      },
+      "away_eff": {
+        "offensiveRating": 96.5,
+        "defensiveRating": 111.0,
+        "netRating": -14.5
+      },
+      "home_stats": {
+        "ppg": 90.18181818181819,
+        "pace": 73.1,
+        "efg_pct": 0.56,
+        "to_rate": 0.15,
+        "orb_pct": 0.32,
+        "ft_rate": 0.319,
+        "opp_ppg": 63.90909090909091,
+        "fg_pct": 0.503,
+        "three_pct": 0.337
+      },
+      "away_stats": {
+        "ppg": 72.83333333333333,
+        "pace": 70.3,
+        "efg_pct": 0.496,
+        "to_rate": 0.2,
+        "orb_pct": 0.306,
+        "ft_rate": 0.342,
+        "opp_ppg": 73.58333333333333,
+        "fg_pct": 0.442,
+        "three_pct": 0.287
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-21 18:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Watsco Center",
+      "neutral_site": false,
+      "home_rank": 16,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Vanderbilt Commodores",
+      "away_team": "Milwaukee Panthers",
+      "home_eff": {
+        "offensiveRating": 121.0,
+        "defensiveRating": 89.4,
+        "netRating": 31.6
+      },
+      "away_eff": {
+        "offensiveRating": 108.4,
+        "defensiveRating": 114.8,
+        "netRating": -6.4
+      },
+      "home_stats": {
+        "ppg": 89.1,
+        "pace": 62.2,
+        "efg_pct": 0.597,
+        "to_rate": 0.17,
+        "orb_pct": 0.315,
+        "ft_rate": 0.36,
+        "opp_ppg": 62.4,
+        "fg_pct": 0.523,
+        "three_pct": 0.36200000000000004
+      },
+      "away_stats": {
+        "ppg": 72.9090909090909,
+        "pace": 68.0,
+        "efg_pct": 0.505,
+        "to_rate": 0.16,
+        "orb_pct": 0.29100000000000004,
+        "ft_rate": 0.276,
+        "opp_ppg": 81.81818181818181,
+        "fg_pct": 0.444,
+        "three_pct": 0.34299999999999997
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-21 22:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Memorial Gymnasium (TN)",
+      "neutral_site": false,
+      "home_rank": 10,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Duke Blue Devils",
+      "away_team": "Texas Tech Red Raiders",
+      "home_eff": {
+        "offensiveRating": 116.3,
+        "defensiveRating": 91.2,
+        "netRating": 25.1
+      },
+      "away_eff": {
+        "offensiveRating": 109.9,
+        "defensiveRating": 86.4,
+        "netRating": 23.5
+      },
+      "home_stats": {
+        "ppg": 81.9,
+        "pace": 70.8,
+        "efg_pct": 0.524,
+        "to_rate": 0.19,
+        "orb_pct": 0.312,
+        "ft_rate": 0.491,
+        "opp_ppg": 63.6,
+        "fg_pct": 0.45799999999999996,
+        "three_pct": 0.304
+      },
+      "away_stats": {
+        "ppg": 77.0,
+        "pace": 68.4,
+        "efg_pct": 0.514,
+        "to_rate": 0.16,
+        "orb_pct": 0.33799999999999997,
+        "ft_rate": 0.37,
+        "opp_ppg": 55.55555555555556,
+        "fg_pct": 0.43700000000000006,
+        "three_pct": 0.317
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-22 00:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Madison Square Garden",
+      "neutral_site": true,
+      "home_rank": 6,
+      "away_rank": 8,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "Cleveland State Vikings",
+      "home_eff": {
+        "offensiveRating": 114.5,
+        "defensiveRating": 97.5,
+        "netRating": 16.9
+      },
+      "away_eff": {
+        "offensiveRating": 102.8,
+        "defensiveRating": 115.2,
+        "netRating": -12.4
+      },
+      "home_stats": {
+        "ppg": 79.18181818181819,
+        "pace": 69.2,
+        "efg_pct": 0.545,
+        "to_rate": 0.16,
+        "orb_pct": 0.273,
+        "ft_rate": 0.387,
+        "opp_ppg": 67.0,
+        "fg_pct": 0.47200000000000003,
+        "three_pct": 0.369
+      },
+      "away_stats": {
+        "ppg": 72.5,
+        "pace": 67.5,
+        "efg_pct": 0.527,
+        "to_rate": 0.2,
+        "orb_pct": 0.29600000000000004,
+        "ft_rate": 0.349,
+        "opp_ppg": 76.9,
+        "fg_pct": 0.475,
+        "three_pct": 0.297
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-22 00:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Petersen Events Center",
+      "neutral_site": false,
+      "home_rank": 23,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Texas Longhorns",
+      "away_team": "Prairie View A&M Panthers",
+      "home_eff": {
+        "offensiveRating": 118.9,
+        "defensiveRating": 92.7,
+        "netRating": 26.3
+      },
+      "away_eff": {
+        "offensiveRating": 99.2,
+        "defensiveRating": 109.5,
+        "netRating": -10.3
+      },
+      "home_stats": {
+        "ppg": 89.2,
+        "pace": 71.6,
+        "efg_pct": 0.588,
+        "to_rate": 0.19,
+        "orb_pct": 0.32299999999999995,
+        "ft_rate": 0.5529999999999999,
+        "opp_ppg": 63.3,
+        "fg_pct": 0.532,
+        "three_pct": 0.35
+      },
+      "away_stats": {
+        "ppg": 69.6,
+        "pace": 70.4,
+        "efg_pct": 0.48700000000000004,
+        "to_rate": 0.18,
+        "orb_pct": 0.318,
+        "ft_rate": 0.299,
+        "opp_ppg": 76.1,
+        "fg_pct": 0.446,
+        "three_pct": 0.32
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-22 01:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Moody Center",
+      "neutral_site": false,
+      "home_rank": 3,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Arizona Wildcats",
+      "away_team": "Northern Illinois Huskies",
+      "home_eff": {
+        "offensiveRating": 121.0,
+        "defensiveRating": 97.7,
+        "netRating": 23.3
+      },
+      "away_eff": {
+        "offensiveRating": 119.2,
+        "defensiveRating": 111.9,
+        "netRating": 7.3
+      },
+      "home_stats": {
+        "ppg": 85.7,
+        "pace": 72.3,
+        "efg_pct": 0.564,
+        "to_rate": 0.16,
+        "orb_pct": 0.26,
+        "ft_rate": 0.415,
+        "opp_ppg": 72.4,
+        "fg_pct": 0.499,
+        "three_pct": 0.365
+      },
+      "away_stats": {
+        "ppg": 76.9090909090909,
+        "pace": 63.2,
+        "efg_pct": 0.525,
+        "to_rate": 0.15,
+        "orb_pct": 0.377,
+        "ft_rate": 0.332,
+        "opp_ppg": 71.18181818181819,
+        "fg_pct": 0.433,
+        "three_pct": 0.366
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-22 02:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "McKale Center at ALKEME Arena",
+      "neutral_site": false,
+      "home_rank": 13,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "UCLA Bruins",
+      "away_team": "UC Riverside Highlanders",
+      "home_eff": {
+        "offensiveRating": 120.9,
+        "defensiveRating": 95.7,
+        "netRating": 25.3
+      },
+      "away_eff": {
+        "offensiveRating": 97.5,
+        "defensiveRating": 102.3,
+        "netRating": -4.7
+      },
+      "home_stats": {
+        "ppg": 89.1,
+        "pace": 69.1,
+        "efg_pct": 0.5539999999999999,
+        "to_rate": 0.13,
+        "orb_pct": 0.34700000000000003,
+        "ft_rate": 0.34600000000000003,
+        "opp_ppg": 66.2,
+        "fg_pct": 0.49200000000000005,
+        "three_pct": 0.36
+      },
+      "away_stats": {
+        "ppg": 77.33333333333333,
+        "pace": 74.2,
+        "efg_pct": 0.46399999999999997,
+        "to_rate": 0.15,
+        "orb_pct": 0.36,
+        "ft_rate": 0.318,
+        "opp_ppg": 68.77777777777777,
+        "fg_pct": 0.40399999999999997,
+        "three_pct": 0.27699999999999997
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-22 21:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Pauley Pavilion",
+      "neutral_site": false,
+      "home_rank": 12,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Southern Miss Golden Eagles",
+      "home_eff": {
+        "offensiveRating": 114.4,
+        "defensiveRating": 90.9,
+        "netRating": 23.5
+      },
+      "away_eff": {
+        "offensiveRating": 104.8,
+        "defensiveRating": 112.7,
+        "netRating": -7.9
+      },
+      "home_stats": {
+        "ppg": 83.44444444444444,
+        "pace": 70.7,
+        "efg_pct": 0.5429999999999999,
+        "to_rate": 0.15,
+        "orb_pct": 0.318,
+        "ft_rate": 0.281,
+        "opp_ppg": 61.888888888888886,
+        "fg_pct": 0.489,
+        "three_pct": 0.35
+      },
+      "away_stats": {
+        "ppg": 78.16666666666667,
+        "pace": 73.3,
+        "efg_pct": 0.491,
+        "to_rate": 0.2,
+        "orb_pct": 0.331,
+        "ft_rate": 0.5,
+        "opp_ppg": 80.83333333333333,
+        "fg_pct": 0.43799999999999994,
+        "three_pct": 0.306
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-22 21:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Mississippi Coast Coliseum",
+      "neutral_site": true,
+      "home_rank": 21,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Michigan State Spartans",
+      "away_team": "Oakland Golden Grizzlies",
+      "home_eff": {
+        "offensiveRating": 116.1,
+        "defensiveRating": 99.0,
+        "netRating": 17.1
+      },
+      "away_eff": {
+        "offensiveRating": 105.0,
+        "defensiveRating": 120.6,
+        "netRating": -15.6
+      },
+      "home_stats": {
+        "ppg": 81.3,
+        "pace": 68.6,
+        "efg_pct": 0.551,
+        "to_rate": 0.17,
+        "orb_pct": 0.316,
+        "ft_rate": 0.525,
+        "opp_ppg": 66.3,
+        "fg_pct": 0.475,
+        "three_pct": 0.384
+      },
+      "away_stats": {
+        "ppg": 68.75,
+        "pace": 67.7,
+        "efg_pct": 0.466,
+        "to_rate": 0.19,
+        "orb_pct": 0.38299999999999995,
+        "ft_rate": 0.36700000000000005,
+        "opp_ppg": 89.16666666666667,
+        "fg_pct": 0.41100000000000003,
+        "three_pct": 0.29100000000000004
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-22 23:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Breslin Center",
+      "neutral_site": false,
+      "home_rank": 4,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Kansas Jayhawks",
+      "away_team": "Indiana State Sycamores",
+      "home_eff": {
+        "offensiveRating": 119.8,
+        "defensiveRating": 92.2,
+        "netRating": 27.7
+      },
+      "away_eff": {
+        "offensiveRating": 100.0,
+        "defensiveRating": 109.3,
+        "netRating": -9.3
+      },
+      "home_stats": {
+        "ppg": 87.0,
+        "pace": 72.2,
+        "efg_pct": 0.562,
+        "to_rate": 0.17,
+        "orb_pct": 0.302,
+        "ft_rate": 0.445,
+        "opp_ppg": 66.8,
+        "fg_pct": 0.506,
+        "three_pct": 0.337
+      },
+      "away_stats": {
+        "ppg": 75.7,
+        "pace": 68.2,
+        "efg_pct": 0.525,
+        "to_rate": 0.16,
+        "orb_pct": 0.292,
+        "ft_rate": 0.33299999999999996,
+        "opp_ppg": 65.5,
+        "fg_pct": 0.45799999999999996,
+        "three_pct": 0.33899999999999997
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-22 23:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Allen Fieldhouse",
+      "neutral_site": false,
+      "home_rank": 5,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "LSU Tigers",
+      "away_team": "Louisiana Ragin' Cajuns",
+      "home_eff": {
+        "offensiveRating": 117.9,
+        "defensiveRating": 98.4,
+        "netRating": 19.5
+      },
+      "away_eff": {
+        "offensiveRating": 96.8,
+        "defensiveRating": 108.0,
+        "netRating": -11.2
+      },
+      "home_stats": {
+        "ppg": 90.7,
+        "pace": 71.2,
+        "efg_pct": 0.578,
+        "to_rate": 0.16,
+        "orb_pct": 0.287,
+        "ft_rate": 0.441,
+        "opp_ppg": 70.1,
+        "fg_pct": 0.51,
+        "three_pct": 0.359
+      },
+      "away_stats": {
+        "ppg": 63.333333333333336,
+        "pace": 65.2,
+        "efg_pct": 0.449,
+        "to_rate": 0.21,
+        "orb_pct": 0.36700000000000005,
+        "ft_rate": 0.41,
+        "opp_ppg": 62.111111111111114,
+        "fg_pct": 0.384,
+        "three_pct": 0.308
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-22 23:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Pete Maravich Assembly Center",
+      "neutral_site": false,
+      "home_rank": 14,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "Indiana Hoosiers",
+      "away_team": "Fairleigh Dickinson Knights",
+      "home_eff": {
+        "offensiveRating": 124.1,
+        "defensiveRating": 98.9,
+        "netRating": 25.3
+      },
+      "away_eff": {
+        "offensiveRating": 104.4,
+        "defensiveRating": 113.6,
+        "netRating": -9.1
+      },
+      "home_stats": {
+        "ppg": 87.0909090909091,
+        "pace": 66.9,
+        "efg_pct": 0.562,
+        "to_rate": 0.16,
+        "orb_pct": 0.36,
+        "ft_rate": 0.462,
+        "opp_ppg": 66.72727272727273,
+        "fg_pct": 0.49,
+        "three_pct": 0.366
+      },
+      "away_stats": {
+        "ppg": 75.72727272727273,
+        "pace": 67.6,
+        "efg_pct": 0.537,
+        "to_rate": 0.17,
+        "orb_pct": 0.245,
+        "ft_rate": 0.37200000000000005,
+        "opp_ppg": 74.36363636363636,
+        "fg_pct": 0.466,
+        "three_pct": 0.348
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-23 00:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Simon Skjodt Assembly Hall",
+      "neutral_site": false,
+      "home_rank": 15,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "BYU Cougars",
+      "away_team": "La Salle Explorers",
+      "home_eff": {
+        "offensiveRating": 121.5,
+        "defensiveRating": 104.1,
+        "netRating": 17.4
+      },
+      "away_eff": {
+        "offensiveRating": 107.5,
+        "defensiveRating": 114.2,
+        "netRating": -6.7
+      },
+      "home_stats": {
+        "ppg": 88.8,
+        "pace": 71.6,
+        "efg_pct": 0.585,
+        "to_rate": 0.17,
+        "orb_pct": 0.33399999999999996,
+        "ft_rate": 0.341,
+        "opp_ppg": 74.1,
+        "fg_pct": 0.49200000000000005,
+        "three_pct": 0.368
+      },
+      "away_stats": {
+        "ppg": 77.54545454545455,
+        "pace": 68.8,
+        "efg_pct": 0.491,
+        "to_rate": 0.17,
+        "orb_pct": 0.369,
+        "ft_rate": 0.37799999999999995,
+        "opp_ppg": 75.27272727272727,
+        "fg_pct": 0.413,
+        "three_pct": 0.326
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-23 02:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Marriott Center",
+      "neutral_site": false,
+      "home_rank": 19,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    },
+    {
+      "home_team": "USC Trojans",
+      "away_team": "Western Michigan Broncos",
+      "home_eff": {
+        "offensiveRating": 117.0,
+        "defensiveRating": 92.8,
+        "netRating": 24.2
+      },
+      "away_eff": {
+        "offensiveRating": 108.6,
+        "defensiveRating": 103.5,
+        "netRating": 5.1
+      },
+      "home_stats": {
+        "ppg": 84.9090909090909,
+        "pace": 71.4,
+        "efg_pct": 0.541,
+        "to_rate": 0.18,
+        "orb_pct": 0.3,
+        "ft_rate": 0.503,
+        "opp_ppg": 65.45454545454545,
+        "fg_pct": 0.47200000000000003,
+        "three_pct": 0.38799999999999996
+      },
+      "away_stats": {
+        "ppg": 78.6,
+        "pace": 68.1,
+        "efg_pct": 0.565,
+        "to_rate": 0.2,
+        "orb_pct": 0.28600000000000003,
+        "ft_rate": 0.314,
+        "opp_ppg": 64.6,
+        "fg_pct": 0.475,
+        "three_pct": 0.375
+      },
+      "betting_spread": null,
+      "betting_over_under": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "game_date": "2026-12-23 03:00:00+00:00",
+      "status": "STATUS_SCHEDULED",
+      "venue": "Galen Center",
+      "neutral_site": false,
+      "home_rank": 22,
+      "away_rank": null,
+      "season_used": 2027,
+      "predictions": {}
+    }
+  ]
+}

@@ -1,59 +1,6 @@
 [
   {
     "game_info": {
-      "game_id": 401906856,
-      "home_team": "Purdue Boilermakers",
-      "away_team": "Tennessee Volunteers",
-      "date": "2026-12-12 01:00:00+00:00",
-      "venue": "Mackey Arena",
-      "home_rank": 99,
-      "away_rank": 17,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 108.3,
-        "defensiveRating": 108.3
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "home_moneyline": 104,
-      "away_moneyline": -125,
-      "home_ml": 104,
-      "away_ml": -125,
-      "home_spread": 1.5,
-      "away_spread": -1.5,
-      "total_line": 135.5,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 7.199999999999999,
-        "kenpom_ortg_diff": 8.299999999999983,
-        "kenpom_drtg_diff": 1.0999999999999943,
-        "kenpom_adjt_diff": -1.0999999999999943,
-        "kenpom_luck_diff": 0.129,
-        "kenpom_sos_diff": 1.9499999999999993,
-        "bart_oe_diff": 1.5585096991095213,
-        "bart_de_diff": 3.511732132450021,
-        "net_rank_diff": -11.0,
-        "net_winpct_diff": 0.10476190476190483,
-        "net_q1wins_diff": 5,
-        "net_q1pct_diff": 0.20394736842105265
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.436725",
-    "season": 2025
-  },
-  {
-    "game_info": {
       "game_id": 401920313,
       "home_team": "Florida Gators",
       "away_team": "Georgia Tech Yellow Jackets",
@@ -71,6 +18,13 @@
       },
       "home_stats": null,
       "away_stats": null,
+      "home_moneyline": -8000,
+      "away_moneyline": 2200,
+      "home_ml": -8000,
+      "away_ml": 2200,
+      "home_spread": -23.5,
+      "away_spread": 23.5,
+      "total_line": 155.5,
       "advanced_diffs": {
         "kenpom_netrtg_diff": 26.44,
         "kenpom_ortg_diff": 16.0,
@@ -95,7 +49,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.451980",
+    "generated_at": "2026-12-12T01:26:48.269841",
     "season": 2025
   },
   {
@@ -117,6 +71,13 @@
       },
       "home_stats": null,
       "away_stats": null,
+      "home_moneyline": -1100,
+      "away_moneyline": 720,
+      "home_ml": -1100,
+      "away_ml": 720,
+      "home_spread": -13.0,
+      "away_spread": 13.0,
+      "total_line": 157.5,
       "advanced_diffs": {
         "kenpom_netrtg_diff": 3.5700000000000003,
         "kenpom_ortg_diff": 1.8999999999999915,
@@ -141,7 +102,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.467090",
+    "generated_at": "2026-12-12T01:26:48.282860",
     "season": 2025
   },
   {
@@ -163,6 +124,13 @@
       },
       "home_stats": null,
       "away_stats": null,
+      "home_moneyline": -50000,
+      "away_moneyline": 3500,
+      "home_ml": -50000,
+      "away_ml": 3500,
+      "home_spread": -30.0,
+      "away_spread": 30.0,
+      "total_line": 174.0,
       "advanced_diffs": {
         "kenpom_netrtg_diff": 0.0,
         "kenpom_ortg_diff": 0.0,
@@ -187,7 +155,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.480524",
+    "generated_at": "2026-12-12T01:26:48.294014",
     "season": 2025
   },
   {
@@ -233,7 +201,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.492501",
+    "generated_at": "2026-12-12T01:26:48.303734",
     "season": 2025
   },
   {
@@ -255,6 +223,13 @@
       },
       "home_stats": null,
       "away_stats": null,
+      "home_moneyline": -10000,
+      "away_moneyline": 3300,
+      "home_ml": -10000,
+      "away_ml": 3300,
+      "home_spread": -43.0,
+      "away_spread": 43.0,
+      "total_line": 158.0,
       "advanced_diffs": {
         "kenpom_netrtg_diff": 0.0,
         "kenpom_ortg_diff": 0.0,
@@ -279,7 +254,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.506033",
+    "generated_at": "2026-12-12T01:26:48.313502",
     "season": 2025
   },
   {
@@ -301,6 +276,13 @@
       },
       "home_stats": null,
       "away_stats": null,
+      "home_moneyline": -100000,
+      "away_moneyline": 3500,
+      "home_ml": -100000,
+      "away_ml": 3500,
+      "home_spread": -31.0,
+      "away_spread": 31.0,
+      "total_line": 151.0,
       "advanced_diffs": {
         "kenpom_netrtg_diff": 0.0,
         "kenpom_ortg_diff": 0.0,
@@ -325,7 +307,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.518192",
+    "generated_at": "2026-12-12T01:26:48.321905",
     "season": 2025
   },
   {
@@ -347,6 +329,13 @@
       },
       "home_stats": null,
       "away_stats": null,
+      "home_moneyline": -20000,
+      "away_moneyline": 2400,
+      "home_ml": -20000,
+      "away_ml": 2400,
+      "home_spread": -25.0,
+      "away_spread": 25.0,
+      "total_line": 173.0,
       "advanced_diffs": {
         "kenpom_netrtg_diff": 0.0,
         "kenpom_ortg_diff": 0.0,
@@ -371,7 +360,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.532029",
+    "generated_at": "2026-12-12T01:26:48.331439",
     "season": 2025
   },
   {
@@ -393,13 +382,13 @@
       },
       "home_stats": null,
       "away_stats": null,
-      "home_moneyline": 177,
-      "away_moneyline": -216,
-      "home_ml": 177,
-      "away_ml": -216,
+      "home_moneyline": 164,
+      "away_moneyline": -200,
+      "home_ml": 164,
+      "away_ml": -200,
       "home_spread": 4.5,
       "away_spread": -4.5,
-      "total_line": 172.5,
+      "total_line": 173.5,
       "advanced_diffs": {
         "kenpom_netrtg_diff": 0.0,
         "kenpom_ortg_diff": 0.0,
@@ -424,7 +413,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.545603",
+    "generated_at": "2026-12-12T01:26:48.340938",
     "season": 2025
   },
   {
@@ -446,13 +435,13 @@
       },
       "home_stats": null,
       "away_stats": null,
-      "home_moneyline": 107,
-      "away_moneyline": -129,
-      "home_ml": 107,
-      "away_ml": -129,
+      "home_moneyline": 112,
+      "away_moneyline": -136,
+      "home_ml": 112,
+      "away_ml": -136,
       "home_spread": 1.5,
       "away_spread": -1.5,
-      "total_line": 154.5,
+      "total_line": 153.5,
       "advanced_diffs": {
         "kenpom_netrtg_diff": -4.550000000000001,
         "kenpom_ortg_diff": -4.5,
@@ -477,7 +466,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.560963",
+    "generated_at": "2026-12-12T01:26:48.351770",
     "season": 2025
   },
   {
@@ -523,7 +512,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.574447",
+    "generated_at": "2026-12-12T01:26:48.361284",
     "season": 2025
   },
   {
@@ -545,13 +534,13 @@
       },
       "home_stats": null,
       "away_stats": null,
-      "home_moneyline": -133,
-      "away_moneyline": 110,
-      "home_ml": -133,
-      "away_ml": 110,
+      "home_moneyline": -114,
+      "away_moneyline": -106,
+      "home_ml": -114,
+      "away_ml": -106,
       "home_spread": -1.5,
       "away_spread": 1.5,
-      "total_line": 153.5,
+      "total_line": 152.5,
       "advanced_diffs": {
         "kenpom_netrtg_diff": 0.0,
         "kenpom_ortg_diff": 0.0,
@@ -576,41 +565,48 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.587911",
+    "generated_at": "2026-12-12T01:26:48.370806",
     "season": 2025
   },
   {
     "game_info": {
       "game_id": 401921690,
-      "home_team": "Missouri Tigers",
-      "away_team": "Nebraska Cornhuskers",
+      "home_team": "Nebraska Cornhuskers",
+      "away_team": "Missouri Tigers",
       "date": "2026-12-13 00:00:00+00:00",
       "venue": "T-Mobile Center",
-      "home_rank": 99,
-      "away_rank": 24,
+      "home_rank": 24,
+      "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
         "offensiveRating": 107.6,
         "defensiveRating": 107.6
       },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
       "home_stats": null,
       "away_stats": null,
+      "home_moneyline": -210,
+      "away_moneyline": 172,
+      "home_ml": -210,
+      "away_ml": 172,
+      "home_spread": 4.5,
+      "away_spread": -4.5,
+      "total_line": 151.0,
       "advanced_diffs": {
-        "kenpom_netrtg_diff": -12.700000000000001,
-        "kenpom_ortg_diff": -3.299999999999997,
-        "kenpom_drtg_diff": 9.400000000000006,
-        "kenpom_adjt_diff": -0.7000000000000028,
-        "kenpom_luck_diff": -0.053,
-        "kenpom_sos_diff": -3.35,
-        "bart_oe_diff": 1.4096767435457451,
-        "bart_de_diff": 3.559391164835745,
-        "net_rank_diff": 44.0,
-        "net_winpct_diff": -0.1875,
-        "net_q1wins_diff": -4,
-        "net_q1pct_diff": -0.1833333333333333
+        "kenpom_netrtg_diff": 12.700000000000001,
+        "kenpom_ortg_diff": 3.299999999999997,
+        "kenpom_drtg_diff": -9.400000000000006,
+        "kenpom_adjt_diff": 0.7000000000000028,
+        "kenpom_luck_diff": 0.053,
+        "kenpom_sos_diff": 3.35,
+        "bart_oe_diff": -1.4096767435457451,
+        "bart_de_diff": -3.559391164835745,
+        "net_rank_diff": -44.0,
+        "net_winpct_diff": 0.1875,
+        "net_q1wins_diff": 4,
+        "net_q1pct_diff": 0.1833333333333333
       }
     },
     "predictions": {
@@ -622,7 +618,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.603042",
+    "generated_at": "2026-12-12T01:26:48.382379",
     "season": 2025
   },
   {
@@ -644,13 +640,13 @@
       },
       "home_stats": null,
       "away_stats": null,
-      "home_moneyline": -101,
-      "away_moneyline": -120,
-      "home_ml": -101,
-      "away_ml": -120,
-      "home_spread": 1.5,
-      "away_spread": -1.5,
-      "total_line": 149.5,
+      "home_moneyline": -146,
+      "away_moneyline": 120,
+      "home_ml": -146,
+      "away_ml": 120,
+      "home_spread": -3.5,
+      "away_spread": 3.5,
+      "total_line": 148.5,
       "advanced_diffs": {
         "kenpom_netrtg_diff": 3.419999999999998,
         "kenpom_ortg_diff": 0.09999999999999432,
@@ -675,7 +671,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.618200",
+    "generated_at": "2026-12-12T01:26:48.393173",
     "season": 2025
   },
   {
@@ -721,7 +717,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.632035",
+    "generated_at": "2026-12-12T01:26:48.403099",
     "season": 2025
   },
   {
@@ -767,7 +763,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.645450",
+    "generated_at": "2026-12-12T01:26:48.412634",
     "season": 2025
   },
   {
@@ -813,7 +809,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.660357",
+    "generated_at": "2026-12-12T01:26:48.423587",
     "season": 2025
   },
   {
@@ -859,7 +855,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.675391",
+    "generated_at": "2026-12-12T01:26:48.434427",
     "season": 2025
   },
   {
@@ -905,7 +901,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.690530",
+    "generated_at": "2026-12-12T01:26:48.445406",
     "season": 2025
   },
   {
@@ -951,7 +947,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.702036",
+    "generated_at": "2026-12-12T01:26:48.453472",
     "season": 2025
   },
   {
@@ -997,7 +993,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.715427",
+    "generated_at": "2026-12-12T01:26:48.462995",
     "season": 2025
   },
   {
@@ -1043,7 +1039,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.726904",
+    "generated_at": "2026-12-12T01:26:48.470919",
     "season": 2025
   },
   {
@@ -1089,7 +1085,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.740478",
+    "generated_at": "2026-12-12T01:26:48.481208",
     "season": 2025
   },
   {
@@ -1135,7 +1131,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.754019",
+    "generated_at": "2026-12-12T01:26:48.490758",
     "season": 2025
   },
   {
@@ -1181,7 +1177,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.767423",
+    "generated_at": "2026-12-12T01:26:48.500317",
     "season": 2025
   },
   {
@@ -1227,7 +1223,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.782783",
+    "generated_at": "2026-12-12T01:26:48.511209",
     "season": 2025
   },
   {
@@ -1273,7 +1269,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.794409",
+    "generated_at": "2026-12-12T01:26:48.519140",
     "season": 2025
   },
   {
@@ -1319,7 +1315,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.805959",
+    "generated_at": "2026-12-12T01:26:48.527071",
     "season": 2025
   },
   {
@@ -1365,7 +1361,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.817548",
+    "generated_at": "2026-12-12T01:26:48.534967",
     "season": 2025
   },
   {
@@ -1411,53 +1407,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.832810",
-    "season": 2025
-  },
-  {
-    "game_info": {
-      "game_id": 401911527,
-      "home_team": "UC Davis Aggies",
-      "away_team": "California Baptist Lancers",
-      "date": "2026-12-15 02:00:00+00:00",
-      "venue": "University Credit Union Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": -11.629999999999999,
-        "kenpom_ortg_diff": -4.6000000000000085,
-        "kenpom_drtg_diff": 7.0,
-        "kenpom_adjt_diff": 2.4000000000000057,
-        "kenpom_luck_diff": -0.020000000000000004,
-        "kenpom_sos_diff": -2.42,
-        "bart_oe_diff": -9.739741706566136,
-        "bart_de_diff": 4.205533196173036,
-        "net_rank_diff": 111.0,
-        "net_winpct_diff": -0.09677419354838712,
-        "net_q1wins_diff": -3,
-        "net_q1pct_diff": 0.6
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.847973",
+    "generated_at": "2026-12-12T01:26:48.545767",
     "season": 2025
   },
   {
@@ -1503,7 +1453,53 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.863061",
+    "generated_at": "2026-12-12T01:26:48.556484",
+    "season": 2025
+  },
+  {
+    "game_info": {
+      "game_id": 401911527,
+      "home_team": "UC Davis Aggies",
+      "away_team": "California Baptist Lancers",
+      "date": "2026-12-15 02:00:00+00:00",
+      "venue": "University Credit Union Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -11.629999999999999,
+        "kenpom_ortg_diff": -4.6000000000000085,
+        "kenpom_drtg_diff": 7.0,
+        "kenpom_adjt_diff": 2.4000000000000057,
+        "kenpom_luck_diff": -0.020000000000000004,
+        "kenpom_sos_diff": -2.42,
+        "bart_oe_diff": -9.739741706566136,
+        "bart_de_diff": 4.205533196173036,
+        "net_rank_diff": 111.0,
+        "net_winpct_diff": -0.09677419354838712,
+        "net_q1wins_diff": -3,
+        "net_q1pct_diff": 0.6
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-12T01:26:48.567325",
     "season": 2025
   },
   {
@@ -1549,7 +1545,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.876707",
+    "generated_at": "2026-12-12T01:26:48.586188",
     "season": 2025
   },
   {
@@ -1595,7 +1591,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.888088",
+    "generated_at": "2026-12-12T01:26:48.594356",
     "season": 2025
   },
   {
@@ -1641,7 +1637,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.903088",
+    "generated_at": "2026-12-12T01:26:48.605342",
     "season": 2025
   },
   {
@@ -1687,7 +1683,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.916526",
+    "generated_at": "2026-12-12T01:26:48.614952",
     "season": 2025
   },
   {
@@ -1733,7 +1729,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.929961",
+    "generated_at": "2026-12-12T01:26:48.624554",
     "season": 2025
   },
   {
@@ -1779,7 +1775,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.942102",
+    "generated_at": "2026-12-12T01:26:48.633028",
     "season": 2025
   },
   {
@@ -1825,7 +1821,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.955634",
+    "generated_at": "2026-12-12T01:26:48.642591",
     "season": 2025
   },
   {
@@ -1871,7 +1867,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.970668",
+    "generated_at": "2026-12-12T01:26:48.653625",
     "season": 2025
   },
   {
@@ -1917,7 +1913,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:19.991532",
+    "generated_at": "2026-12-12T01:26:48.663720",
     "season": 2025
   },
   {
@@ -1963,7 +1959,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.004914",
+    "generated_at": "2026-12-12T01:26:48.672140",
     "season": 2025
   },
   {
@@ -2009,7 +2005,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.018785",
+    "generated_at": "2026-12-12T01:26:48.682154",
     "season": 2025
   },
   {
@@ -2055,7 +2051,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.033841",
+    "generated_at": "2026-12-12T01:26:48.693079",
     "season": 2025
   },
   {
@@ -2101,7 +2097,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.047105",
+    "generated_at": "2026-12-12T01:26:48.702663",
     "season": 2025
   },
   {
@@ -2147,7 +2143,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.060931",
+    "generated_at": "2026-12-12T01:26:48.712612",
     "season": 2025
   },
   {
@@ -2193,7 +2189,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.074751",
+    "generated_at": "2026-12-12T01:26:48.722506",
     "season": 2025
   },
   {
@@ -2239,7 +2235,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.088160",
+    "generated_at": "2026-12-12T01:26:48.732284",
     "season": 2025
   },
   {
@@ -2285,7 +2281,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.101457",
+    "generated_at": "2026-12-12T01:26:48.742041",
     "season": 2025
   },
   {
@@ -2331,7 +2327,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.116445",
+    "generated_at": "2026-12-12T01:26:48.752937",
     "season": 2025
   },
   {
@@ -2377,7 +2373,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.130140",
+    "generated_at": "2026-12-12T01:26:48.762957",
     "season": 2025
   },
   {
@@ -2423,7 +2419,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.145424",
+    "generated_at": "2026-12-12T01:26:48.773806",
     "season": 2025
   },
   {
@@ -2436,133 +2432,14 @@
       "home_rank": 99,
       "away_rank": 5,
       "home_eff": {
-        "offensiveRating": 111,
-        "defensiveRating": 108
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
       },
       "away_eff": {
         "offensiveRating": 109.5,
         "defensiveRating": 109.5
       },
-      "home_stats": {
-        "season": 2027,
-        "seasonLabel": "20262027",
-        "teamId": 216,
-        "team": "Ohio State",
-        "conference": "Big Ten",
-        "games": 10,
-        "wins": 6,
-        "losses": 4,
-        "totalMinutes": 400,
-        "pace": 69.4,
-        "teamStats": {
-          "fieldGoals": {
-            "pct": 46.7,
-            "attempted": 593,
-            "made": 277
-          },
-          "twoPointFieldGoals": {
-            "pct": 58.2,
-            "attempted": 311,
-            "made": 181
-          },
-          "threePointFieldGoals": {
-            "pct": 34,
-            "attempted": 282,
-            "made": 96
-          },
-          "freeThrows": {
-            "pct": 77.6,
-            "attempted": 219,
-            "made": 170
-          },
-          "rebounds": {
-            "total": 364,
-            "defensive": 257,
-            "offensive": 107
-          },
-          "turnovers": {
-            "teamTotal": 3,
-            "total": 110
-          },
-          "fouls": {
-            "flagrant": 0,
-            "technical": 2,
-            "total": 157
-          },
-          "points": {
-            "fastBreak": 125,
-            "offTurnovers": 107,
-            "inPaint": 340,
-            "total": 820
-          },
-          "fourFactors": {
-            "freeThrowRate": 36.9,
-            "offensiveReboundPct": 29.4,
-            "turnoverRatio": 0.16,
-            "effectiveFieldGoalPct": 54.8
-          },
-          "assists": 162,
-          "blocks": 34,
-          "steals": 67,
-          "possessions": 694,
-          "rating": 118.2,
-          "trueShooting": 59.5
-        },
-        "opponentStats": {
-          "fieldGoals": {
-            "pct": 45.4,
-            "attempted": 586,
-            "made": 266
-          },
-          "twoPointFieldGoals": {
-            "pct": 54.7,
-            "attempted": 340,
-            "made": 186
-          },
-          "threePointFieldGoals": {
-            "pct": 32.5,
-            "attempted": 246,
-            "made": 80
-          },
-          "freeThrows": {
-            "pct": 67.5,
-            "attempted": 163,
-            "made": 110
-          },
-          "rebounds": {
-            "total": 313,
-            "defensive": 231,
-            "offensive": 82
-          },
-          "turnovers": {
-            "teamTotal": 4,
-            "total": 117
-          },
-          "fouls": {
-            "flagrant": 1,
-            "technical": 2,
-            "total": 182
-          },
-          "points": {
-            "fastBreak": 81,
-            "offTurnovers": 103,
-            "inPaint": 302,
-            "total": 722
-          },
-          "fourFactors": {
-            "freeThrowRate": 27.8,
-            "offensiveReboundPct": 26.2,
-            "turnoverRatio": 0.17,
-            "effectiveFieldGoalPct": 52.2
-          },
-          "assists": 119,
-          "blocks": 15,
-          "steals": 59,
-          "possessions": 693,
-          "rating": 104.2,
-          "trueShooting": 54.9
-        }
-      },
+      "home_stats": null,
       "away_stats": null,
       "advanced_diffs": {
         "kenpom_netrtg_diff": 0.0,
@@ -2588,7 +2465,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.159367",
+    "generated_at": "2026-12-12T01:26:48.783900",
     "season": 2025
   },
   {
@@ -2634,7 +2511,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.174704",
+    "generated_at": "2026-12-12T01:26:48.794896",
     "season": 2025
   },
   {
@@ -2680,7 +2557,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.188325",
+    "generated_at": "2026-12-12T01:26:48.804465",
     "season": 2025
   },
   {
@@ -2726,7 +2603,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.203543",
+    "generated_at": "2026-12-12T01:26:48.815381",
     "season": 2025
   },
   {
@@ -2772,7 +2649,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.217450",
+    "generated_at": "2026-12-12T01:26:48.825344",
     "season": 2025
   },
   {
@@ -2818,7 +2695,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.232846",
+    "generated_at": "2026-12-12T01:26:48.836347",
     "season": 2025
   },
   {
@@ -2864,7 +2741,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.247007",
+    "generated_at": "2026-12-12T01:26:48.846350",
     "season": 2025
   },
   {
@@ -2910,7 +2787,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.258478",
+    "generated_at": "2026-12-12T01:26:48.854395",
     "season": 2025
   },
   {
@@ -2956,7 +2833,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.270623",
+    "generated_at": "2026-12-12T01:26:48.862851",
     "season": 2025
   },
   {
@@ -3002,7 +2879,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.284331",
+    "generated_at": "2026-12-12T01:26:48.872406",
     "season": 2025
   },
   {
@@ -3048,7 +2925,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.297760",
+    "generated_at": "2026-12-12T01:26:48.881934",
     "season": 2025
   },
   {
@@ -3094,7 +2971,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.313056",
+    "generated_at": "2026-12-12T01:26:48.892694",
     "season": 2025
   },
   {
@@ -3140,7 +3017,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.326684",
+    "generated_at": "2026-12-12T01:26:48.902292",
     "season": 2025
   },
   {
@@ -3186,7 +3063,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.341756",
+    "generated_at": "2026-12-12T01:26:48.913184",
     "season": 2025
   },
   {
@@ -3232,7 +3109,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.356868",
+    "generated_at": "2026-12-12T01:26:48.924031",
     "season": 2025
   },
   {
@@ -3278,7 +3155,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.368361",
+    "generated_at": "2026-12-12T01:26:48.931962",
     "season": 2025
   },
   {
@@ -3324,7 +3201,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.383314",
+    "generated_at": "2026-12-12T01:26:48.942793",
     "season": 2025
   },
   {
@@ -3370,7 +3247,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.397181",
+    "generated_at": "2026-12-12T01:26:48.952915",
     "season": 2025
   },
   {
@@ -3416,7 +3293,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.412138",
+    "generated_at": "2026-12-12T01:26:48.963811",
     "season": 2025
   },
   {
@@ -3462,7 +3339,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.427334",
+    "generated_at": "2026-12-12T01:26:48.974699",
     "season": 2025
   },
   {
@@ -3508,7 +3385,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.440854",
+    "generated_at": "2026-12-12T01:26:48.984307",
     "season": 2025
   },
   {
@@ -3554,7 +3431,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.455592",
+    "generated_at": "2026-12-12T01:26:48.994831",
     "season": 2025
   },
   {
@@ -3600,7 +3477,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.470582",
+    "generated_at": "2026-12-12T01:26:49.005720",
     "season": 2025
   },
   {
@@ -3646,7 +3523,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.484004",
+    "generated_at": "2026-12-12T01:26:49.015348",
     "season": 2025
   },
   {
@@ -3692,7 +3569,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.496002",
+    "generated_at": "2026-12-12T01:26:49.023842",
     "season": 2025
   },
   {
@@ -3738,7 +3615,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.508077",
+    "generated_at": "2026-12-12T01:26:49.032255",
     "season": 2025
   },
   {
@@ -3784,7 +3661,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.530423",
+    "generated_at": "2026-12-12T01:26:49.041816",
     "season": 2025
   },
   {
@@ -3830,7 +3707,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.544448",
+    "generated_at": "2026-12-12T01:26:49.051519",
     "season": 2025
   },
   {
@@ -3876,7 +3753,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.559771",
+    "generated_at": "2026-12-12T01:26:49.062718",
     "season": 2025
   },
   {
@@ -3922,7 +3799,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.573449",
+    "generated_at": "2026-12-12T01:26:49.072529",
     "season": 2025
   },
   {
@@ -3968,7 +3845,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.588572",
+    "generated_at": "2026-12-12T01:26:49.083429",
     "season": 2025
   },
   {
@@ -4014,7 +3891,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.602092",
+    "generated_at": "2026-12-12T01:26:49.093026",
     "season": 2025
   },
   {
@@ -4060,7 +3937,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-11T01:27:20.613665",
+    "generated_at": "2026-12-12T01:26:49.100997",
     "season": 2025
   }
 ]

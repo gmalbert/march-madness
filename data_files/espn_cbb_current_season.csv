@@ -1,5 +1,4 @@
 year,season_type,date,home_team,away_team,home_team_id,away_team_id,home_score,away_score,home_rank,away_rank,venue,neutral_site,conference_game,home_conference,away_conference,status,event_id,game_name
-2026,Regular,2026-12-12 01:00:00+00:00,Purdue Boilermakers,Tennessee Volunteers,2509,2633,0,0,99,17,Mackey Arena,False,False,7,23,STATUS_SCHEDULED,401906856,Tennessee Volunteers at Purdue Boilermakers
 2026,Regular,2026-12-12 17:00:00+00:00,Florida Gators,Georgia Tech Yellow Jackets,57,59,0,0,9,99,Kia Center,True,False,23,2,STATUS_SCHEDULED,401920313,Georgia Tech Yellow Jackets at Florida Gators
 2026,Regular,2026-12-12 17:00:00+00:00,Indiana Hoosiers,UCF Knights,84,2116,0,0,15,99,Simon Skjodt Assembly Hall,False,False,7,8,STATUS_SCHEDULED,401916293,UCF Knights at Indiana Hoosiers
 2026,Regular,2026-12-12 19:00:00+00:00,Illinois Fighting Illini,Penn State Nittany Lions,356,213,0,0,2,99,State Farm Center,False,True,7,7,STATUS_SCHEDULED,401921888,Penn State Nittany Lions at Illinois Fighting Illini
@@ -11,7 +10,7 @@ year,season_type,date,home_team,away_team,home_team_id,away_team_id,home_score,a
 2026,Regular,2026-12-12 21:00:00+00:00,Kentucky Wildcats,Louisville Cardinals,96,97,0,0,99,18,Rupp Arena,False,False,23,2,STATUS_SCHEDULED,401918952,Louisville Cardinals at Kentucky Wildcats
 2026,Regular,2026-12-12 21:30:00+00:00,BYU Cougars,Cal State Fullerton Titans,252,2239,0,0,19,99,Marriott Center,False,False,8,9,STATUS_SCHEDULED,401920162,Cal State Fullerton Titans at BYU Cougars
 2026,Regular,2026-12-12 22:30:00+00:00,Texas Longhorns,Miami Hurricanes,251,2390,0,0,3,16,Toyota Center (Houston),True,False,23,2,STATUS_SCHEDULED,401906872,Miami Hurricanes at Texas Longhorns
-2026,Regular,2026-12-13 00:00:00+00:00,Missouri Tigers,Nebraska Cornhuskers,142,158,0,0,99,24,T-Mobile Center,True,False,23,7,STATUS_SCHEDULED,401921690,Nebraska Cornhuskers at Missouri Tigers
+2026,Regular,2026-12-13 00:00:00+00:00,Nebraska Cornhuskers,Missouri Tigers,158,142,0,0,24,99,T-Mobile Center,True,False,7,23,STATUS_SCHEDULED,401921690,Missouri Tigers at Nebraska Cornhuskers
 2026,Regular,2026-12-13 01:00:00+00:00,UConn Huskies,Kansas Jayhawks,41,2305,0,0,20,5,M&T Bank Center at Gampel Pavilion,False,False,4,8,STATUS_SCHEDULED,401909792,Kansas Jayhawks at UConn Huskies
 2026,Regular,2026-12-13 03:00:00+00:00,Utah State Aggies,Winthrop Eagles,328,2737,0,0,25,99,Dee Glen Smith Spectrum,False,False,21,6,STATUS_SCHEDULED,401925714,Winthrop Eagles at Utah State Aggies
 2026,Regular,2026-12-13 17:00:00+00:00,Virginia Cavaliers,Western Carolina Catamounts,258,2717,0,0,11,99,John Paul Jones Arena,False,False,2,24,STATUS_SCHEDULED,401920432,Western Carolina Catamounts at Virginia Cavaliers
@@ -29,8 +28,8 @@ year,season_type,date,home_team,away_team,home_team_id,away_team_id,home_score,a
 2026,Regular,2026-12-15 01:00:00+00:00,Southern Miss Golden Eagles,Tuskegee Golden Tigers,2572,2657,0,0,99,99,Reed Green Coliseum,False,False,27,,STATUS_SCHEDULED,401929443,Tuskegee Golden Tigers at Southern Miss Golden Eagles
 2026,Regular,2026-12-15 01:00:00+00:00,South Dakota State Jackrabbits,Buena Vista Beavers,2571,63,0,0,99,99,First Bank & Trust Arena,False,False,49,,STATUS_SCHEDULED,401929435,Buena Vista Beavers at South Dakota State Jackrabbits
 2026,Regular,2026-12-15 01:30:00+00:00,Wyoming Cowboys,Winthrop Eagles,2751,2737,0,0,99,99,Arena-Auditorium,False,False,44,6,STATUS_SCHEDULED,401924924,Winthrop Eagles at Wyoming Cowboys
-2026,Regular,2026-12-15 02:00:00+00:00,UC Davis Aggies,California Baptist Lancers,302,2856,0,0,99,99,University Credit Union Center,False,False,44,9,STATUS_SCHEDULED,401911527,California Baptist Lancers at UC Davis Aggies
 2026,Regular,2026-12-15 02:00:00+00:00,McNeese Cowboys,Santa Clara Broncos,2377,2541,0,0,99,99,Lee's Family Forum,True,False,25,29,STATUS_SCHEDULED,401917573,Santa Clara Broncos at McNeese Cowboys
+2026,Regular,2026-12-15 02:00:00+00:00,UC Davis Aggies,California Baptist Lancers,302,2856,0,0,99,99,University Credit Union Center,False,False,44,9,STATUS_SCHEDULED,401911527,California Baptist Lancers at UC Davis Aggies
 2026,Regular,2026-12-15 02:00:00+00:00,Utah Tech Trailblazers,Denver Pioneers,3101,2172,0,0,99,99,Burns Arena,False,False,5,29,STATUS_SCHEDULED,401925945,Denver Pioneers at Utah Tech Trailblazers
 2026,Regular,2026-12-15 03:00:00+00:00,Oregon State Beavers,Arizona State Sun Devils,204,9,0,0,99,99,Gill Coliseum,False,False,21,8,STATUS_SCHEDULED,401921737,Arizona State Sun Devils at Oregon State Beavers
 2026,Regular,2026-12-15 03:00:00+00:00,Stanford Cardinal,Northern Colorado Bears,24,2458,0,0,99,99,Maples Pavilion,False,False,2,5,STATUS_SCHEDULED,401921730,Northern Colorado Bears at Stanford Cardinal

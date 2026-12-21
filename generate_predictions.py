@@ -817,8 +817,7 @@ def generate_predictions():
     # Load models
     models = load_models()
     if not models:
-        print("No models found. Please run model training first.")
-        return
+        raise RuntimeError("No models found. Please run model training first.")
 
     # Load team data once for all games
     efficiency_lookup, stats_lookup = load_team_data_once()
@@ -866,6 +865,7 @@ def generate_predictions():
     upcoming_games = load_upcoming_games()
     if not upcoming_games:
         print("No upcoming games found.")
+        (DATA_DIR / "upcoming_game_predictions.json").write_text("[]\n", encoding="utf-8")
         return
 
     all_predictions = []
@@ -909,7 +909,7 @@ def generate_predictions():
             'predictions': predictions,
             'is_tournament': is_tournament,
             'generated_at': datetime.now().isoformat(),
-            'season': 2025
+            'season': season_year
         }
 
         all_predictions.append(game_result)

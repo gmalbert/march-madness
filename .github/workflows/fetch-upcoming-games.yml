@@ -7,6 +7,9 @@ on:
     - cron: '0 8 * * *'
   workflow_dispatch: # Allow manual triggering
 
+permissions:
+  contents: write
+
 jobs:
   fetch-and-predict:
     runs-on: ubuntu-latest
@@ -60,61 +63,20 @@ jobs:
         echo "Generating predictions for upcoming games..."
         python generate_predictions.py
 
-    - name: Check for changes
-      id: verify-changed-files
-      run: |
-        changed=false
-        if [ -f "data_files/espn_cbb_current_season.csv" ]; then
-          echo "Games data file exists"
-          # Check if file has been modified
-          if git diff --quiet "data_files/espn_cbb_current_season.csv"; then
-            echo "No changes to games data"
-          else
-            echo "Games data has been updated"
-            changed=true
-          fi
-        else
-          echo "Games data file created"
-          changed=true
-        fi
-        
-        if [ -f "data_files/upcoming_game_predictions.json" ]; then
-          echo "Predictions file exists"
-          # Check if predictions have been modified AND file has content
-          if git diff --quiet "data_files/upcoming_game_predictions.json"; then
-            echo "No changes to predictions"
-          else
-            # Check if file has actual content (not empty)
-            if [ $(wc -c < "data_files/upcoming_game_predictions.json") -gt 10 ]; then
-              echo "Predictions have been updated with content"
-              changed=true
-            else
-              echo "Predictions file is empty or nearly empty - skipping"
-              # Reset the file to avoid committing empty predictions
-              git checkout -- "data_files/upcoming_game_predictions.json"
-            fi
-          fi
-        else
-          echo "Predictions file created"
-          changed=true
-        fi
-        
-        echo "changed=$changed" >> $GITHUB_OUTPUT
+    - name: Export briefing input from the same forecast run
+      run: python scripts/export_best_bets.py
 
     - name: Commit and push changes
-      if: steps.verify-changed-files.outputs.changed == 'true'
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
-        git add data_files/espn_cbb_current_season.csv
-        [ -f data_files/upcoming_game_predictions.json ] && git add data_files/upcoming_game_predictions.json || true
-        git commit -m "🤖 Auto-update: Fetch games & generate predictions
+        git add data_files/espn_cbb_current_season.csv data_files/upcoming_game_predictions.json data_files/best_bets_today.json
+        if git diff --cached --quiet; then
+          echo "No changes to commit"
+          exit 0
+        fi
+        git commit -m "chore: refresh NCAAB forecasts and briefing export [skip ci]"
 
-        - Updated current season games data
-        - Generated AI predictions for upcoming games
-        - Includes moneyline, spread, and total predictions
-        - Scheduled run: $(date -u +'%Y-%m-%d %H:%M UTC')" || echo "No changes to commit"
-        
         # Pull with rebase to handle any remote changes
         git pull --rebase origin main || {
           echo "Rebase failed, trying merge strategy..."
@@ -124,9 +86,9 @@ jobs:
         
         # push with retry/backoff
         for attempt in 1 2 3; do
-          git push && break
-          echo "push failed (attempt $attempt), retrying in $((attempt*10))s"
-          sleep $((attempt * 10))
+          if git push; then exit 0; fi
+          if [ "$attempt" -lt 3 ]; then sleep $((attempt * 10)); fi
         done
+        exit 1
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

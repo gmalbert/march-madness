@@ -1,12 +1,4 @@
 year,season_type,date,home_team,away_team,home_team_id,away_team_id,home_score,away_score,home_rank,away_rank,venue,neutral_site,conference_game,home_conference,away_conference,status,event_id,game_name
-2026,Regular,2026-12-22 18:00:00+00:00,Kentucky Wildcats,Sacred Heart Pioneers,96,2529,0,0,25,99,Rupp Arena,False,False,23,13,STATUS_SCHEDULED,401921807,Sacred Heart Pioneers at Kentucky Wildcats
-2026,Regular,2026-12-22 21:00:00+00:00,UCLA Bruins,UC Riverside Highlanders,26,27,0,0,10,99,Pauley Pavilion,False,False,7,9,STATUS_SCHEDULED,401926139,UC Riverside Highlanders at UCLA Bruins
-2026,Regular,2026-12-22 21:00:00+00:00,Ole Miss Rebels,Southern Miss Golden Eagles,145,2572,0,0,19,99,Mississippi Coast Coliseum,True,False,23,27,STATUS_SCHEDULED,401929376,Southern Miss Golden Eagles at Ole Miss Rebels
-2026,Regular,2026-12-22 23:00:00+00:00,LSU Tigers,Louisiana Ragin' Cajuns,99,309,0,0,4,99,Pete Maravich Assembly Center,False,False,23,27,STATUS_SCHEDULED,401921813,Louisiana Ragin' Cajuns at LSU Tigers
-2026,Regular,2026-12-22 23:00:00+00:00,Michigan State Spartans,Oakland Golden Grizzlies,127,2473,0,0,5,99,Breslin Center,False,False,7,45,STATUS_SCHEDULED,401925759,Oakland Golden Grizzlies at Michigan State Spartans
-2026,Regular,2026-12-22 23:00:00+00:00,Kansas Jayhawks,Indiana State Sycamores,2305,282,0,0,12,99,Allen Fieldhouse,False,False,8,18,STATUS_SCHEDULED,401909794,Indiana State Sycamores at Kansas Jayhawks
-2026,Regular,2026-12-23 00:00:00+00:00,Indiana Hoosiers,Fairleigh Dickinson Knights,84,161,0,0,13,99,Simon Skjodt Assembly Hall,False,False,7,19,STATUS_SCHEDULED,401916295,Fairleigh Dickinson Knights at Indiana Hoosiers
-2026,Regular,2026-12-23 03:00:00+00:00,USC Trojans,Western Michigan Broncos,30,2711,0,0,15,99,Galen Center,False,False,7,14,STATUS_SCHEDULED,401926775,Western Michigan Broncos at USC Trojans
 2026,Regular,2026-12-23 20:00:00+00:00,UConn Huskies,Georgetown Hoyas,41,46,0,0,21,99,PeoplesBank Arena,False,True,4,4,STATUS_SCHEDULED,401920578,Georgetown Hoyas at UConn Huskies
 2026,Regular,2026-12-24 01:00:00+00:00,Seton Hall Pirates,St. John's Red Storm,2550,2599,0,0,99,14,Prudential Center,False,True,4,4,STATUS_SCHEDULED,401920577,St. John's Red Storm at Seton Hall Pirates
 2026,Regular,2026-12-27 19:00:00+00:00,Duquesne Dukes,Cleary University Cougars,2184,128438,0,0,99,99,UPMC Cooper Fieldhouse,False,False,3,,STATUS_SCHEDULED,401925784,Cleary University Cougars at Duquesne Dukes
@@ -37,14 +29,14 @@ year,season_type,date,home_team,away_team,home_team_id,away_team_id,home_score,a
 2026,Regular,2026-12-31 00:30:00+00:00,Georgia Tech Yellow Jackets,Duke Blue Devils,59,150,0,0,99,6,McCamish Pavilion,False,True,2,2,STATUS_SCHEDULED,401918098,Duke Blue Devils at Georgia Tech Yellow Jackets
 2027,Regular,2027-01-01 00:00:00+00:00,Butler Bulldogs,UConn Huskies,2086,41,0,0,99,21,Hinkle Fieldhouse,False,True,4,4,STATUS_SCHEDULED,401920583,UConn Huskies at Butler Bulldogs
 2027,Regular,2027-01-01 21:00:00+00:00,Utah State Aggies,Westminster (UT) Griffins,328,224,0,0,17,99,Dee Glen Smith Spectrum,False,False,21,,STATUS_SCHEDULED,401929294,Westminster (UT) Griffins at Utah State Aggies
+2027,Regular,2027-01-02 17:00:00+00:00,Iowa State Cyclones,Arizona Wildcats,66,12,0,0,99,11,Hilton Coliseum,False,True,8,8,STATUS_SCHEDULED,401922769,Arizona Wildcats at Iowa State Cyclones
 2027,Regular,2027-01-02 17:00:00+00:00,Cincinnati Bearcats,Texas Tech Red Raiders,2132,2641,0,0,99,16,Fifth Third Arena (OH),False,True,8,8,STATUS_SCHEDULED,401922774,Texas Tech Red Raiders at Cincinnati Bearcats
 2027,Regular,2027-01-02 17:00:00+00:00,Oklahoma Sooners,Kentucky Wildcats,201,96,0,0,99,25,Lloyd Noble Center,False,True,23,23,STATUS_SCHEDULED,401902306,Kentucky Wildcats at Oklahoma Sooners
-2027,Regular,2027-01-02 17:00:00+00:00,Iowa State Cyclones,Arizona Wildcats,66,12,0,0,99,11,Hilton Coliseum,False,True,8,8,STATUS_SCHEDULED,401922769,Arizona Wildcats at Iowa State Cyclones
 2027,Regular,2027-01-02 18:00:00+00:00,Ole Miss Rebels,Georgia Bulldogs,145,61,0,0,19,99,The Sandy and John Black Pavilion at Ole Miss,False,True,23,23,STATUS_SCHEDULED,401902308,Georgia Bulldogs at Ole Miss Rebels
 2027,Regular,2027-01-02 18:30:00+00:00,Kansas Jayhawks,West Virginia Mountaineers,2305,277,0,0,12,22,Allen Fieldhouse,False,True,8,8,STATUS_SCHEDULED,401922776,West Virginia Mountaineers at Kansas Jayhawks
-2027,Regular,2027-01-02 19:00:00+00:00,Tennessee Volunteers,Vanderbilt Commodores,2633,238,0,0,24,8,Food City Center,False,True,23,23,STATUS_SCHEDULED,401902309,Vanderbilt Commodores at Tennessee Volunteers
 2027,Regular,2027-01-02 19:00:00+00:00,Indiana Hoosiers,USC Trojans,84,30,0,0,13,15,Simon Skjodt Assembly Hall,False,True,7,7,STATUS_SCHEDULED,401921782,USC Trojans at Indiana Hoosiers
 2027,Regular,2027-01-02 19:00:00+00:00,Pittsburgh Panthers,Miami Hurricanes,221,2390,0,0,99,18,Petersen Events Center,False,True,2,2,STATUS_SCHEDULED,401918103,Miami Hurricanes at Pittsburgh Panthers
+2027,Regular,2027-01-02 19:00:00+00:00,Tennessee Volunteers,Vanderbilt Commodores,2633,238,0,0,24,8,Food City Center,False,True,23,23,STATUS_SCHEDULED,401902309,Vanderbilt Commodores at Tennessee Volunteers
 2027,Regular,2027-01-02 19:15:00+00:00,Duke Blue Devils,California Golden Bears,150,25,0,0,6,99,Cameron Indoor Stadium,False,True,2,2,STATUS_SCHEDULED,401918100,California Golden Bears at Duke Blue Devils
 2027,Regular,2027-01-02 20:30:00+00:00,LSU Tigers,South Carolina Gamecocks,99,2579,0,0,4,99,Pete Maravich Assembly Center,False,True,23,23,STATUS_SCHEDULED,401902304,South Carolina Gamecocks at LSU Tigers
 2027,Regular,2027-01-02 20:45:00+00:00,Nebraska Cornhuskers,Michigan State Spartans,158,127,0,0,20,5,Pinnacle Bank Arena,False,True,7,7,STATUS_SCHEDULED,401921896,Michigan State Spartans at Nebraska Cornhuskers
@@ -60,10 +52,10 @@ year,season_type,date,home_team,away_team,home_team_id,away_team_id,home_score,a
 2027,Regular,2027-01-04 18:00:00+00:00,New Haven Chargers,Long Island University Sharks,2441,112358,0,0,99,99,Jeffery P. Hazell Athletics Center,False,True,19,19,STATUS_SCHEDULED,401919815,Long Island University Sharks at New Haven Chargers
 2027,Regular,2027-01-04 23:00:00+00:00,Princeton Tigers,Pennsylvania Quakers,163,219,0,0,99,99,Jadwin Gymnasium,False,True,12,12,STATUS_SCHEDULED,401911410,Pennsylvania Quakers at Princeton Tigers
 2027,Regular,2027-01-04 23:30:00+00:00,Dartmouth Big Green,Harvard Crimson,159,108,0,0,99,99,Leede Arena,False,True,12,12,STATUS_SCHEDULED,401920244,Harvard Crimson at Dartmouth Big Green
-2027,Regular,2027-01-05 00:00:00+00:00,Yale Bulldogs,Brown Bears,43,225,0,0,99,99,John J. Lee Amphitheater,False,True,12,12,STATUS_SCHEDULED,401911319,Brown Bears at Yale Bulldogs
 2027,Regular,2027-01-05 00:00:00+00:00,Central Connecticut Blue Devils,Wagner Seahawks,2115,2681,0,0,99,99,Detrick Gymnasium,False,True,19,19,STATUS_SCHEDULED,401919597,Wagner Seahawks at Central Connecticut Blue Devils
-2027,Regular,2027-01-05 00:00:00+00:00,Le Moyne Dolphins,Mercyhurst Lakers,2330,2385,0,0,99,99,Ted Grant Court,False,True,19,19,STATUS_SCHEDULED,401919794,Mercyhurst Lakers at Le Moyne Dolphins
 2027,Regular,2027-01-05 00:00:00+00:00,Stonehill Skyhawks,Fairleigh Dickinson Knights,284,161,0,0,99,99,Merkert Gymnasium,False,True,19,19,STATUS_SCHEDULED,401919768,Fairleigh Dickinson Knights at Stonehill Skyhawks
+2027,Regular,2027-01-05 00:00:00+00:00,Le Moyne Dolphins,Mercyhurst Lakers,2330,2385,0,0,99,99,Ted Grant Court,False,True,19,19,STATUS_SCHEDULED,401919794,Mercyhurst Lakers at Le Moyne Dolphins
+2027,Regular,2027-01-05 00:00:00+00:00,Yale Bulldogs,Brown Bears,43,225,0,0,99,99,John J. Lee Amphitheater,False,True,12,12,STATUS_SCHEDULED,401911319,Brown Bears at Yale Bulldogs
 2027,Regular,2027-01-05 00:00:00+00:00,Incarnate Word Cardinals,UT Rio Grande Valley Vaqueros,2916,292,0,0,99,99,McDermott Center,False,True,25,25,STATUS_SCHEDULED,401924997,UT Rio Grande Valley Vaqueros at Incarnate Word Cardinals
 2027,Regular,2027-01-05 00:00:00+00:00,Alabama State Hornets,Arkansas-Pine Bluff Golden Lions,2011,2029,0,0,99,99,Dunn-Oliver Acadome,False,True,26,26,STATUS_SCHEDULED,401925669,Arkansas-Pine Bluff Golden Lions at Alabama State Hornets
 2027,Regular,2027-01-05 00:00:00+00:00,Lamar Cardinals,SE Louisiana Lions,2320,2545,0,0,99,99,Montagne Center,False,True,25,25,STATUS_SCHEDULED,401920825,SE Louisiana Lions at Lamar Cardinals
@@ -74,3 +66,16 @@ year,season_type,date,home_team,away_team,home_team_id,away_team_id,home_score,a
 2027,Regular,2027-01-05 00:30:00+00:00,East Texas A&M Lions,LSU New Orleans Privateers,2837,2443,0,0,99,99,The Field House,False,True,25,25,STATUS_SCHEDULED,401920989,LSU New Orleans Privateers at East Texas A&M Lions
 2027,Regular,2027-01-05 01:00:00+00:00,Prairie View A&M Panthers,Southern Jaguars,2504,2582,0,0,99,99,William J. Nicks Building,False,True,26,26,STATUS_SCHEDULED,401926123,Southern Jaguars at Prairie View A&M Panthers
 2027,Regular,2027-01-05 01:00:00+00:00,Texas A&M-Corpus Christi Islanders,Houston Christian Huskies,357,2277,0,0,99,99,Hilliard Center,False,True,25,25,STATUS_SCHEDULED,401924960,Houston Christian Huskies at Texas A&M-Corpus Christi Islanders
+2027,Regular,2027-01-05 23:00:00+00:00,West Virginia Mountaineers,Oklahoma State Cowboys,277,197,0,0,22,99,Hope Coliseum,False,True,8,8,STATUS_SCHEDULED,401922780,Oklahoma State Cowboys at West Virginia Mountaineers
+2027,Regular,2027-01-05 23:00:00+00:00,Rutgers Scarlet Knights,UCLA Bruins,164,26,0,0,99,10,Jersey Mike’s Arena,False,True,7,7,STATUS_SCHEDULED,401921904,UCLA Bruins at Rutgers Scarlet Knights
+2027,Regular,2027-01-05 23:30:00+00:00,Michigan State Spartans,Washington Huskies,127,264,0,0,5,99,Breslin Center,False,True,7,7,STATUS_SCHEDULED,401921902,Washington Huskies at Michigan State Spartans
+2027,Regular,2027-01-06 00:00:00+00:00,Alabama Crimson Tide,LSU Tigers,333,99,0,0,99,4,Coleman Coliseum,False,True,23,23,STATUS_SCHEDULED,401902311,LSU Tigers at Alabama Crimson Tide
+2027,Regular,2027-01-06 00:00:00+00:00,Syracuse Orange,Duke Blue Devils,183,150,0,0,99,6,JMA Wireless Dome,False,True,2,2,STATUS_SCHEDULED,401918111,Duke Blue Devils at Syracuse Orange
+2027,Regular,2027-01-06 00:00:00+00:00,Georgia Tech Yellow Jackets,Miami Hurricanes,59,2390,0,0,99,18,McCamish Pavilion,False,True,2,2,STATUS_SCHEDULED,401918109,Miami Hurricanes at Georgia Tech Yellow Jackets
+2027,Regular,2027-01-06 00:00:00+00:00,Kentucky Wildcats,Ole Miss Rebels,96,145,0,0,25,19,Rupp Arena,False,True,23,23,STATUS_SCHEDULED,401902314,Ole Miss Rebels at Kentucky Wildcats
+2027,Regular,2027-01-06 00:00:00+00:00,Nebraska Cornhuskers,Michigan Wolverines,158,130,0,0,20,99,Pinnacle Bank Arena,False,True,7,7,STATUS_SCHEDULED,401921903,Michigan Wolverines at Nebraska Cornhuskers
+2027,Regular,2027-01-06 01:00:00+00:00,Maryland Terrapins,USC Trojans,120,30,0,0,99,15,XFINITY Center,False,True,7,7,STATUS_SCHEDULED,401921901,USC Trojans at Maryland Terrapins
+2027,Regular,2027-01-06 01:30:00+00:00,Kansas State Wildcats,Houston Cougars,2306,248,0,0,99,3,Bramlage Coliseum,False,True,8,8,STATUS_SCHEDULED,401922778,Houston Cougars at Kansas State Wildcats
+2027,Regular,2027-01-06 02:00:00+00:00,Georgia Bulldogs,Texas Longhorns,61,251,0,0,99,2,Stegeman Coliseum,False,True,23,23,STATUS_SCHEDULED,401902317,Texas Longhorns at Georgia Bulldogs
+2027,Regular,2027-01-06 02:00:00+00:00,Illinois Fighting Illini,Purdue Boilermakers,356,2509,0,0,1,99,State Farm Center,False,True,7,7,STATUS_SCHEDULED,401921900,Purdue Boilermakers at Illinois Fighting Illini
+2027,Regular,2027-01-06 02:00:00+00:00,Missouri Tigers,Texas A&M Aggies,142,245,0,0,99,23,Mizzou Arena,False,True,23,23,STATUS_SCHEDULED,401902316,Texas A&M Aggies at Missouri Tigers

@@ -2,34 +2,18 @@
   "meta": {
     "sport": "NCAAB",
     "model_version": "1.0.0",
-    "generated_at": "2026-12-23T15:46:56.992284+00:00",
+    "generated_at": "2026-12-24T15:43:38.285510+00:00",
     "season": "2027",
     "status": "release_hold",
-    "notes": "24 upcoming model forecasts; no validated market edge. Research only.",
+    "notes": "26 upcoming model forecasts; no validated market edge. Research only.",
     "lookahead_days": 7,
-    "research_forecast_count": 24,
+    "research_forecast_count": 26,
     "forecast_audit_counts": {
-      "outside_window": 56
+      "outside_window": 63
     }
   },
   "bets": [],
   "research_forecasts": [
-    {
-      "event_id": "espn:401920578",
-      "scheduled_start": "2026-12-23T20:00:00+00:00",
-      "home_team": "UConn Huskies",
-      "away_team": "Georgetown Hoyas",
-      "model_home_spread": -4.541888236999512,
-      "reason": "no_validated_market_edge"
-    },
-    {
-      "event_id": "espn:401920577",
-      "scheduled_start": "2026-12-24T01:00:00+00:00",
-      "home_team": "Seton Hall Pirates",
-      "away_team": "St. John's Red Storm",
-      "model_home_spread": -4.541888236999512,
-      "reason": "no_validated_market_edge"
-    },
     {
       "event_id": "espn:401925784",
       "scheduled_start": "2026-12-27T19:00:00+00:00",
@@ -203,6 +187,38 @@
       "scheduled_start": "2026-12-30T03:00:00+00:00",
       "home_team": "UCLA Bruins",
       "away_team": "San Diego State Aztecs",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401926066",
+      "scheduled_start": "2026-12-30T19:00:00+00:00",
+      "home_team": "Nebraska Cornhuskers",
+      "away_team": "New Haven Chargers",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401920581",
+      "scheduled_start": "2026-12-30T23:00:00+00:00",
+      "home_team": "Providence Friars",
+      "away_team": "St. John's Red Storm",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401921892",
+      "scheduled_start": "2026-12-30T23:00:00+00:00",
+      "home_team": "Purdue Boilermakers",
+      "away_team": "USC Trojans",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401918098",
+      "scheduled_start": "2026-12-31T00:30:00+00:00",
+      "home_team": "Georgia Tech Yellow Jackets",
+      "away_team": "Duke Blue Devils",
       "model_home_spread": -4.541888236999512,
       "reason": "no_validated_market_edge"
     }

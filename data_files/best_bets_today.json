@@ -2,14 +2,14 @@
   "meta": {
     "sport": "NCAAB",
     "model_version": "1.0.0",
-    "generated_at": "2026-12-24T15:43:38.285510+00:00",
+    "generated_at": "2026-12-25T15:47:38.863922+00:00",
     "season": "2027",
     "status": "release_hold",
-    "notes": "26 upcoming model forecasts; no validated market edge. Research only.",
+    "notes": "27 upcoming model forecasts; no validated market edge. Research only.",
     "lookahead_days": 7,
-    "research_forecast_count": 26,
+    "research_forecast_count": 27,
     "forecast_audit_counts": {
-      "outside_window": 63
+      "outside_window": 112
     }
   },
   "bets": [],
@@ -219,6 +219,14 @@
       "scheduled_start": "2026-12-31T00:30:00+00:00",
       "home_team": "Georgia Tech Yellow Jackets",
       "away_team": "Duke Blue Devils",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401920583",
+      "scheduled_start": "2027-01-01T00:00:00+00:00",
+      "home_team": "Butler Bulldogs",
+      "away_team": "UConn Huskies",
       "model_home_spread": -4.541888236999512,
       "reason": "no_validated_market_edge"
     }

@@ -2,12 +2,12 @@
   "meta": {
     "sport": "NCAAB",
     "model_version": "1.0.0",
-    "generated_at": "2026-12-25T15:47:38.863922+00:00",
+    "generated_at": "2026-12-26T14:54:25.714684+00:00",
     "season": "2027",
     "status": "release_hold",
-    "notes": "27 upcoming model forecasts; no validated market edge. Research only.",
+    "notes": "28 upcoming model forecasts; no validated market edge. Research only.",
     "lookahead_days": 7,
-    "research_forecast_count": 27,
+    "research_forecast_count": 28,
     "forecast_audit_counts": {
       "outside_window": 112
     }
@@ -227,6 +227,14 @@
       "scheduled_start": "2027-01-01T00:00:00+00:00",
       "home_team": "Butler Bulldogs",
       "away_team": "UConn Huskies",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401929294",
+      "scheduled_start": "2027-01-01T21:00:00+00:00",
+      "home_team": "Utah State Aggies",
+      "away_team": "Westminster (UT) Griffins",
       "model_home_spread": -4.541888236999512,
       "reason": "no_validated_market_edge"
     }

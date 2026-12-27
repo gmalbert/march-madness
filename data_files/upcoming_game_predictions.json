@@ -42,7 +42,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.373218",
+    "generated_at": "2026-12-27T15:21:59.659212",
     "season": 2027
   },
   {
@@ -88,7 +88,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.386937",
+    "generated_at": "2026-12-27T15:21:59.673020",
     "season": 2027
   },
   {
@@ -134,7 +134,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.401620",
+    "generated_at": "2026-12-27T15:21:59.684647",
     "season": 2027
   },
   {
@@ -180,7 +180,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.415094",
+    "generated_at": "2026-12-27T15:21:59.696192",
     "season": 2027
   },
   {
@@ -226,7 +226,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.427616",
+    "generated_at": "2026-12-27T15:21:59.708734",
     "season": 2027
   },
   {
@@ -272,7 +272,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.442542",
+    "generated_at": "2026-12-27T15:21:59.722514",
     "season": 2027
   },
   {
@@ -318,7 +318,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.459717",
+    "generated_at": "2026-12-27T15:21:59.735990",
     "season": 2027
   },
   {
@@ -364,7 +364,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.474089",
+    "generated_at": "2026-12-27T15:21:59.749989",
     "season": 2027
   },
   {
@@ -386,6 +386,13 @@
       },
       "home_stats": null,
       "away_stats": null,
+      "home_moneyline": null,
+      "away_moneyline": null,
+      "home_ml": null,
+      "away_ml": null,
+      "home_spread": -36.5,
+      "away_spread": 36.5,
+      "total_line": 150.5,
       "advanced_diffs": {
         "kenpom_netrtg_diff": 40.67,
         "kenpom_ortg_diff": 20.0,
@@ -410,7 +417,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.489555",
+    "generated_at": "2026-12-27T15:21:59.765465",
     "season": 2027
   },
   {
@@ -463,7 +470,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.505029",
+    "generated_at": "2026-12-27T15:21:59.780756",
     "season": 2027
   },
   {
@@ -509,7 +516,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.518882",
+    "generated_at": "2026-12-27T15:21:59.794393",
     "season": 2027
   },
   {
@@ -555,7 +562,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.532786",
+    "generated_at": "2026-12-27T15:21:59.807941",
     "season": 2027
   },
   {
@@ -601,7 +608,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.547077",
+    "generated_at": "2026-12-27T15:21:59.822326",
     "season": 2027
   },
   {
@@ -647,7 +654,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.561260",
+    "generated_at": "2026-12-27T15:21:59.837117",
     "season": 2027
   },
   {
@@ -693,53 +700,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.576385",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401918094,
-      "home_team": "Miami Hurricanes",
-      "away_team": "NC State Wolfpack",
-      "date": "2026-12-30 01:00:00+00:00",
-      "venue": "Watsco Center",
-      "home_rank": 18,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 108.2,
-        "defensiveRating": 108.2
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.590509",
+    "generated_at": "2026-12-27T15:21:59.852038",
     "season": 2027
   },
   {
@@ -785,21 +746,21 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.604690",
+    "generated_at": "2026-12-27T15:21:59.865662",
     "season": 2027
   },
   {
     "game_info": {
-      "game_id": 401921830,
-      "home_team": "Vanderbilt Commodores",
-      "away_team": "Alcorn State Braves",
+      "game_id": 401918094,
+      "home_team": "Miami Hurricanes",
+      "away_team": "NC State Wolfpack",
       "date": "2026-12-30 01:00:00+00:00",
-      "venue": "Memorial Gymnasium (TN)",
-      "home_rank": 8,
+      "venue": "Watsco Center",
+      "home_rank": 18,
       "away_rank": 99,
       "home_eff": {
-        "offensiveRating": 109.2,
-        "defensiveRating": 109.2
+        "offensiveRating": 108.2,
+        "defensiveRating": 108.2
       },
       "away_eff": {
         "offensiveRating": 100.1,
@@ -816,10 +777,10 @@
         "kenpom_sos_diff": 0.0,
         "bart_oe_diff": 0.0,
         "bart_de_diff": 0.0,
-        "net_rank_diff": -336.0,
-        "net_winpct_diff": 0.4834558823529411,
-        "net_q1wins_diff": 10,
-        "net_q1pct_diff": 0.5882352941176471
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
       }
     },
     "predictions": {
@@ -831,7 +792,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.619238",
+    "generated_at": "2026-12-27T15:21:59.879241",
     "season": 2027
   },
   {
@@ -877,7 +838,53 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.631660",
+    "generated_at": "2026-12-27T15:21:59.891697",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401921830,
+      "home_team": "Vanderbilt Commodores",
+      "away_team": "Alcorn State Braves",
+      "date": "2026-12-30 01:00:00+00:00",
+      "venue": "Memorial Gymnasium (TN)",
+      "home_rank": 8,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 109.2,
+        "defensiveRating": 109.2
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": -336.0,
+        "net_winpct_diff": 0.4834558823529411,
+        "net_q1wins_diff": 10,
+        "net_q1pct_diff": 0.5882352941176471
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:21:59.906015",
     "season": 2027
   },
   {
@@ -923,7 +930,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.645550",
+    "generated_at": "2026-12-27T15:21:59.919763",
     "season": 2027
   },
   {
@@ -969,7 +976,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.660344",
+    "generated_at": "2026-12-27T15:21:59.937540",
     "season": 2027
   },
   {
@@ -1015,7 +1022,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.674539",
+    "generated_at": "2026-12-27T15:21:59.951406",
     "season": 2027
   },
   {
@@ -1061,7 +1068,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.690089",
+    "generated_at": "2026-12-27T15:21:59.966920",
     "season": 2027
   },
   {
@@ -1107,7 +1114,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.703831",
+    "generated_at": "2026-12-27T15:21:59.980679",
     "season": 2027
   },
   {
@@ -1153,7 +1160,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.719303",
+    "generated_at": "2026-12-27T15:21:59.995929",
     "season": 2027
   },
   {
@@ -1199,7 +1206,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.734612",
+    "generated_at": "2026-12-27T15:22:00.011251",
     "season": 2027
   },
   {
@@ -1245,7 +1252,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.749916",
+    "generated_at": "2026-12-27T15:22:00.026602",
     "season": 2027
   },
   {
@@ -1291,7 +1298,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.762142",
+    "generated_at": "2026-12-27T15:22:00.038737",
     "season": 2027
   },
   {
@@ -1337,7 +1344,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.776155",
+    "generated_at": "2026-12-27T15:22:00.052900",
     "season": 2027
   },
   {
@@ -1383,7 +1390,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.791404",
+    "generated_at": "2026-12-27T15:22:00.068472",
     "season": 2027
   },
   {
@@ -1429,7 +1436,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.806786",
+    "generated_at": "2026-12-27T15:22:00.085533",
     "season": 2027
   },
   {
@@ -1475,7 +1482,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.820871",
+    "generated_at": "2026-12-27T15:22:00.100022",
     "season": 2027
   },
   {
@@ -1521,99 +1528,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.836160",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401918103,
-      "home_team": "Pittsburgh Panthers",
-      "away_team": "Miami Hurricanes",
-      "date": "2027-01-02 19:00:00+00:00",
-      "venue": "Petersen Events Center",
-      "home_rank": 99,
-      "away_rank": 18,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 108.2,
-        "defensiveRating": 108.2
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.849695",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401921782,
-      "home_team": "Indiana Hoosiers",
-      "away_team": "USC Trojans",
-      "date": "2027-01-02 19:00:00+00:00",
-      "venue": "Simon Skjodt Assembly Hall",
-      "home_rank": 13,
-      "away_rank": 15,
-      "home_eff": {
-        "offensiveRating": 108.7,
-        "defensiveRating": 108.7
-      },
-      "away_eff": {
-        "offensiveRating": 108.5,
-        "defensiveRating": 108.5
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 4.4,
-        "kenpom_ortg_diff": 5.299999999999997,
-        "kenpom_drtg_diff": 0.9000000000000057,
-        "kenpom_adjt_diff": -3.0999999999999943,
-        "kenpom_luck_diff": -0.158,
-        "kenpom_sos_diff": -1.62,
-        "bart_oe_diff": 9.912526330533424,
-        "bart_de_diff": 4.192056316627784,
-        "net_rank_diff": -38.0,
-        "net_winpct_diff": 0.014112903225806495,
-        "net_q1wins_diff": 2,
-        "net_q1pct_diff": 0.13986013986013987
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.864878",
+    "generated_at": "2026-12-27T15:22:00.115693",
     "season": 2027
   },
   {
@@ -1659,7 +1574,99 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.880148",
+    "generated_at": "2026-12-27T15:22:00.131157",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401921782,
+      "home_team": "Indiana Hoosiers",
+      "away_team": "USC Trojans",
+      "date": "2027-01-02 19:00:00+00:00",
+      "venue": "Simon Skjodt Assembly Hall",
+      "home_rank": 13,
+      "away_rank": 15,
+      "home_eff": {
+        "offensiveRating": 108.7,
+        "defensiveRating": 108.7
+      },
+      "away_eff": {
+        "offensiveRating": 108.5,
+        "defensiveRating": 108.5
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 4.4,
+        "kenpom_ortg_diff": 5.299999999999997,
+        "kenpom_drtg_diff": 0.9000000000000057,
+        "kenpom_adjt_diff": -3.0999999999999943,
+        "kenpom_luck_diff": -0.158,
+        "kenpom_sos_diff": -1.62,
+        "bart_oe_diff": 9.912526330533424,
+        "bart_de_diff": 4.192056316627784,
+        "net_rank_diff": -38.0,
+        "net_winpct_diff": 0.014112903225806495,
+        "net_q1wins_diff": 2,
+        "net_q1pct_diff": 0.13986013986013987
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.146708",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401918103,
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "Miami Hurricanes",
+      "date": "2027-01-02 19:00:00+00:00",
+      "venue": "Petersen Events Center",
+      "home_rank": 99,
+      "away_rank": 18,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 108.2,
+        "defensiveRating": 108.2
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.160340",
     "season": 2027
   },
   {
@@ -1705,7 +1712,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.893655",
+    "generated_at": "2026-12-27T15:22:00.173868",
     "season": 2027
   },
   {
@@ -1751,7 +1758,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.908913",
+    "generated_at": "2026-12-27T15:22:00.189237",
     "season": 2027
   },
   {
@@ -1797,7 +1804,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.922834",
+    "generated_at": "2026-12-27T15:22:00.203865",
     "season": 2027
   },
   {
@@ -1843,7 +1850,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.937900",
+    "generated_at": "2026-12-27T15:22:00.219228",
     "season": 2027
   },
   {
@@ -1889,7 +1896,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.951605",
+    "generated_at": "2026-12-27T15:22:00.232708",
     "season": 2027
   },
   {
@@ -1935,7 +1942,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.967106",
+    "generated_at": "2026-12-27T15:22:00.247902",
     "season": 2027
   },
   {
@@ -1981,7 +1988,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.982430",
+    "generated_at": "2026-12-27T15:22:00.263087",
     "season": 2027
   },
   {
@@ -2027,7 +2034,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:23.997802",
+    "generated_at": "2026-12-27T15:22:00.278621",
     "season": 2027
   },
   {
@@ -2073,7 +2080,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.013106",
+    "generated_at": "2026-12-27T15:22:00.294009",
     "season": 2027
   },
   {
@@ -2119,7 +2126,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.026742",
+    "generated_at": "2026-12-27T15:22:00.307596",
     "season": 2027
   },
   {
@@ -2165,7 +2172,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.040447",
+    "generated_at": "2026-12-27T15:22:00.321132",
     "season": 2027
   },
   {
@@ -2211,7 +2218,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.054490",
+    "generated_at": "2026-12-27T15:22:00.335210",
     "season": 2027
   },
   {
@@ -2257,7 +2264,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.067944",
+    "generated_at": "2026-12-27T15:22:00.348742",
     "season": 2027
   },
   {
@@ -2303,7 +2310,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.081516",
+    "generated_at": "2026-12-27T15:22:00.362268",
     "season": 2027
   },
   {
@@ -2349,7 +2356,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.093236",
+    "generated_at": "2026-12-27T15:22:00.373729",
     "season": 2027
   },
   {
@@ -2395,53 +2402,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.108527",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401919597,
-      "home_team": "Central Connecticut Blue Devils",
-      "away_team": "Wagner Seahawks",
-      "date": "2027-01-05 00:00:00+00:00",
-      "venue": "Detrick Gymnasium",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 4.16,
-        "kenpom_ortg_diff": 2.6000000000000085,
-        "kenpom_drtg_diff": -1.5,
-        "kenpom_adjt_diff": -0.20000000000000284,
-        "kenpom_luck_diff": 0.182,
-        "kenpom_sos_diff": -0.5800000000000001,
-        "bart_oe_diff": 1.4427210065229588,
-        "bart_de_diff": 1.4603049809233113,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.123098",
+    "generated_at": "2026-12-27T15:22:00.389329",
     "season": 2027
   },
   {
@@ -2487,145 +2448,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.138106",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401924997,
-      "home_team": "Incarnate Word Cardinals",
-      "away_team": "UT Rio Grande Valley Vaqueros",
-      "date": "2027-01-05 00:00:00+00:00",
-      "venue": "McDermott Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.151658",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401920825,
-      "home_team": "Lamar Cardinals",
-      "away_team": "SE Louisiana Lions",
-      "date": "2027-01-05 00:00:00+00:00",
-      "venue": "Montagne Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.165679",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401925669,
-      "home_team": "Alabama State Hornets",
-      "away_team": "Arkansas-Pine Bluff Golden Lions",
-      "date": "2027-01-05 00:00:00+00:00",
-      "venue": "Dunn-Oliver Acadome",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.177636",
+    "generated_at": "2026-12-27T15:22:00.405885",
     "season": 2027
   },
   {
@@ -2671,7 +2494,191 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.196156",
+    "generated_at": "2026-12-27T15:22:00.421002",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401919597,
+      "home_team": "Central Connecticut Blue Devils",
+      "away_team": "Wagner Seahawks",
+      "date": "2027-01-05 00:00:00+00:00",
+      "venue": "Detrick Gymnasium",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 4.16,
+        "kenpom_ortg_diff": 2.6000000000000085,
+        "kenpom_drtg_diff": -1.5,
+        "kenpom_adjt_diff": -0.20000000000000284,
+        "kenpom_luck_diff": 0.182,
+        "kenpom_sos_diff": -0.5800000000000001,
+        "bart_oe_diff": 1.4427210065229588,
+        "bart_de_diff": 1.4603049809233113,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.435708",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401924997,
+      "home_team": "Incarnate Word Cardinals",
+      "away_team": "UT Rio Grande Valley Vaqueros",
+      "date": "2027-01-05 00:00:00+00:00",
+      "venue": "McDermott Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.449171",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401925669,
+      "home_team": "Alabama State Hornets",
+      "away_team": "Arkansas-Pine Bluff Golden Lions",
+      "date": "2027-01-05 00:00:00+00:00",
+      "venue": "Dunn-Oliver Acadome",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.461242",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401920825,
+      "home_team": "Lamar Cardinals",
+      "away_team": "SE Louisiana Lions",
+      "date": "2027-01-05 00:00:00+00:00",
+      "venue": "Montagne Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.474911",
     "season": 2027
   },
   {
@@ -2717,7 +2724,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.209681",
+    "generated_at": "2026-12-27T15:22:00.488543",
     "season": 2027
   },
   {
@@ -2763,7 +2770,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.221097",
+    "generated_at": "2026-12-27T15:22:00.500205",
     "season": 2027
   },
   {
@@ -2809,7 +2816,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.234184",
+    "generated_at": "2026-12-27T15:22:00.513727",
     "season": 2027
   },
   {
@@ -2855,7 +2862,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.247553",
+    "generated_at": "2026-12-27T15:22:00.527323",
     "season": 2027
   },
   {
@@ -2901,7 +2908,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.258911",
+    "generated_at": "2026-12-27T15:22:00.538862",
     "season": 2027
   },
   {
@@ -2947,7 +2954,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.273678",
+    "generated_at": "2026-12-27T15:22:00.553761",
     "season": 2027
   },
   {
@@ -2993,53 +3000,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.287070",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401921904,
-      "home_team": "Rutgers Scarlet Knights",
-      "away_team": "UCLA Bruins",
-      "date": "2027-01-05 23:00:00+00:00",
-      "venue": "Jersey Mike\u2019s Arena",
-      "home_rank": 99,
-      "away_rank": 10,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 109.0,
-        "defensiveRating": 109.0
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": -17.41,
-        "kenpom_ortg_diff": -10.700000000000003,
-        "kenpom_drtg_diff": 6.700000000000003,
-        "kenpom_adjt_diff": 0.5,
-        "kenpom_luck_diff": 0.079,
-        "kenpom_sos_diff": 1.7000000000000002,
-        "bart_oe_diff": -6.236119520074993,
-        "bart_de_diff": 5.411750425195933,
-        "net_rank_diff": 104.0,
-        "net_winpct_diff": -0.2522281639928699,
-        "net_q1wins_diff": -5,
-        "net_q1pct_diff": -0.38461538461538464
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.301957",
+    "generated_at": "2026-12-27T15:22:00.567221",
     "season": 2027
   },
   {
@@ -3085,7 +3046,53 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.315877",
+    "generated_at": "2026-12-27T15:22:00.581377",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401921904,
+      "home_team": "Rutgers Scarlet Knights",
+      "away_team": "UCLA Bruins",
+      "date": "2027-01-05 23:00:00+00:00",
+      "venue": "Jersey Mike\u2019s Arena",
+      "home_rank": 99,
+      "away_rank": 10,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 109.0,
+        "defensiveRating": 109.0
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -17.41,
+        "kenpom_ortg_diff": -10.700000000000003,
+        "kenpom_drtg_diff": 6.700000000000003,
+        "kenpom_adjt_diff": 0.5,
+        "kenpom_luck_diff": 0.079,
+        "kenpom_sos_diff": 1.7000000000000002,
+        "bart_oe_diff": -6.236119520074993,
+        "bart_de_diff": 5.411750425195933,
+        "net_rank_diff": 104.0,
+        "net_winpct_diff": -0.2522281639928699,
+        "net_q1wins_diff": -5,
+        "net_q1pct_diff": -0.38461538461538464
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.596573",
     "season": 2027
   },
   {
@@ -3131,191 +3138,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.329623",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401921903,
-      "home_team": "Nebraska Cornhuskers",
-      "away_team": "Michigan Wolverines",
-      "date": "2027-01-06 00:00:00+00:00",
-      "venue": "Pinnacle Bank Arena",
-      "home_rank": 20,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 108.0,
-        "defensiveRating": 108.0
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": -8.82,
-        "kenpom_ortg_diff": -3.0999999999999943,
-        "kenpom_drtg_diff": 5.700000000000003,
-        "kenpom_adjt_diff": -5.799999999999997,
-        "kenpom_luck_diff": 0.063,
-        "kenpom_sos_diff": -5.13,
-        "bart_oe_diff": 1.4074786756330582,
-        "bart_de_diff": -3.49206116949901,
-        "net_rank_diff": 12.0,
-        "net_winpct_diff": -0.09926470588235292,
-        "net_q1wins_diff": -8,
-        "net_q1pct_diff": -0.25
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.344527",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401902314,
-      "home_team": "Kentucky Wildcats",
-      "away_team": "Ole Miss Rebels",
-      "date": "2027-01-06 00:00:00+00:00",
-      "venue": "Rupp Arena",
-      "home_rank": 25,
-      "away_rank": 19,
-      "home_eff": {
-        "offensiveRating": 107.5,
-        "defensiveRating": 107.5
-      },
-      "away_eff": {
-        "offensiveRating": 108.1,
-        "defensiveRating": 108.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": -54.0,
-        "net_winpct_diff": 0.1890756302521009,
-        "net_q1wins_diff": 0,
-        "net_q1pct_diff": 0.04934210526315791
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.358200",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401918111,
-      "home_team": "Syracuse Orange",
-      "away_team": "Duke Blue Devils",
-      "date": "2027-01-06 00:00:00+00:00",
-      "venue": "JMA Wireless Dome",
-      "home_rank": 99,
-      "away_rank": 6,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 109.4,
-        "defensiveRating": 109.4
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.371427",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401918109,
-      "home_team": "Georgia Tech Yellow Jackets",
-      "away_team": "Miami Hurricanes",
-      "date": "2027-01-06 00:00:00+00:00",
-      "venue": "McCamish Pavilion",
-      "home_rank": 99,
-      "away_rank": 18,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 108.2,
-        "defensiveRating": 108.2
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.384695",
+    "generated_at": "2026-12-27T15:22:00.610619",
     "season": 2027
   },
   {
@@ -3361,7 +3184,191 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.399575",
+    "generated_at": "2026-12-27T15:22:00.625878",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401918111,
+      "home_team": "Syracuse Orange",
+      "away_team": "Duke Blue Devils",
+      "date": "2027-01-06 00:00:00+00:00",
+      "venue": "JMA Wireless Dome",
+      "home_rank": 99,
+      "away_rank": 6,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 109.4,
+        "defensiveRating": 109.4
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.639252",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401918109,
+      "home_team": "Georgia Tech Yellow Jackets",
+      "away_team": "Miami Hurricanes",
+      "date": "2027-01-06 00:00:00+00:00",
+      "venue": "McCamish Pavilion",
+      "home_rank": 99,
+      "away_rank": 18,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 108.2,
+        "defensiveRating": 108.2
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.652881",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401902314,
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Ole Miss Rebels",
+      "date": "2027-01-06 00:00:00+00:00",
+      "venue": "Rupp Arena",
+      "home_rank": 25,
+      "away_rank": 19,
+      "home_eff": {
+        "offensiveRating": 107.5,
+        "defensiveRating": 107.5
+      },
+      "away_eff": {
+        "offensiveRating": 108.1,
+        "defensiveRating": 108.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": -54.0,
+        "net_winpct_diff": 0.1890756302521009,
+        "net_q1wins_diff": 0,
+        "net_q1pct_diff": 0.04934210526315791
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.667260",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401921903,
+      "home_team": "Nebraska Cornhuskers",
+      "away_team": "Michigan Wolverines",
+      "date": "2027-01-06 00:00:00+00:00",
+      "venue": "Pinnacle Bank Arena",
+      "home_rank": 20,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 108.0,
+        "defensiveRating": 108.0
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -8.82,
+        "kenpom_ortg_diff": -3.0999999999999943,
+        "kenpom_drtg_diff": 5.700000000000003,
+        "kenpom_adjt_diff": -5.799999999999997,
+        "kenpom_luck_diff": 0.063,
+        "kenpom_sos_diff": -5.13,
+        "bart_oe_diff": 1.4074786756330582,
+        "bart_de_diff": -3.49206116949901,
+        "net_rank_diff": 12.0,
+        "net_winpct_diff": -0.09926470588235292,
+        "net_q1wins_diff": -8,
+        "net_q1pct_diff": -0.25
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.683023",
     "season": 2027
   },
   {
@@ -3407,7 +3414,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.414483",
+    "generated_at": "2026-12-27T15:22:00.698534",
     "season": 2027
   },
   {
@@ -3453,53 +3460,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.428208",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401921900,
-      "home_team": "Illinois Fighting Illini",
-      "away_team": "Purdue Boilermakers",
-      "date": "2027-01-06 02:00:00+00:00",
-      "venue": "State Farm Center",
-      "home_rank": 1,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 109.9,
-        "defensiveRating": 109.9
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": -0.34999999999999787,
-        "kenpom_ortg_diff": 0.30000000000001137,
-        "kenpom_drtg_diff": 0.7000000000000028,
-        "kenpom_adjt_diff": 0.8999999999999915,
-        "kenpom_luck_diff": -0.05,
-        "kenpom_sos_diff": -2.219999999999999,
-        "bart_oe_diff": 14.775171575949315,
-        "bart_de_diff": -3.8380417491011514,
-        "net_rank_diff": -1.0,
-        "net_winpct_diff": -0.021428571428571463,
-        "net_q1wins_diff": -4,
-        "net_q1pct_diff": -0.11228070175438598
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.443234",
+    "generated_at": "2026-12-27T15:22:00.712655",
     "season": 2027
   },
   {
@@ -3545,7 +3506,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.458172",
+    "generated_at": "2026-12-27T15:22:00.728064",
     "season": 2027
   },
   {
@@ -3591,7 +3552,53 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.473166",
+    "generated_at": "2026-12-27T15:22:00.743577",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401921900,
+      "home_team": "Illinois Fighting Illini",
+      "away_team": "Purdue Boilermakers",
+      "date": "2027-01-06 02:00:00+00:00",
+      "venue": "State Farm Center",
+      "home_rank": 1,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 109.9,
+        "defensiveRating": 109.9
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -0.34999999999999787,
+        "kenpom_ortg_diff": 0.30000000000001137,
+        "kenpom_drtg_diff": 0.7000000000000028,
+        "kenpom_adjt_diff": 0.8999999999999915,
+        "kenpom_luck_diff": -0.05,
+        "kenpom_sos_diff": -2.219999999999999,
+        "bart_oe_diff": 14.775171575949315,
+        "bart_de_diff": -3.8380417491011514,
+        "net_rank_diff": -1.0,
+        "net_winpct_diff": -0.021428571428571463,
+        "net_q1wins_diff": -4,
+        "net_q1pct_diff": -0.11228070175438598
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.758814",
     "season": 2027
   },
   {
@@ -3637,53 +3644,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.486478",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401902312,
-      "home_team": "Auburn Tigers",
-      "away_team": "Tennessee Volunteers",
-      "date": "2027-01-07 00:00:00+00:00",
-      "venue": "Neville Arena",
-      "home_rank": 99,
-      "away_rank": 24,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 107.6,
-        "defensiveRating": 107.6
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": -3.0100000000000016,
-        "kenpom_ortg_diff": 4.199999999999989,
-        "kenpom_drtg_diff": 7.199999999999989,
-        "kenpom_adjt_diff": 1.5,
-        "kenpom_luck_diff": 0.077,
-        "kenpom_sos_diff": 4.58,
-        "bart_oe_diff": 0.8382050796856788,
-        "bart_de_diff": 1.4933757639547736,
-        "net_rank_diff": 18.0,
-        "net_winpct_diff": -0.1515151515151515,
-        "net_q1wins_diff": -2,
-        "net_q1pct_diff": -0.13970588235294118
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.501586",
+    "generated_at": "2026-12-27T15:22:00.772430",
     "season": 2027
   },
   {
@@ -3729,7 +3690,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.514998",
+    "generated_at": "2026-12-27T15:22:00.786011",
     "season": 2027
   },
   {
@@ -3775,7 +3736,53 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.526288",
+    "generated_at": "2026-12-27T15:22:00.797443",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401902312,
+      "home_team": "Auburn Tigers",
+      "away_team": "Tennessee Volunteers",
+      "date": "2027-01-07 00:00:00+00:00",
+      "venue": "Neville Arena",
+      "home_rank": 99,
+      "away_rank": 24,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 107.6,
+        "defensiveRating": 107.6
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -3.0100000000000016,
+        "kenpom_ortg_diff": 4.199999999999989,
+        "kenpom_drtg_diff": 7.199999999999989,
+        "kenpom_adjt_diff": 1.5,
+        "kenpom_luck_diff": 0.077,
+        "kenpom_sos_diff": 4.58,
+        "bart_oe_diff": 0.8382050796856788,
+        "bart_de_diff": 1.4933757639547736,
+        "net_rank_diff": 18.0,
+        "net_winpct_diff": -0.1515151515151515,
+        "net_q1wins_diff": -2,
+        "net_q1pct_diff": -0.13970588235294118
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:00.812606",
     "season": 2027
   },
   {
@@ -3821,7 +3828,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.541303",
+    "generated_at": "2026-12-27T15:22:00.827838",
     "season": 2027
   },
   {
@@ -3867,7 +3874,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.556404",
+    "generated_at": "2026-12-27T15:22:00.843522",
     "season": 2027
   },
   {
@@ -3913,7 +3920,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.571586",
+    "generated_at": "2026-12-27T15:22:00.858936",
     "season": 2027
   },
   {
@@ -3959,7 +3966,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.586793",
+    "generated_at": "2026-12-27T15:22:00.874603",
     "season": 2027
   },
   {
@@ -4005,7 +4012,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.599580",
+    "generated_at": "2026-12-27T15:22:00.887674",
     "season": 2027
   },
   {
@@ -4051,7 +4058,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.615185",
+    "generated_at": "2026-12-27T15:22:00.903169",
     "season": 2027
   },
   {
@@ -4097,7 +4104,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.630948",
+    "generated_at": "2026-12-27T15:22:00.920985",
     "season": 2027
   },
   {
@@ -4143,7 +4150,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.644646",
+    "generated_at": "2026-12-27T15:22:00.934953",
     "season": 2027
   },
   {
@@ -4189,7 +4196,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.656159",
+    "generated_at": "2026-12-27T15:22:00.946566",
     "season": 2027
   },
   {
@@ -4235,7 +4242,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.669583",
+    "generated_at": "2026-12-27T15:22:00.960302",
     "season": 2027
   },
   {
@@ -4281,467 +4288,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.683039",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401927647,
-      "home_team": "East Carolina Pirates",
-      "away_team": "Tulane Green Wave",
-      "date": "2027-01-08 00:00:00+00:00",
-      "venue": "Williams Arena at Minges Coliseum",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.694491",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401927646,
-      "home_team": "South Florida Bulls",
-      "away_team": "Charlotte 49ers",
-      "date": "2027-01-08 00:00:00+00:00",
-      "venue": "Yuengling Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.708052",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401913278,
-      "home_team": "Vermont Catamounts",
-      "away_team": "UMass Lowell River Hawks",
-      "date": "2027-01-08 00:00:00+00:00",
-      "venue": "Patrick Gymnasium",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.719547",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401911847,
-      "home_team": "Chattanooga Mocs",
-      "away_team": "UNC Greensboro Spartans",
-      "date": "2027-01-08 00:00:00+00:00",
-      "venue": "McKenzie Arena",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.733378",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401905402,
-      "home_team": "Jacksonville Dolphins",
-      "away_team": "Lipscomb Bisons",
-      "date": "2027-01-08 00:00:00+00:00",
-      "venue": "Swisher Gymnasium",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.747058",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401905401,
-      "home_team": "North Florida Ospreys",
-      "away_team": "Bellarmine Knights",
-      "date": "2027-01-08 00:00:00+00:00",
-      "venue": "UNF Arena",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.760445",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401905226,
-      "home_team": "North Carolina A&T Aggies",
-      "away_team": "UNC Wilmington Seahawks",
-      "date": "2027-01-08 00:00:00+00:00",
-      "venue": "Ellis Corbett Sports Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": -16.52,
-        "kenpom_ortg_diff": -7.299999999999997,
-        "kenpom_drtg_diff": 9.200000000000003,
-        "kenpom_adjt_diff": 4.099999999999994,
-        "kenpom_luck_diff": -0.041,
-        "kenpom_sos_diff": 1.7999999999999998,
-        "bart_oe_diff": -14.235166293007254,
-        "bart_de_diff": 1.8646400505150211,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.774675",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401905225,
-      "home_team": "Campbell Fighting Camels",
-      "away_team": "Elon Phoenix",
-      "date": "2027-01-08 00:00:00+00:00",
-      "venue": "John W. Pope Jr. Convocation Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.786041",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401905224,
-      "home_team": "Monmouth Hawks",
-      "away_team": "Hampton Pirates",
-      "date": "2027-01-08 00:00:00+00:00",
-      "venue": "Hackensack Meridian Athletic Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.797396",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401905223,
-      "home_team": "Northeastern Huskies",
-      "away_team": "William & Mary Tribe",
-      "date": "2027-01-08 00:00:00+00:00",
-      "venue": "Cabot Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.810956",
+    "generated_at": "2026-12-27T15:22:00.973808",
     "season": 2027
   },
   {
@@ -4787,16 +4334,16 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.824423",
+    "generated_at": "2026-12-27T15:22:00.987240",
     "season": 2027
   },
   {
     "game_info": {
-      "game_id": 401911976,
-      "home_team": "UL Monroe Warhawks",
-      "away_team": "Marshall Thundering Herd",
-      "date": "2027-01-08 00:30:00+00:00",
-      "venue": "b1Bank Fant Coliseum",
+      "game_id": 401905223,
+      "home_team": "Northeastern Huskies",
+      "away_team": "William & Mary Tribe",
+      "date": "2027-01-08 00:00:00+00:00",
+      "venue": "Cabot Center",
       "home_rank": 99,
       "away_rank": 99,
       "home_eff": {
@@ -4833,7 +4380,421 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.837722",
+    "generated_at": "2026-12-27T15:22:01.000701",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401905224,
+      "home_team": "Monmouth Hawks",
+      "away_team": "Hampton Pirates",
+      "date": "2027-01-08 00:00:00+00:00",
+      "venue": "Hackensack Meridian Athletic Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.012265",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401905225,
+      "home_team": "Campbell Fighting Camels",
+      "away_team": "Elon Phoenix",
+      "date": "2027-01-08 00:00:00+00:00",
+      "venue": "John W. Pope Jr. Convocation Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.023982",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401905226,
+      "home_team": "North Carolina A&T Aggies",
+      "away_team": "UNC Wilmington Seahawks",
+      "date": "2027-01-08 00:00:00+00:00",
+      "venue": "Ellis Corbett Sports Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -16.52,
+        "kenpom_ortg_diff": -7.299999999999997,
+        "kenpom_drtg_diff": 9.200000000000003,
+        "kenpom_adjt_diff": 4.099999999999994,
+        "kenpom_luck_diff": -0.041,
+        "kenpom_sos_diff": 1.7999999999999998,
+        "bart_oe_diff": -14.235166293007254,
+        "bart_de_diff": 1.8646400505150211,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.038229",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401911847,
+      "home_team": "Chattanooga Mocs",
+      "away_team": "UNC Greensboro Spartans",
+      "date": "2027-01-08 00:00:00+00:00",
+      "venue": "McKenzie Arena",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.051732",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401905402,
+      "home_team": "Jacksonville Dolphins",
+      "away_team": "Lipscomb Bisons",
+      "date": "2027-01-08 00:00:00+00:00",
+      "venue": "Swisher Gymnasium",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.065156",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401913278,
+      "home_team": "Vermont Catamounts",
+      "away_team": "UMass Lowell River Hawks",
+      "date": "2027-01-08 00:00:00+00:00",
+      "venue": "Patrick Gymnasium",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.076990",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401927646,
+      "home_team": "South Florida Bulls",
+      "away_team": "Charlotte 49ers",
+      "date": "2027-01-08 00:00:00+00:00",
+      "venue": "Yuengling Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.090473",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401927647,
+      "home_team": "East Carolina Pirates",
+      "away_team": "Tulane Green Wave",
+      "date": "2027-01-08 00:00:00+00:00",
+      "venue": "Williams Arena at Minges Coliseum",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.101894",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401905401,
+      "home_team": "North Florida Ospreys",
+      "away_team": "Bellarmine Knights",
+      "date": "2027-01-08 00:00:00+00:00",
+      "venue": "UNF Arena",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.115465",
     "season": 2027
   },
   {
@@ -4879,7 +4840,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.849054",
+    "generated_at": "2026-12-27T15:22:01.126900",
     "season": 2027
   },
   {
@@ -4925,99 +4886,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.863036",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401919230,
-      "home_team": "Green Bay Phoenix",
-      "away_team": "Northern Kentucky Norse",
-      "date": "2027-01-08 00:30:00+00:00",
-      "venue": "Kress Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.874707",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401911975,
-      "home_team": "Louisiana Tech Bulldogs",
-      "away_team": "James Madison Dukes",
-      "date": "2027-01-08 00:30:00+00:00",
-      "venue": "Thomas Assembly Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.45999999999999996,
-        "kenpom_ortg_diff": -8.5,
-        "kenpom_drtg_diff": -9.0,
-        "kenpom_adjt_diff": -2.799999999999997,
-        "kenpom_luck_diff": -0.003999999999999997,
-        "kenpom_sos_diff": -2.37,
-        "bart_oe_diff": -12.646653399160883,
-        "bart_de_diff": -4.716592642224512,
-        "net_rank_diff": 1.0,
-        "net_winpct_diff": 0.017137096774193505,
-        "net_q1wins_diff": 0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.890192",
+    "generated_at": "2026-12-27T15:22:01.140879",
     "season": 2027
   },
   {
@@ -5063,7 +4932,145 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.901635",
+    "generated_at": "2026-12-27T15:22:01.152379",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401911976,
+      "home_team": "UL Monroe Warhawks",
+      "away_team": "Marshall Thundering Herd",
+      "date": "2027-01-08 00:30:00+00:00",
+      "venue": "b1Bank Fant Coliseum",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.165732",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401919230,
+      "home_team": "Green Bay Phoenix",
+      "away_team": "Northern Kentucky Norse",
+      "date": "2027-01-08 00:30:00+00:00",
+      "venue": "Kress Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.177128",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401911975,
+      "home_team": "Louisiana Tech Bulldogs",
+      "away_team": "James Madison Dukes",
+      "date": "2027-01-08 00:30:00+00:00",
+      "venue": "Thomas Assembly Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.45999999999999996,
+        "kenpom_ortg_diff": -8.5,
+        "kenpom_drtg_diff": -9.0,
+        "kenpom_adjt_diff": -2.799999999999997,
+        "kenpom_luck_diff": -0.003999999999999997,
+        "kenpom_sos_diff": -2.37,
+        "bart_oe_diff": -12.646653399160883,
+        "bart_de_diff": -4.716592642224512,
+        "net_rank_diff": 1.0,
+        "net_winpct_diff": 0.017137096774193505,
+        "net_q1wins_diff": 0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.192229",
     "season": 2027
   },
   {
@@ -5109,145 +5116,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.915518",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401905697,
-      "home_team": "Omaha Mavericks",
-      "away_team": "North Dakota Fighting Hawks",
-      "date": "2027-01-08 01:00:00+00:00",
-      "venue": "Baxter Arena",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.928725",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401905698,
-      "home_team": "St. Thomas Tommies",
-      "away_team": "North Dakota State Bison",
-      "date": "2027-01-08 01:00:00+00:00",
-      "venue": "Lee & Penny Anderson Arena",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.940006",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401905699,
-      "home_team": "Oral Roberts Golden Eagles",
-      "away_team": "South Dakota Coyotes",
-      "date": "2027-01-08 01:00:00+00:00",
-      "venue": "Mabee Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.951632",
+    "generated_at": "2026-12-27T15:22:01.206322",
     "season": 2027
   },
   {
@@ -5293,53 +5162,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.963223",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401911972,
-      "home_team": "Arkansas State Red Wolves",
-      "away_team": "App State Mountaineers",
-      "date": "2027-01-08 01:00:00+00:00",
-      "venue": "First National Bank Arena",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.974611",
+    "generated_at": "2026-12-27T15:22:01.217748",
     "season": 2027
   },
   {
@@ -5385,62 +5208,16 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:24.986538",
+    "generated_at": "2026-12-27T15:22:01.229908",
     "season": 2027
   },
   {
     "game_info": {
-      "game_id": 401911974,
-      "home_team": "South Alabama Jaguars",
-      "away_team": "Georgia Southern Eagles",
+      "game_id": 401905697,
+      "home_team": "Omaha Mavericks",
+      "away_team": "North Dakota Fighting Hawks",
       "date": "2027-01-08 01:00:00+00:00",
-      "venue": "Mitchell Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 3.72,
-        "kenpom_ortg_diff": -2.200000000000003,
-        "kenpom_drtg_diff": -6.0,
-        "kenpom_adjt_diff": -5.6000000000000085,
-        "kenpom_luck_diff": 0.015,
-        "kenpom_sos_diff": 0.8499999999999996,
-        "bart_oe_diff": 5.703380195934216,
-        "bart_de_diff": 1.3657504904614512,
-        "net_rank_diff": -33.0,
-        "net_winpct_diff": 0.09047619047619049,
-        "net_q1wins_diff": 0,
-        "net_q1pct_diff": 0.5
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.001900",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401911977,
-      "home_team": "Louisiana Ragin' Cajuns",
-      "away_team": "Old Dominion Monarchs",
-      "date": "2027-01-08 01:00:00+00:00",
-      "venue": "Cajundome",
+      "venue": "Baxter Arena",
       "home_rank": 99,
       "away_rank": 99,
       "home_eff": {
@@ -5477,16 +5254,16 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.013623",
+    "generated_at": "2026-12-27T15:22:01.243792",
     "season": 2027
   },
   {
     "game_info": {
-      "game_id": 401913438,
-      "home_team": "Weber State Wildcats",
-      "away_team": "Montana Grizzlies",
+      "game_id": 401905698,
+      "home_team": "St. Thomas Tommies",
+      "away_team": "North Dakota State Bison",
       "date": "2027-01-08 01:00:00+00:00",
-      "venue": "Dee Events Center",
+      "venue": "Lee & Penny Anderson Arena",
       "home_rank": 99,
       "away_rank": 99,
       "home_eff": {
@@ -5523,62 +5300,16 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.027439",
+    "generated_at": "2026-12-27T15:22:01.255273",
     "season": 2027
   },
   {
     "game_info": {
-      "game_id": 401919229,
-      "home_team": "Milwaukee Panthers",
-      "away_team": "Purdue Fort Wayne Mastodons",
+      "game_id": 401905699,
+      "home_team": "Oral Roberts Golden Eagles",
+      "away_team": "South Dakota Coyotes",
       "date": "2027-01-08 01:00:00+00:00",
-      "venue": "UW-Milwaukee Panther Arena",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": -2.2699999999999996,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 2.200000000000003,
-        "kenpom_adjt_diff": -0.29999999999999716,
-        "kenpom_luck_diff": -0.156,
-        "kenpom_sos_diff": 0.9400000000000001,
-        "bart_oe_diff": 3.684977999684122,
-        "bart_de_diff": -0.8754658438518277,
-        "net_rank_diff": -1.0,
-        "net_winpct_diff": -0.12791991101223582,
-        "net_q1wins_diff": 0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.042987",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401927648,
-      "home_team": "UTSA Roadrunners",
-      "away_team": "Tulsa Golden Hurricane",
-      "date": "2027-01-08 01:00:00+00:00",
-      "venue": "UTSA Convocation Center",
+      "venue": "Mabee Center",
       "home_rank": 99,
       "away_rank": 99,
       "home_eff": {
@@ -5615,7 +5346,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.056542",
+    "generated_at": "2026-12-27T15:22:01.266893",
     "season": 2027
   },
   {
@@ -5661,7 +5392,283 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.067858",
+    "generated_at": "2026-12-27T15:22:01.278566",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401911974,
+      "home_team": "South Alabama Jaguars",
+      "away_team": "Georgia Southern Eagles",
+      "date": "2027-01-08 01:00:00+00:00",
+      "venue": "Mitchell Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 3.72,
+        "kenpom_ortg_diff": -2.200000000000003,
+        "kenpom_drtg_diff": -6.0,
+        "kenpom_adjt_diff": -5.6000000000000085,
+        "kenpom_luck_diff": 0.015,
+        "kenpom_sos_diff": 0.8499999999999996,
+        "bart_oe_diff": 5.703380195934216,
+        "bart_de_diff": 1.3657504904614512,
+        "net_rank_diff": -33.0,
+        "net_winpct_diff": 0.09047619047619049,
+        "net_q1wins_diff": 0,
+        "net_q1pct_diff": 0.5
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.294146",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401911972,
+      "home_team": "Arkansas State Red Wolves",
+      "away_team": "App State Mountaineers",
+      "date": "2027-01-08 01:00:00+00:00",
+      "venue": "First National Bank Arena",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.305808",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401911977,
+      "home_team": "Louisiana Ragin' Cajuns",
+      "away_team": "Old Dominion Monarchs",
+      "date": "2027-01-08 01:00:00+00:00",
+      "venue": "Cajundome",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.317346",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401913438,
+      "home_team": "Weber State Wildcats",
+      "away_team": "Montana Grizzlies",
+      "date": "2027-01-08 01:00:00+00:00",
+      "venue": "Dee Events Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.331008",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401919229,
+      "home_team": "Milwaukee Panthers",
+      "away_team": "Purdue Fort Wayne Mastodons",
+      "date": "2027-01-08 01:00:00+00:00",
+      "venue": "UW-Milwaukee Panther Arena",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -2.2699999999999996,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 2.200000000000003,
+        "kenpom_adjt_diff": -0.29999999999999716,
+        "kenpom_luck_diff": -0.156,
+        "kenpom_sos_diff": 0.9400000000000001,
+        "bart_oe_diff": 3.684977999684122,
+        "bart_de_diff": -0.8754658438518277,
+        "net_rank_diff": -1.0,
+        "net_winpct_diff": -0.12791991101223582,
+        "net_q1wins_diff": 0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.346469",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401927648,
+      "home_team": "UTSA Roadrunners",
+      "away_team": "Tulsa Golden Hurricane",
+      "date": "2027-01-08 01:00:00+00:00",
+      "venue": "UTSA Convocation Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.360094",
     "season": 2027
   },
   {
@@ -5707,7 +5714,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.082888",
+    "generated_at": "2026-12-27T15:22:01.375257",
     "season": 2027
   },
   {
@@ -5753,7 +5760,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.094810",
+    "generated_at": "2026-12-27T15:22:01.387342",
     "season": 2027
   },
   {
@@ -5799,7 +5806,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.106196",
+    "generated_at": "2026-12-27T15:22:01.398872",
     "season": 2027
   },
   {
@@ -5845,7 +5852,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.119717",
+    "generated_at": "2026-12-27T15:22:01.417510",
     "season": 2027
   },
   {
@@ -5891,7 +5898,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.133801",
+    "generated_at": "2026-12-27T15:22:01.431554",
     "season": 2027
   },
   {
@@ -5937,7 +5944,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.147309",
+    "generated_at": "2026-12-27T15:22:01.445128",
     "season": 2027
   },
   {
@@ -5983,99 +5990,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.160690",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401917400,
-      "home_team": "Cal Poly Mustangs",
-      "away_team": "Long Beach State Beach",
-      "date": "2027-01-08 02:00:00+00:00",
-      "venue": "Mott Athletics Center",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.172251",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401917398,
-      "home_team": "UC Santa Barbara Gauchos",
-      "away_team": "Cal State Fullerton Titans",
-      "date": "2027-01-08 02:00:00+00:00",
-      "venue": "The Thunderdome",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.183840",
+    "generated_at": "2026-12-27T15:22:01.458721",
     "season": 2027
   },
   {
@@ -6121,7 +6036,99 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.199158",
+    "generated_at": "2026-12-27T15:22:01.472223",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401917398,
+      "home_team": "UC Santa Barbara Gauchos",
+      "away_team": "Cal State Fullerton Titans",
+      "date": "2027-01-08 02:00:00+00:00",
+      "venue": "The Thunderdome",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.483621",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401917400,
+      "home_team": "Cal Poly Mustangs",
+      "away_team": "Long Beach State Beach",
+      "date": "2027-01-08 02:00:00+00:00",
+      "venue": "Mott Athletics Center",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.495245",
     "season": 2027
   },
   {
@@ -6167,7 +6174,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.215169",
+    "generated_at": "2026-12-27T15:22:01.508987",
     "season": 2027
   },
   {
@@ -6213,99 +6220,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.227295",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401917402,
-      "home_team": "UC San Diego Tritons",
-      "away_team": "Utah Valley Wolverines",
-      "date": "2027-01-08 03:00:00+00:00",
-      "venue": "LionTree Arena",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.240736",
-    "season": 2027
-  },
-  {
-    "game_info": {
-      "game_id": 401917403,
-      "home_team": "Cal State Northridge Matadors",
-      "away_team": "California Baptist Lancers",
-      "date": "2027-01-08 03:00:00+00:00",
-      "venue": "Premier America Credit Union Arena",
-      "home_rank": 99,
-      "away_rank": 99,
-      "home_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "away_eff": {
-        "offensiveRating": 100.1,
-        "defensiveRating": 100.1
-      },
-      "home_stats": null,
-      "away_stats": null,
-      "advanced_diffs": {
-        "kenpom_netrtg_diff": 0.0,
-        "kenpom_ortg_diff": 0.0,
-        "kenpom_drtg_diff": 0.0,
-        "kenpom_adjt_diff": 0.0,
-        "kenpom_luck_diff": 0.0,
-        "kenpom_sos_diff": 0.0,
-        "bart_oe_diff": 0.0,
-        "bart_de_diff": 0.0,
-        "net_rank_diff": 0.0,
-        "net_winpct_diff": 0.0,
-        "net_q1wins_diff": 0.0,
-        "net_q1pct_diff": 0.0
-      }
-    },
-    "predictions": {
-      "spread_prediction": -4.541888236999512,
-      "spread_confidence_interval": [
-        -7.54,
-        -1.54
-      ],
-      "model_source": "improved"
-    },
-    "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.254011",
+    "generated_at": "2026-12-27T15:22:01.521061",
     "season": 2027
   },
   {
@@ -6351,7 +6266,99 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.265298",
+    "generated_at": "2026-12-27T15:22:01.532503",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401917403,
+      "home_team": "Cal State Northridge Matadors",
+      "away_team": "California Baptist Lancers",
+      "date": "2027-01-08 03:00:00+00:00",
+      "venue": "Premier America Credit Union Arena",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.545955",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401917402,
+      "home_team": "UC San Diego Tritons",
+      "away_team": "Utah Valley Wolverines",
+      "date": "2027-01-08 03:00:00+00:00",
+      "venue": "LionTree Arena",
+      "home_rank": 99,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.559257",
     "season": 2027
   },
   {
@@ -6397,7 +6404,7 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.280185",
+    "generated_at": "2026-12-27T15:22:01.574418",
     "season": 2027
   },
   {
@@ -6443,7 +6450,743 @@
       "model_source": "improved"
     },
     "is_tournament": false,
-    "generated_at": "2026-12-26T14:54:25.295073",
+    "generated_at": "2026-12-27T15:22:01.589588",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401902324,
+      "home_team": "Florida Gators",
+      "away_team": "Vanderbilt Commodores",
+      "date": "2027-01-09 16:00:00+00:00",
+      "venue": "Tower Hill Arena",
+      "home_rank": 8,
+      "away_rank": 8,
+      "home_eff": {
+        "offensiveRating": 109.2,
+        "defensiveRating": 109.2
+      },
+      "away_eff": {
+        "offensiveRating": 109.2,
+        "defensiveRating": 109.2
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 3.7699999999999996,
+        "kenpom_ortg_diff": -0.7000000000000028,
+        "kenpom_drtg_diff": -4.5,
+        "kenpom_adjt_diff": -0.30000000000001137,
+        "kenpom_luck_diff": -0.141,
+        "kenpom_sos_diff": 3.0199999999999996,
+        "bart_oe_diff": 4.3120135620523286,
+        "bart_de_diff": 5.1013449836670475,
+        "net_rank_diff": -9.0,
+        "net_winpct_diff": 0.02317290552584672,
+        "net_q1wins_diff": 2,
+        "net_q1pct_diff": 0.07843137254901955
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.604696",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401902325,
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Texas Longhorns",
+      "date": "2027-01-09 17:00:00+00:00",
+      "venue": "The Sandy and John Black Pavilion at Ole Miss",
+      "home_rank": 19,
+      "away_rank": 2,
+      "home_eff": {
+        "offensiveRating": 108.1,
+        "defensiveRating": 108.1
+      },
+      "away_eff": {
+        "offensiveRating": 109.8,
+        "defensiveRating": 109.8
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 40.0,
+        "net_winpct_diff": -0.11981566820276496,
+        "net_q1wins_diff": -1,
+        "net_q1pct_diff": -0.13684210526315793
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.618950",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401922785,
+      "home_team": "Kansas State Wildcats",
+      "away_team": "Arizona Wildcats",
+      "date": "2027-01-09 17:00:00+00:00",
+      "venue": "Bramlage Coliseum",
+      "home_rank": 99,
+      "away_rank": 11,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 108.9,
+        "defensiveRating": 108.9
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 97.0,
+        "net_winpct_diff": -0.5661764705882353,
+        "net_q1wins_diff": -16,
+        "net_q1pct_diff": -0.8888888888888888
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.633251",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401922788,
+      "home_team": "BYU Cougars",
+      "away_team": "Kansas Jayhawks",
+      "date": "2027-01-09 18:00:00+00:00",
+      "venue": "Marriott Center",
+      "home_rank": 99,
+      "away_rank": 12,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 108.8,
+        "defensiveRating": 108.8
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 1.1999999999999993,
+        "kenpom_ortg_diff": 3.5999999999999943,
+        "kenpom_drtg_diff": 2.4000000000000057,
+        "kenpom_adjt_diff": 3.0999999999999943,
+        "kenpom_luck_diff": 0.042,
+        "kenpom_sos_diff": -6.19,
+        "bart_oe_diff": -2.069957393115203,
+        "bart_de_diff": 4.819037116980354,
+        "net_rank_diff": 2.0,
+        "net_winpct_diff": -0.02049910873440286,
+        "net_q1wins_diff": -2,
+        "net_q1pct_diff": -0.08823529411764708
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.655641",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401918120,
+      "home_team": "Duke Blue Devils",
+      "away_team": "Pittsburgh Panthers",
+      "date": "2027-01-09 19:00:00+00:00",
+      "venue": "Cameron Indoor Stadium",
+      "home_rank": 6,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 109.4,
+        "defensiveRating": 109.4
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 25.54,
+        "kenpom_ortg_diff": 10.400000000000006,
+        "kenpom_drtg_diff": -15.0,
+        "kenpom_adjt_diff": 3.0,
+        "kenpom_luck_diff": 0.185,
+        "kenpom_sos_diff": 4.51,
+        "bart_oe_diff": 5.879702394228275,
+        "bart_de_diff": -7.919422209478384,
+        "net_rank_diff": -103.0,
+        "net_winpct_diff": 0.5472370766488414,
+        "net_q1wins_diff": 15,
+        "net_q1pct_diff": 0.7280701754385965
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.671706",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401922790,
+      "home_team": "TCU Horned Frogs",
+      "away_team": "Texas Tech Red Raiders",
+      "date": "2027-01-09 19:00:00+00:00",
+      "venue": "Schollmaier Arena",
+      "home_rank": 99,
+      "away_rank": 16,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 108.4,
+        "defensiveRating": 108.4
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -10.25,
+        "kenpom_ortg_diff": -11.5,
+        "kenpom_drtg_diff": -1.1999999999999886,
+        "kenpom_adjt_diff": -0.5,
+        "kenpom_luck_diff": -0.14100000000000001,
+        "kenpom_sos_diff": -7.64,
+        "bart_oe_diff": -0.02480284565328361,
+        "bart_de_diff": 6.561374285285211,
+        "net_rank_diff": 20.0,
+        "net_winpct_diff": -0.02083333333333337,
+        "net_q1wins_diff": -1,
+        "net_q1pct_diff": 0.024038461538461564
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.686903",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401921784,
+      "home_team": "Washington Huskies",
+      "away_team": "Indiana Hoosiers",
+      "date": "2027-01-09 20:00:00+00:00",
+      "venue": "Alaska Airlines Arena",
+      "home_rank": 99,
+      "away_rank": 13,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 108.7,
+        "defensiveRating": 108.7
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -4.109999999999999,
+        "kenpom_ortg_diff": -3.799999999999997,
+        "kenpom_drtg_diff": 0.29999999999999716,
+        "kenpom_adjt_diff": 0.5,
+        "kenpom_luck_diff": -0.031999999999999994,
+        "kenpom_sos_diff": 4.73,
+        "bart_oe_diff": -11.42068096250243,
+        "bart_de_diff": 6.96160645113541,
+        "net_rank_diff": 16.0,
+        "net_winpct_diff": -0.07765151515151514,
+        "net_q1wins_diff": -1,
+        "net_q1pct_diff": -0.08791208791208793
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.702257",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401918121,
+      "home_team": "Miami Hurricanes",
+      "away_team": "Syracuse Orange",
+      "date": "2027-01-09 20:00:00+00:00",
+      "venue": "Watsco Center",
+      "home_rank": 18,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 108.2,
+        "defensiveRating": 108.2
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.713767",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401922791,
+      "home_team": "Colorado Buffaloes",
+      "away_team": "West Virginia Mountaineers",
+      "date": "2027-01-09 20:00:00+00:00",
+      "venue": "CU Events Center",
+      "home_rank": 99,
+      "away_rank": 22,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 107.8,
+        "defensiveRating": 107.8
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -3.4000000000000004,
+        "kenpom_ortg_diff": 3.0,
+        "kenpom_drtg_diff": 6.5,
+        "kenpom_adjt_diff": 6.200000000000003,
+        "kenpom_luck_diff": -0.03,
+        "kenpom_sos_diff": 3.0599999999999996,
+        "bart_oe_diff": -9.842976065407896,
+        "bart_de_diff": 5.901677477272713,
+        "net_rank_diff": 17.0,
+        "net_winpct_diff": -0.03125,
+        "net_q1wins_diff": -4,
+        "net_q1pct_diff": -0.26623376623376627
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.729058",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401902326,
+      "home_team": "South Carolina Gamecocks",
+      "away_team": "Texas A&M Aggies",
+      "date": "2027-01-09 20:30:00+00:00",
+      "venue": "Colonial Life Arena",
+      "home_rank": 99,
+      "away_rank": 23,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 107.7,
+        "defensiveRating": 107.7
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -7.229999999999999,
+        "kenpom_ortg_diff": -4.599999999999994,
+        "kenpom_drtg_diff": 2.6000000000000085,
+        "kenpom_adjt_diff": -5.200000000000003,
+        "kenpom_luck_diff": -0.10700000000000001,
+        "kenpom_sos_diff": -0.3999999999999997,
+        "bart_oe_diff": -7.176645726435936,
+        "bart_de_diff": 0.7736316165876929,
+        "net_rank_diff": 64.0,
+        "net_winpct_diff": -0.25,
+        "net_q1wins_diff": -5,
+        "net_q1pct_diff": -0.38461538461538464
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.744403",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401918117,
+      "home_team": "California Golden Bears",
+      "away_team": "Virginia Cavaliers",
+      "date": "2027-01-09 21:00:00+00:00",
+      "venue": "Haas Pavilion",
+      "home_rank": 99,
+      "away_rank": 7,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 109.3,
+        "defensiveRating": 109.3
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.757989",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401902322,
+      "home_team": "Missouri Tigers",
+      "away_team": "Kentucky Wildcats",
+      "date": "2027-01-09 21:00:00+00:00",
+      "venue": "Mizzou Arena",
+      "home_rank": 99,
+      "away_rank": 25,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 107.5,
+        "defensiveRating": 107.5
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -7.17,
+        "kenpom_ortg_diff": -2.200000000000003,
+        "kenpom_drtg_diff": 4.900000000000006,
+        "kenpom_adjt_diff": -1.5,
+        "kenpom_luck_diff": 0.05,
+        "kenpom_sos_diff": -5.93,
+        "bart_oe_diff": -3.006596877395623,
+        "bart_de_diff": -0.016739261403131422,
+        "net_rank_diff": 30.0,
+        "net_winpct_diff": 0.007352941176470562,
+        "net_q1wins_diff": 0,
+        "net_q1pct_diff": 0.10416666666666669
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.773200",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401921909,
+      "home_team": "Illinois Fighting Illini",
+      "away_team": "Ohio State Buckeyes",
+      "date": "2027-01-09 21:00:00+00:00",
+      "venue": "State Farm Center",
+      "home_rank": 1,
+      "away_rank": 99,
+      "home_eff": {
+        "offensiveRating": 109.9,
+        "defensiveRating": 109.9
+      },
+      "away_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": -21.0,
+        "net_winpct_diff": 0.11363636363636365,
+        "net_q1wins_diff": 2,
+        "net_q1pct_diff": 0.15416666666666667
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.787617",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401920595,
+      "home_team": "Seton Hall Pirates",
+      "away_team": "UConn Huskies",
+      "date": "2027-01-10 00:00:00+00:00",
+      "venue": "Prudential Center",
+      "home_rank": 99,
+      "away_rank": 21,
+      "home_eff": {
+        "offensiveRating": 100.1,
+        "defensiveRating": 100.1
+      },
+      "away_eff": {
+        "offensiveRating": 107.9,
+        "defensiveRating": 107.9
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 0.0,
+        "net_winpct_diff": 0.0,
+        "net_q1wins_diff": 0.0,
+        "net_q1pct_diff": 0.0
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.801415",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401921911,
+      "home_team": "UCLA Bruins",
+      "away_team": "Michigan State Spartans",
+      "date": "2027-01-10 01:00:00+00:00",
+      "venue": "Pauley Pavilion",
+      "home_rank": 10,
+      "away_rank": 5,
+      "home_eff": {
+        "offensiveRating": 109.0,
+        "defensiveRating": 109.0
+      },
+      "away_eff": {
+        "offensiveRating": 109.5,
+        "defensiveRating": 109.5
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": 0.0,
+        "kenpom_ortg_diff": 0.0,
+        "kenpom_drtg_diff": 0.0,
+        "kenpom_adjt_diff": 0.0,
+        "kenpom_luck_diff": 0.0,
+        "kenpom_sos_diff": 0.0,
+        "bart_oe_diff": 0.0,
+        "bart_de_diff": 0.0,
+        "net_rank_diff": 19.0,
+        "net_winpct_diff": -0.10477941176470584,
+        "net_q1wins_diff": -5,
+        "net_q1pct_diff": -0.24038461538461536
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.818045",
+    "season": 2027
+  },
+  {
+    "game_info": {
+      "game_id": 401902321,
+      "home_team": "LSU Tigers",
+      "away_team": "Tennessee Volunteers",
+      "date": "2027-01-10 01:30:00+00:00",
+      "venue": "Pete Maravich Assembly Center",
+      "home_rank": 4,
+      "away_rank": 24,
+      "home_eff": {
+        "offensiveRating": 109.6,
+        "defensiveRating": 109.6
+      },
+      "away_eff": {
+        "offensiveRating": 107.6,
+        "defensiveRating": 107.6
+      },
+      "home_stats": null,
+      "away_stats": null,
+      "advanced_diffs": {
+        "kenpom_netrtg_diff": -6.460000000000001,
+        "kenpom_ortg_diff": 0.5999999999999943,
+        "kenpom_drtg_diff": 7.0,
+        "kenpom_adjt_diff": 0.5999999999999943,
+        "kenpom_luck_diff": 0.040999999999999995,
+        "kenpom_sos_diff": -4.79,
+        "bart_oe_diff": 5.569456305399683,
+        "bart_de_diff": 2.0161209989094004,
+        "net_rank_diff": 57.0,
+        "net_winpct_diff": -0.19791666666666663,
+        "net_q1wins_diff": -5,
+        "net_q1pct_diff": -0.2980769230769231
+      }
+    },
+    "predictions": {
+      "spread_prediction": -4.541888236999512,
+      "spread_confidence_interval": [
+        -7.54,
+        -1.54
+      ],
+      "model_source": "improved"
+    },
+    "is_tournament": false,
+    "generated_at": "2026-12-27T15:22:01.833462",
     "season": 2027
   }
 ]

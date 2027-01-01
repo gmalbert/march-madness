@@ -2,26 +2,18 @@
   "meta": {
     "sport": "NCAAB",
     "model_version": "1.0.0",
-    "generated_at": "2026-12-31T16:18:17.650742+00:00",
+    "generated_at": "2027-01-01T16:37:22.239962+00:00",
     "season": "2027",
     "status": "release_hold",
-    "notes": "63 upcoming model forecasts; no validated market edge. Research only.",
+    "notes": "112 upcoming model forecasts; no validated market edge. Research only.",
     "lookahead_days": 7,
-    "research_forecast_count": 63,
+    "research_forecast_count": 112,
     "forecast_audit_counts": {
-      "outside_window": 109
+      "outside_window": 112
     }
   },
   "bets": [],
   "research_forecasts": [
-    {
-      "event_id": "espn:401920583",
-      "scheduled_start": "2027-01-01T00:00:00+00:00",
-      "home_team": "Butler Bulldogs",
-      "away_team": "UConn Huskies",
-      "model_home_spread": -4.541888236999512,
-      "reason": "no_validated_market_edge"
-    },
     {
       "event_id": "espn:401929294",
       "scheduled_start": "2027-01-01T21:00:00+00:00",
@@ -515,6 +507,406 @@
       "scheduled_start": "2027-01-07T04:00:00+00:00",
       "home_team": "Utah Utes",
       "away_team": "Kansas Jayhawks",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905227",
+      "scheduled_start": "2027-01-07T23:00:00+00:00",
+      "home_team": "Drexel Dragons",
+      "away_team": "Charleston Cougars",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401913275",
+      "scheduled_start": "2027-01-07T23:00:00+00:00",
+      "home_team": "Maine Black Bears",
+      "away_team": "NJIT Highlanders",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401913276",
+      "scheduled_start": "2027-01-07T23:00:00+00:00",
+      "home_team": "New Hampshire Wildcats",
+      "away_team": "UMBC Retrievers",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401913277",
+      "scheduled_start": "2027-01-07T23:30:00+00:00",
+      "home_team": "UAlbany Great Danes",
+      "away_team": "Bryant Bulldogs",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905222",
+      "scheduled_start": "2027-01-08T00:00:00+00:00",
+      "home_team": "Towson Tigers",
+      "away_team": "Hofstra Pride",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905223",
+      "scheduled_start": "2027-01-08T00:00:00+00:00",
+      "home_team": "Northeastern Huskies",
+      "away_team": "William & Mary Tribe",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905224",
+      "scheduled_start": "2027-01-08T00:00:00+00:00",
+      "home_team": "Monmouth Hawks",
+      "away_team": "Hampton Pirates",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905225",
+      "scheduled_start": "2027-01-08T00:00:00+00:00",
+      "home_team": "Campbell Fighting Camels",
+      "away_team": "Elon Phoenix",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905226",
+      "scheduled_start": "2027-01-08T00:00:00+00:00",
+      "home_team": "North Carolina A&T Aggies",
+      "away_team": "UNC Wilmington Seahawks",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905401",
+      "scheduled_start": "2027-01-08T00:00:00+00:00",
+      "home_team": "North Florida Ospreys",
+      "away_team": "Bellarmine Knights",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905402",
+      "scheduled_start": "2027-01-08T00:00:00+00:00",
+      "home_team": "Jacksonville Dolphins",
+      "away_team": "Lipscomb Bisons",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401911847",
+      "scheduled_start": "2027-01-08T00:00:00+00:00",
+      "home_team": "Chattanooga Mocs",
+      "away_team": "UNC Greensboro Spartans",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401911972",
+      "scheduled_start": "2027-01-08T00:00:00+00:00",
+      "home_team": "Arkansas State Red Wolves",
+      "away_team": "App State Mountaineers",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401913278",
+      "scheduled_start": "2027-01-08T00:00:00+00:00",
+      "home_team": "Vermont Catamounts",
+      "away_team": "UMass Lowell River Hawks",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401927646",
+      "scheduled_start": "2027-01-08T00:00:00+00:00",
+      "home_team": "South Florida Bulls",
+      "away_team": "Charlotte 49ers",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401927647",
+      "scheduled_start": "2027-01-08T00:00:00+00:00",
+      "home_team": "East Carolina Pirates",
+      "away_team": "Tulane Green Wave",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905614",
+      "scheduled_start": "2027-01-08T00:30:00+00:00",
+      "home_team": "Middle Tennessee Blue Raiders",
+      "away_team": "Sam Houston Bearkats",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905615",
+      "scheduled_start": "2027-01-08T00:30:00+00:00",
+      "home_team": "Western Kentucky Hilltoppers",
+      "away_team": "New Mexico State Aggies",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401911848",
+      "scheduled_start": "2027-01-08T00:30:00+00:00",
+      "home_team": "Tennessee Tech Golden Eagles",
+      "away_team": "VMI Keydets",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401911975",
+      "scheduled_start": "2027-01-08T00:30:00+00:00",
+      "home_team": "Louisiana Tech Bulldogs",
+      "away_team": "James Madison Dukes",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401911976",
+      "scheduled_start": "2027-01-08T00:30:00+00:00",
+      "home_team": "UL Monroe Warhawks",
+      "away_team": "Marshall Thundering Herd",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401919230",
+      "scheduled_start": "2027-01-08T00:30:00+00:00",
+      "home_team": "Green Bay Phoenix",
+      "away_team": "Northern Kentucky Norse",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401911549",
+      "scheduled_start": "2027-01-08T00:45:00+00:00",
+      "home_team": "Morehead State Eagles",
+      "away_team": "Eastern Illinois Panthers",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905612",
+      "scheduled_start": "2027-01-08T01:00:00+00:00",
+      "home_team": "Missouri State Bears",
+      "away_team": "Delaware Blue Hens",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905697",
+      "scheduled_start": "2027-01-08T01:00:00+00:00",
+      "home_team": "Omaha Mavericks",
+      "away_team": "North Dakota Fighting Hawks",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905698",
+      "scheduled_start": "2027-01-08T01:00:00+00:00",
+      "home_team": "St. Thomas Tommies",
+      "away_team": "North Dakota State Bison",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905699",
+      "scheduled_start": "2027-01-08T01:00:00+00:00",
+      "home_team": "Oral Roberts Golden Eagles",
+      "away_team": "South Dakota Coyotes",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905700",
+      "scheduled_start": "2027-01-08T01:00:00+00:00",
+      "home_team": "Kansas City Roos",
+      "away_team": "South Dakota State Jackrabbits",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401911973",
+      "scheduled_start": "2027-01-08T01:00:00+00:00",
+      "home_team": "Southern Miss Golden Eagles",
+      "away_team": "Coastal Carolina Chanticleers",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401911974",
+      "scheduled_start": "2027-01-08T01:00:00+00:00",
+      "home_team": "South Alabama Jaguars",
+      "away_team": "Georgia Southern Eagles",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401911977",
+      "scheduled_start": "2027-01-08T01:00:00+00:00",
+      "home_team": "Louisiana Ragin' Cajuns",
+      "away_team": "Old Dominion Monarchs",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401913438",
+      "scheduled_start": "2027-01-08T01:00:00+00:00",
+      "home_team": "Weber State Wildcats",
+      "away_team": "Montana Grizzlies",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401919229",
+      "scheduled_start": "2027-01-08T01:00:00+00:00",
+      "home_team": "Milwaukee Panthers",
+      "away_team": "Purdue Fort Wayne Mastodons",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401927648",
+      "scheduled_start": "2027-01-08T01:00:00+00:00",
+      "home_team": "UTSA Roadrunners",
+      "away_team": "Tulsa Golden Hurricane",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401911565",
+      "scheduled_start": "2027-01-08T01:30:00+00:00",
+      "home_team": "Southern Indiana Screaming Eagles",
+      "away_team": "Lindenwood Lions",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401911712",
+      "scheduled_start": "2027-01-08T01:30:00+00:00",
+      "home_team": "Tennessee State Tigers",
+      "away_team": "Western Illinois Leathernecks",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401913439",
+      "scheduled_start": "2027-01-08T01:30:00+00:00",
+      "home_team": "Southern Utah Thunderbirds",
+      "away_team": "Northern Colorado Bears",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401905613",
+      "scheduled_start": "2027-01-08T02:00:00+00:00",
+      "home_team": "Florida International Panthers",
+      "away_team": "Liberty Flames",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401911700",
+      "scheduled_start": "2027-01-08T02:00:00+00:00",
+      "home_team": "UT Martin Skyhawks",
+      "away_team": "Southeast Missouri State Redhawks",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401913436",
+      "scheduled_start": "2027-01-08T02:00:00+00:00",
+      "home_team": "Eastern Washington Eagles",
+      "away_team": "Northern Arizona Lumberjacks",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401913437",
+      "scheduled_start": "2027-01-08T02:00:00+00:00",
+      "home_team": "Idaho State Bengals",
+      "away_team": "Montana State Bobcats",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401913440",
+      "scheduled_start": "2027-01-08T02:00:00+00:00",
+      "home_team": "Utah Tech Trailblazers",
+      "away_team": "Portland State Vikings",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401917398",
+      "scheduled_start": "2027-01-08T02:00:00+00:00",
+      "home_team": "UC Santa Barbara Gauchos",
+      "away_team": "Cal State Fullerton Titans",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401917400",
+      "scheduled_start": "2027-01-08T02:00:00+00:00",
+      "home_team": "Cal Poly Mustangs",
+      "away_team": "Long Beach State Beach",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401919231",
+      "scheduled_start": "2027-01-08T02:00:00+00:00",
+      "home_team": "Northern Illinois Huskies",
+      "away_team": "Cleveland State Vikings",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401917401",
+      "scheduled_start": "2027-01-08T02:30:00+00:00",
+      "home_team": "Cal State Bakersfield Roadrunners",
+      "away_team": "UC Riverside Highlanders",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401917399",
+      "scheduled_start": "2027-01-08T03:00:00+00:00",
+      "home_team": "UC Irvine Anteaters",
+      "away_team": "Sacramento State Hornets",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401917402",
+      "scheduled_start": "2027-01-08T03:00:00+00:00",
+      "home_team": "UC San Diego Tritons",
+      "away_team": "Utah Valley Wolverines",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401917403",
+      "scheduled_start": "2027-01-08T03:00:00+00:00",
+      "home_team": "Cal State Northridge Matadors",
+      "away_team": "California Baptist Lancers",
+      "model_home_spread": -4.541888236999512,
+      "reason": "no_validated_market_edge"
+    },
+    {
+      "event_id": "espn:401917602",
+      "scheduled_start": "2027-01-08T04:00:00+00:00",
+      "home_team": "Santa Clara Broncos",
+      "away_team": "San Francisco Dons",
       "model_home_spread": -4.541888236999512,
       "reason": "no_validated_market_edge"
     }
